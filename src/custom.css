@@ -274,6 +274,44 @@ transform: translateY(-50%);
 display: none;
 }
 
+
+.menu-toogle{
+cursor: pointer;
+position: relative;
+width: 35px;
+height: 21px;
+transition: all .3s ease-out;
+display: none;
+float: right;
+}
+
+.menu-toogle .menu-line {
+background: #000000;
+height: 2px;
+position: relative;
+transition: all .3s ease-out;
+width: 100%;
+float: right;
+}
+
+.menu-toogle:hover .menu-line {
+background: linear-gradient(180deg, #AE0000 0, #840000 90%);
+}
+
+.menu-toogle .icon-center {
+margin-top: 6px;
+width: 85%;
+}
+
+.menu-toogle .icon-bottom {
+margin-top: 6px;
+width: 65%;
+}
+
+.menu-toogle:hover .menu-line {
+width: 100%;
+}
+
 /*------*/
 
 .banner-section{
@@ -388,6 +426,11 @@ background: linear-gradient(90deg, transparent, rgb(147 0 0 / 90%));
 .home-message .img-responsive{
 width: 100%;
 }
+
+.message-mobile{
+display: none;
+}
+
 
 .homemessage-text{
 position: absolute;
@@ -702,7 +745,141 @@ margin: 22px -12px 0px;
 padding: 0px 12px;
 }
 
+.videoslider-box{
+position: relative;
+overflow: hidden;
+}
 
+.videoslider-box::before {
+content: "";
+position: absolute;
+width: 100%;
+height: 50%;
+left: 0;
+right: 0;
+bottom: 0;
+background: linear-gradient(180deg, transparent, rgb(0 0 0 / 70%) 90%);
+transition: all 0.3s ease-in-out;
+}
+
+.videoslider-box .img-responsive{
+width: 100%;
+}
+
+.videoslider-inner{
+position: absolute;
+padding: 0 17px 17px;
+bottom: 0;
+left: 0;
+right: 0;
+z-index: 1;
+width: 100%;
+}
+
+.videoslider-inner p{
+  color: #fff;
+  text-transform: uppercase;
+  font-size: 15px;
+  letter-spacing: .5px;
+  transition: all 0.45s ease-in-out;
+  transform: translateY(50px);
+  opacity: 0;
+  margin-bottom: 12px;
+}
+
+.videoslider-inner div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  z-index: 1;
+}
+
+.videoslider-inner div span{
+  color: #fff;
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 1px;
+  width: 82%;
+}
+
+.videoslider-inner div a{
+  background: #fff;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  border-radius: 50%;
+  color: #000;
+  transition: all 0.30s ease-In-Out;
+}
+
+.videoslider-inner div a:hover{
+    background: linear-gradient(180deg, #AE0000 0, #840000 90%);
+    color: #fff;
+}
+
+.videoslider-box:hover .videoslider-inner p{
+  opacity: 1;
+  transform: translateY(0px);
+}
+
+.videoslider-box:hover::before {
+height: 100%;
+background: linear-gradient(180deg, transparent, rgb(0 0 0 / 80%) 90%);
+}
+
+
+.modal-backdrop.show{
+  opacity: .8;
+}
+
+.modal-open{
+  padding-right: 0px !important;
+}
+
+.homevideo-popup .modal-dialog{
+  max-width: 900px;
+}
+
+.homevideo-popup .modal-content{
+  border-radius: 0;
+}
+
+.homevideo-popup .modal-body{
+  padding: 0;
+}
+
+.homevideo-popup .modal-body iframe{
+  display: block;
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+}
+
+.homevideo-popup .modal-body .popup-close{
+  color: #AE0000;
+  transition: all 0.2s ease-In;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  background: #ffffff;
+  border-radius: 50%;
+  font-size: 14px;
+  border: 0;
+  position: absolute;
+  top: -10px;
+  right: -10px;
+}
+
+.homevideo-popup .modal-body .popup-close:hover{
+  color: #fff;
+  background: linear-gradient(180deg, #AE0000 0, #840000 90%);
+}
 
 
 /*------- footer -------*/
@@ -886,18 +1063,8 @@ border-color: #838383;
 color: rgb(0 0 0 / 70%);
 font-size: 15px;
 margin-bottom: 12px;
-height: 40px;
+height: 38px;
 }
-
-
-
-
-
-
-
-
-
-
 
 
 

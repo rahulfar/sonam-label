@@ -1,44 +1,47 @@
-import React, { useRef, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import Icons from "../../myIcon/Icons";
 import Slider from "react-slick";
+import { Modal } from "react-bootstrap";
 
-export default function HomeVideoslider() {
+export default function HomeVideoslider({ show, onHide }) {
   const sliderRef = useRef(null);
+  const [modalShow, setModalShow] = useState(false);
+  const [activeVideo, setActiveVideo] = useState("");
   const [progress, setProgress] = useState(0);
 
-    const sliderData = [
-        {
-            image: "/image/videothumb-1.webp",
-            description: "Sonams Label Was Featured In Bigg Boss 17 Ft. Sana Raees Khan",
-            title: "Bb17 X Sonams Label",
-            link: "#",
-        },
-        {
-            image: "/image/videothumb-2.webp",
-            description: "Sonams Label Was Featured In Bigg Boss 17 Ft. Sana Raees Khan",
-            title: "Engagement Ceremony",
-            link: "#",
-        },
-        {
-            image: "/image/videothumb-3.webp",
-            description: "Sonams Label Was Featured In Bigg Boss 17 Ft. Sana Raees Khan",
-            title: "Phere Ceremony",
-            link: "#",
-        },
-        {
-            image: "/image/videothumb-4.webp",
-            description: "Sonams Label Was Featured In Bigg Boss 17 Ft. Sana Raees Khan",
-            title: "The Big Awards",
-            link: "#",
-        },
-        {
-            image: "/image/videothumb-2.webp",
-            description: "Sonams Label Was Featured In Bigg Boss 17 Ft. Sana Raees Khan",
-            title: "Engagement Ceremony",
-            link: "#",
-        },
-    ];
+  const sliderData = [
+    {
+        image: "/image/videothumb-1.webp",
+        description: "Sonams Label Was Featured In Bigg Boss 17 Ft. Sana Raees Khan",
+        title: "Bb17 X Sonams Label",
+        videoLink: "https://www.youtube.com/embed/2JreSRKamIo"
+    },
+    {
+        image: "/image/videothumb-2.webp",
+        description: "Sonams Label Was Featured In Bigg Boss 17 Ft. Sana Raees Khan",
+        title: "Engagement Ceremony",
+        videoLink: "https://www.youtube.com/embed/khABRFpw7ik"
+    },
+    {
+        image: "/image/videothumb-3.webp",
+        description: "Sonams Label Was Featured In Bigg Boss 17 Ft. Sana Raees Khan",
+        title: "Phere Ceremony",
+        videoLink: "https://www.youtube.com/embed/khABRFpw7ik"
+    },
+    {
+        image: "/image/videothumb-4.webp",
+        description: "Sonams Label Was Featured In Bigg Boss 17 Ft. Sana Raees Khan",
+        title: "The Big Awards",
+        videoLink: "https://www.youtube.com/embed/khABRFpw7ik"
+    },
+    {
+        image: "/image/videothumb-2.webp",
+        description: "Sonams Label Was Featured In Bigg Boss 17 Ft. Sana Raees Khan",
+        title: "Engagement Ceremony",
+        videoLink: "https://www.youtube.com/embed/khABRFpw7ik"
+    },
+  ];
 
 
   const settings = {
@@ -49,9 +52,23 @@ export default function HomeVideoslider() {
     slidesToShow: 4,
     slidesToScroll: 1,
     autoplay: true,
-    autoplaySpeed: 4000,
+    autoplaySpeed: 3000,
     pauseOnHover: false,
     cssEase: "ease",
+    responsive: [
+        {
+          breakpoint: 991,
+          settings: { slidesToShow: 3 },
+        },
+        {
+            breakpoint: 767,
+            settings: { slidesToShow: 2 },
+        },
+        {
+            breakpoint: 599,
+            settings: { slidesToShow: 1,}
+        },
+    ],
     beforeChange: (oldIndex, nextIndex) => {
       let totalSlides = 0;
       try {
@@ -80,6 +97,16 @@ export default function HomeVideoslider() {
   const handleNext = () => sliderRef.current && sliderRef.current.slickNext();
 
 
+  // ✅ Pause slider when modal opens & resume when modal closes
+  useEffect(() => {
+    if (modalShow) {
+      sliderRef.current?.slickPause();
+    } else {
+      sliderRef.current?.slickPlay();
+    }
+  }, [modalShow]);
+
+
   return (
     <>
     <section className="home-videoslider bodygap">
@@ -94,7 +121,7 @@ export default function HomeVideoslider() {
                         <p>{item.description}</p>
                         <div>
                             <span>{item.title}</span>
-                            <Link to={item.link}><img src="/image/playicon.webp" alt="play"/></Link>
+                            <Link onClick={() => { setActiveVideo(item.videoLink); setModalShow(true);}}><Icons name="play" /></Link>
                         </div>
                     </div>
                 </div>
@@ -113,6 +140,20 @@ export default function HomeVideoslider() {
         <div className="default-arrowleft" onClick={handlePrev}><Icons name="arrowLeft" /></div>
         <div className="default-arrowright" onClick={handleNext}><Icons name="arrowRight" /></div>
     </section>
+
+
+      <Modal className="homevideo-popup" show={modalShow} onHide={() => setModalShow(false)} size="lg" aria-labelledby="contained-modal-title-vcenter" centered>
+          <Modal.Body>
+              <button className="popup-close" onClick={() => setModalShow(false)}><Icons name="cross" /></button>
+              <iframe
+                className="video-player"
+                src={`${activeVideo}?autoplay=1`}
+                allow="autoplay; encrypted-media"
+                allowFullScreen
+                title="Video"
+                frameBorder="0"/>
+          </Modal.Body>
+      </Modal> 
     </>
   )
 }

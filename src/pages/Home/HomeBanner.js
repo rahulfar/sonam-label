@@ -8,7 +8,7 @@ export default function HomeBanner() {
        <div className="homebanner-text">
             <h1 className='heading'>India's Leading Couturier</h1>
             <p>Timeless Glamour</p>
-            <Link className="default-btn">Watch Now <img src="/image/playicon.webp" alt="play"/></Link>
+            <Link className="default-btn">discover Now</Link>
             <Link className="default-btn red-default">Explore</Link>
         </div>
 

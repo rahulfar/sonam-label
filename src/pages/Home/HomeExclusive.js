@@ -18,6 +18,12 @@ export default function HomeExclusive() {
     autoplaySpeed: 4000,
     pauseOnHover: false,
     cssEase: "ease",
+    responsive: [
+        {
+            breakpoint: 599,
+            settings: { slidesToShow: 1,}
+        },
+    ],
     beforeChange: (oldIndex, nextIndex) => {
       // get total slides directly from the slider ref to avoid timing issues
       let totalSlides = 0;

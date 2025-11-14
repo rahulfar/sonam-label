@@ -6,12 +6,12 @@
 
 
 @media (min-width: 1920px) and (max-width: 2560px){
-
+.homevideo-popup .modal-body iframe { height: 650px;}
 }
 
 
 @media (min-width:1801px) and (max-width:1919px){
-
+.homevideo-popup .modal-body iframe { height: 630px;}
 }
 
 
@@ -40,31 +40,210 @@
 
 @media (min-width: 992px) and (max-width: 1200px){
 
-
+.videoslider-inner p{ font-size: 13px;}
 
 }
 
 
 @media (min-width: 1200px) and (max-width: 1200px){
 
-
+.videoslider-inner p{ font-size: 15px;}
     
 }
 
 
 @media (min-width: 768px) and (max-width: 991px){
+  .heading { font-size: 36px;}
 
+  .book-strip { padding: 6px; font-size: 12px;}
 
+  .logo a img { width: 80px;}
+  .stick .logo a img { width: 70px;}
+
+  .default-arrowright { right: 18px;}
+  .default-arrowleft { left: 18px;}
+
+  .header-main { min-height: 112px;}
+  .header-area { padding: 10px 0px;top: 30px;}
+  .stick { padding: 8px 0px; top: 0px;}
+
+  .main-menu li a { font-size: 13px;}
+  .main-menu li { margin-left: 6px; padding-left: 6px;}
+  .main-menu li a small { font-size: 8px; top: -12px;}
+
+  .homemessage-text { padding: 30px;}
+  .videoslider-inner { padding: 0 15px 15px;}
+  .videoslider-inner p{font-size: 13px;}
+  .homevideo-popup .modal-dialog { max-width: 720px;}
+  .homevideo-popup .modal-body iframe { height: 450px;}
+  .home-wedding .default-mobilearrow{display: flex;}
+
+  .footer-social { padding: 15px 12px; margin-top: 30px;}
+  .footer-logo p { width: auto;}
+  .footer-logo img { width: 100px;}
+  
 }
 
 
 @media (min-width: 600px) and (max-width: 767px){
 
+  .heading { font-size: 30px;}
+
+  .default-btn { font-size: 12px; padding: 6px 13px 5px;}
+
+  .default-arrowright { right: 15px;}
+  .default-arrowleft { left: 15px;}
+
+  .book-strip { padding: 6px; font-size: 11px;}
+  .logo a img { width: 70px;}
+  .stick .logo a img { width: 60px;}
+  .header-main { min-height: 99px;}
+  .header-area { padding: 8px 0px; top: 28px;}
+  .stick { padding: 6px 0px; top: 0px;}
+
+  .banner-section .img-responsive { height: 400px; object-fit: cover;}
+  .homebanner-text {padding: 0 15px 15px;}
+  .homebanner-text p { font-size: 12px; letter-spacing: 1px; margin: 8px 0 0px;}
+  .homebanner-text .default-btn { margin: 13px 5px 0;}
+  .homemessage-text { width: 47%; margin: 12px; padding: 20px;}
+  .homemessage-text span { font-size: 18px;}
+  .homemessage-text p { margin-bottom: 10px; line-height: 1.5; font-size: 14px;}
+
+  .homegrace { margin-top: 12px;}
+  .homegrace .img-responsive { height: 400px; object-fit: cover;}
+ 
+  .home-exclusive { margin: 50px 0;}
+  .home-exclusive .center-heading { margin-bottom: 18px;}
+  .exclusive-slider div { padding: 0 15px 15px;}
+  .exclusive-slider div p { font-size: 12px; letter-spacing: 1px; margin: 6px 0 12px;}
+
+  .collection-slideitem .img-responsive { height: 400px; object-fit: cover;}
+  .collection-slideitem div .default-btn { margin-top: 15px;}
+  .collection-slideitem div { padding: 0 15px 15px;}
+
+  .home-videoslider{margin: 45px 0 50px;}
+  .home-videoslider .exclusive-controls { margin: 15px auto 0;}
+  .home-videoslider .slick-slider { margin: 18px -12px 0px;}
+  .videoslider-inner div span { font-size: 13px;}
+  .videoslider-inner p { font-size: 14px;}
+  .homevideo-popup .modal-body iframe { height: 400px;}
+  .homevideo-popup .modal-content { margin: 0 15px;}
+
+  .home-wedding { margin: 50px 0;}
+  .home-wedding .default-mobilearrow{display: flex;}
+  .home-wedding .slick-slider { margin: 18px -12px 0px;}
+  .wedding-slider div { transform: translateY(80px);}
+  .wedding-slider div .heading { font-size: 26px; margin-bottom: 6px;}
+  .wedding-slider div p{font-size: 12px; letter-spacing: 1px; margin-bottom: 14px;}
+  .exclusive-controls { margin-top: 12px; padding: 0 12px;}
+  .homestyle { margin-bottom: 50px;}
+  .homestyle .slick-slider { margin: 0 -12px;}
+  .homestyle-box div {  padding: 0 15px 15px;}
+  .homestyle-box div .heading { font-size: 26px;}
+
+  .footer { padding-top: 40px;}
+  .footer-social { padding: 10px 12px; margin-top: 20px;}
+  .footer-social li a { width: 32px; height: 32px; margin: 0 5px; font-size: 14px;}
+  .footer-copyright { padding: 12px 12px; font-size: 14px;}
+  .footer-subscribe{margin-top: 20px;}
+  .footer-subscribe p { margin-bottom: 10px;}
+  .footer-linkhead { margin-bottom: 10px; font-size: 20px;}
+  .footer-links li { margin-bottom: 12px;}
+  .footer-logo{margin-bottom: 20px; display: flex; flex-wrap: wrap;}
+  .footer-logo img { margin: 0 auto;}
+  .footer-logo div:nth-child(1){flex: 1 1 100%;}
+  .footer-logo div:nth-child(2){flex: 1 1 50%;}
+  .footer-logo div:nth-child(3){flex: 1 1 50%; padding-left: 10px;}
+  .footer-logo p { width: auto;}
+
+}
+
+
+@media (max-width: 767px) {
+
+.menu-toogle{display: block;}
+.main-menu, .mobile-menu{display: none;}
+.logo { text-align: left;}
 
 }
 
 
 @media (max-width: 599px){
 
+  .heading { font-size: 26px;}
 
+  .bodygap { margin-left: 12px !important; margin-right: 12px !important;}
+
+  .default-arrowleft, .default-arrowright { width: 18px; height: 18px; font-size: 20px;}
+  .default-arrowright { right: 10px;}
+  .default-arrowleft { left: 10px;}
+
+  .default-btn { font-size: 12px; padding: 6px 13px 5px;}
+
+  .default-mobilearrow{display: flex;}
+
+  .book-strip { padding: 6px; font-size: 11px;}
+  .logo a img { width: 70px;}
+  .stick .logo a img { width: 60px;}
+  .header-main { min-height: 98px;}
+  .header-area { padding: 8px 0px; top: 28px;}
+  .stick { padding: 6px 0px; top: 0px;}
+
+  .banner-section .img-responsive { height: 350px; object-fit: cover;}
+  .homebanner-text {padding: 0 15px 15px;}
+  .homebanner-text p { font-size: 12px; letter-spacing: 1px; margin: 8px 0 0px;}
+  .homebanner-text .default-btn { margin: 13px 5px 0;}
+
+  .home-message { margin: 12px 0px;}
+  .message-mobile{display: block;}
+  .message-desktop{display: none;}
+  .homemessage-text { position: unset; width: 100%; padding: 20px;margin: 0; background: #fbf5f5;}
+  .home-message:before { display: none;}
+  .homemessage-text span { font-size: 20px;}
+  .homemessage-text p { margin-bottom: 15px;}
+
+  .homegrace { margin-top: 12px;}
+  .homegrace .img-responsive { height: 350px; object-fit: cover;}
+ 
+  .home-exclusive { margin: 50px 0;}
+  .home-exclusive .center-heading { margin-bottom: 18px;}
+  .exclusive-slider div { padding: 0 15px 15px;}
+  .exclusive-slider div p { font-size: 12px; letter-spacing: 1px; margin: 6px 0 12px;}
+
+  .collection-slideitem .img-responsive { height: 350px; object-fit: cover;}
+  .collection-slideitem div .default-btn { margin-top: 15px;}
+  .collection-slideitem div { padding: 0 15px 15px;}
+
+  .home-videoslider{margin: 45px 0 50px;}
+  .home-videoslider .exclusive-controls { margin: 15px auto 0;}
+  .home-videoslider .slick-slider { margin: 18px -12px 0px;}
+  .videoslider-inner div span { font-size: 14px;}
+  .homevideo-popup .modal-body iframe { height: 350px;}
+  .homevideo-popup .modal-body .popup-close { right: -5px; top: -5px;}
+
+  .home-wedding { margin: 50px 0;}
+  .home-wedding .slick-slider { margin: 18px -12px 0px;}
+  .wedding-slider div { transform: translateY(80px);}
+  .wedding-slider div .heading { font-size: 26px; margin-bottom: 6px;}
+  .wedding-slider div p{font-size: 12px; letter-spacing: 1px; margin-bottom: 14px;}
+  .exclusive-controls { margin-top: 12px; padding: 0 12px;}
+  .homestyle { margin-bottom: 50px;}
+  .homestyle .slick-slider { margin: 0 -12px;}
+  .homestyle-box div {  padding: 0 15px 15px;}
+
+  .footer { padding-top: 40px;}
+  .footer-social { padding: 10px 12px; margin-top: 20px;}
+  .footer-social li a { width: 32px; height: 32px; margin: 0 5px; font-size: 14px;}
+  .footer-copyright { padding: 12px 12px; font-size: 14px;}
+  .footer-subscribe{margin-top: 20px;}
+  .footer-subscribe p { margin-bottom: 10px;}
+  .footer-linkhead { margin-bottom: 10px; font-size: 20px;}
+  .footer-links li { margin-bottom: 12px;}
+  .footer-logo{margin-bottom: 20px; display: flex; flex-wrap: wrap;}
+  .footer-logo img { width: 100px; margin: 0 auto;}
+  .footer-logo div:nth-child(1){flex: 1 1 100%;}
+  .footer-logo div:nth-child(2){flex: 1 1 50%;}
+  .footer-logo div:nth-child(3){flex: 1 1 50%; padding-left: 10px;}
+  .footer-logo p { width: auto;}
+   
 }

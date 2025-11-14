@@ -1,50 +1,50 @@
-import React, { useRef, useState } from "react";
+import React, { useRef } from "react";
 import { Link } from "react-router-dom";
 import Icons from "../../myIcon/Icons";
 import Slider from "react-slick";
 
 export default function HomeWedding() {
   const sliderRef = useRef(null);
-  const [progress, setProgress] = useState(0);
 
   const settings = {
     dots: false,
     arrows: false,
     infinite: true,
-    speed: 1500,     
+    speed: 1500,
     slidesToShow: 3,
+    autoplaySpeed: 3000,
     slidesToScroll: 1,
-    autoplay: true,
-    autoplaySpeed: 4000,
+    autoplay: false,
     pauseOnHover: false,
     cssEase: "ease",
-    beforeChange: (oldIndex, nextIndex) => {
-      let totalSlides = 0;
-      try {
-        totalSlides =
-          sliderRef.current &&
-          sliderRef.current.innerSlider &&
-          sliderRef.current.innerSlider.props &&
-          sliderRef.current.innerSlider.props.children
-            ? sliderRef.current.innerSlider.props.children.length
-            : 0;
-      } catch (e) {
-        totalSlides = 0;
-      }
-
-      if (totalSlides <= 1) {
-        setProgress(0);
-        return;
-      }
-
-      const calc = (nextIndex / (totalSlides - 1)) * 100;
-      setProgress(calc);
-    },
+    draggable: false,
+    swipe: false,
+    responsive: [
+        {
+          breakpoint: 991,
+          settings: { slidesToShow: 2, draggable: true, swipe: true, autoplay: true, },
+        },
+        {
+            breakpoint: 767,
+            settings: { slidesToShow: 2, draggable: true, swipe: true, autoplay: true, },
+        },
+        {
+            breakpoint: 599,
+            settings: { slidesToShow: 1, draggable: true, swipe: true, autoplay: true,}
+        },
+    ],
   };
 
-  const handlePrev = () => sliderRef.current && sliderRef.current.slickPrev();
-  const handleNext = () => sliderRef.current && sliderRef.current.slickNext();
-
+    const CustomArrows = () => (
+        <>
+        <div className="default-arrowleft default-mobilearrow" onClick={() => sliderRef.current.slickPrev()}>
+            <Icons name="arrowLeft" />
+        </div>
+        <div className="default-arrowright default-mobilearrow" onClick={() => sliderRef.current.slickNext()}>
+            <Icons name="arrowRight" />
+        </div>
+        </>
+    );
 
   return (
     <>
@@ -97,18 +97,7 @@ export default function HomeWedding() {
             </div>
         </Slider>
 
-        <div className="exclusive-controls">
-            <div className="slider-progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow={Math.round(progress)} style={{
-                backgroundSize: `${progress}% 100%`,
-                transition: `background-size ${settings.speed}ms ease`, }}>
-                <span className="slider__label sr-only">
-                    {/* {Math.round(progress)}% completed */}
-                </span>
-            </div>
-        </div>
-
-        <div className="default-arrowleft" onClick={handlePrev}><Icons name="arrowLeft" /></div>
-        <div className="default-arrowright" onClick={handleNext}><Icons name="arrowRight" /></div>
+        <CustomArrows />
     </section>
     </>
   )

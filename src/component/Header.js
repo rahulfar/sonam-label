@@ -24,7 +24,7 @@ export default function Header() {
           <div className="container">
             <div className="row align-items-center">
 
-              <div className="col-lg-5">
+              <div className="col-lg-5 col-md-5 mobile-menu">
                   <ul className="main-menu">
                     <li><Link to={"/"}>Groom</Link></li>
                     <li><Link to={"/"}>Bride</Link></li>
@@ -33,18 +33,24 @@ export default function Header() {
                   </ul>
               </div>
 
-              <div className="col-lg-2">
+              <div className="col-lg-2 col-md-2 col-sm-6 col-6">
                 <div className="logo">
                   <Link to={"/"}><img src="/image/logo.webp" alt="Logo" /></Link>
                 </div>
               </div>
 
-              <div className="col-lg-5">
+              <div className="col-lg-5 col-md-5 col-sm-6 col-6">
                   <ul className="main-menu right-mainmenu">
                     <li><Link to={"/"}><small>New</small>Wedding Closet</Link></li>
                     <li><Link to={"/"}>Collections</Link></li>
                     <li><Link to={"/"}>Appointment</Link></li>
                   </ul>
+
+                  <div className="menu-toogle">
+                    <div className="menu-line icon-top"></div>
+                    <div className="menu-line icon-center"></div>
+                    <div className="menu-line icon-bottom"></div>
+                  </div>
               </div>
 
             </div>

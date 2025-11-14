@@ -10,22 +10,28 @@ export default function Footer({footerHide}) {
             <div className="row">               
                 <div className="col-lg-12">
                     <div className="row">
-                        <div className="col-lg-3">
+                        <div className="col-lg-3 col-md-3 col-12">
                             <div className="footer-logo">
-                                <img src="/image/logo.webp" className="img-responsive" alt="Logo" loading="lazy"/>
+                                <div>
+                                  <img src="/image/logo.webp" className="img-responsive" alt="Logo" loading="lazy"/>
+                                </div>
 
-                                <h4 className="footer-linkhead">Enquire</h4>
-                                <ul className="footer-info">
-                                    <li><Link to="mailto:info@sonamlabel.com">info@sonamlabel.com</Link></li>
-                                    <li><Link to="tel:+919552221979">(+91) 955 222 1979</Link></li>
-                                </ul>
+                                <div>
+                                  <h4 className="footer-linkhead">Enquire</h4>
+                                  <ul className="footer-info">
+                                      <li><Link to="mailto:info@sonamlabel.com">info@sonamlabel.com</Link></li>
+                                      <li><Link to="tel:+919552221979">(+91) 955 222 1979</Link></li>
+                                  </ul>
+                                </div>
 
-                                <h4 className="footer-linkhead">Office</h4>
-                                <p>Lodha Belmondo, Tower 11, Pune, Maharashtra</p>
+                                <div>
+                                  <h4 className="footer-linkhead">Office</h4>
+                                  <p>Lodha Belmondo, Tower 11, Pune, Maharashtra</p>
+                                </div>
                             </div> 
                         </div>
 
-                        <div className="col-lg-3">
+                        <div className="col-lg-3 col-md-3 col-6">
                             <h4 className="footer-linkhead">Quick Links</h4>
                             <ul className="footer-links">
                               <li><Link to={"/"}>About</Link></li>
@@ -36,7 +42,7 @@ export default function Footer({footerHide}) {
                             </ul>
                         </div>
 
-                        <div className="col-lg-3">
+                        <div className="col-lg-3 col-md-3 col-6">
                             <h4 className="footer-linkhead">Collections</h4>
                             <ul className="footer-links">
                               <li><Link to={"/"}>Contemporary</Link></li>
@@ -48,7 +54,7 @@ export default function Footer({footerHide}) {
                             </ul>
                         </div>
 
-                        <div className="col-lg-3">
+                        <div className="col-lg-3 col-md-3 col-12">
                             <div className="footer-subscribe">
                                 <h4 className="footer-linkhead">Stay in the loop!</h4>
                                 <p>Get our monthly newsletter and special subscriber offers sent right to your inbox.</p>

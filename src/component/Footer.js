@@ -1,0 +1,77 @@
+import { Link } from "react-router-dom";
+import Icons from "../myIcon/Icons";
+import React from 'react'
+
+export default function Footer({footerHide}) {
+  return (
+    <>
+    <footer className={`footer ${footerHide || ""}`}>
+        <div className="container">
+            <div className="row">               
+                <div className="col-lg-12">
+                    <div className="row">
+                        <div className="col-lg-3">
+                            <div className="footer-logo">
+                                <img src="/image/logo.webp" className="img-responsive" alt="Logo" loading="lazy"/>
+
+                                <h4 className="footer-linkhead">Enquire</h4>
+                                <ul className="footer-info">
+                                    <li><Link to="mailto:info@sonamlabel.com">info@sonamlabel.com</Link></li>
+                                    <li><Link to="tel:+919552221979">(+91) 955 222 1979</Link></li>
+                                </ul>
+
+                                <h4 className="footer-linkhead">Office</h4>
+                                <p>Lodha Belmondo, Tower 11, Pune, Maharashtra</p>
+                            </div> 
+                        </div>
+
+                        <div className="col-lg-3">
+                            <h4 className="footer-linkhead">Quick Links</h4>
+                            <ul className="footer-links">
+                              <li><Link to={"/"}>About</Link></li>
+                              <li><Link to={"/"}>Collaborations</Link></li>
+                              <li><Link to={"/"}>Media wall</Link></li>
+                              <li><Link to={"/"}>Occasion</Link></li>
+                              <li><Link to={"/"}>Contact</Link></li>
+                            </ul>
+                        </div>
+
+                        <div className="col-lg-3">
+                            <h4 className="footer-linkhead">Collections</h4>
+                            <ul className="footer-links">
+                              <li><Link to={"/"}>Contemporary</Link></li>
+                              <li><Link to={"/"}>Festive</Link></li>
+                              <li><Link to={"/"}>Haldi</Link></li>
+                              <li><Link to={"/"}>Mehandi</Link></li>
+                              <li><Link to={"/"}>Sangeeet</Link></li>
+                              <li><Link to={"/"}>Wedding</Link></li>
+                            </ul>
+                        </div>
+
+                        <div className="col-lg-3">
+                            <div className="footer-subscribe">
+                                <h4 className="footer-linkhead">Stay in the loop!</h4>
+                                <p>Get our monthly newsletter and special subscriber offers sent right to your inbox.</p>
+                                <form>
+                                  <input className="form-control" name="email" type="email" placeholder="Email Address" />
+                                  <Link className="default-btn red-default">Subscribe Now</Link>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+         <ul className="footer-social">
+            <li><Link to={"https://www.facebook.com/profile.php?id=61561567174333"} target="_blank" aria-label="Facebook"><Icons name="facebook"/></Link></li>
+            <li><Link to={"https://www.instagram.com/sonamlabel"} target="_blank" aria-label="instagram"><Icons name="instagram"/></Link></li>
+            <li><Link to={"https://www.pinterest.com/sonamlabel"} target="_blank" aria-label="pinterest"><Icons name="pinterest"/></Link></li>
+            <li><Link to={"https://www.youtube.com/@SonamLabel"} target="_blank" aria-label="youtube"><Icons name="youtube"/></Link></li>
+          </ul>
+          
+          <p className="footer-copyright">© 2025 All rights reserved by <span>Sonam Label</span></p>
+      </footer>
+    </>
+  )
+}

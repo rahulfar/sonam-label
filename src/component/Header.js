@@ -1,0 +1,56 @@
+import { useEffect, useState, useCallback } from 'react'
+import { Link } from "react-router-dom";
+import React from 'react'
+
+export default function Header() {
+  const [isSticky, setIsSticky] = useState(false);
+
+  const handleScroll = useCallback(() => {
+    const heightFromTop = window.scrollY;
+    setIsSticky(heightFromTop > 0);
+  }, []);
+
+  useEffect(() => {
+    window.addEventListener("scroll", handleScroll);
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, [handleScroll]);
+
+  return (
+    <>
+    <header className='header-main'>
+      <div className='book-strip'>Book An in-Store or Video Appointment for Personalized Services!</div>
+
+      <div className={`header-area ${isSticky ? 'stick' : ''}`}>
+          <div className="container">
+            <div className="row align-items-center">
+
+              <div className="col-lg-5">
+                  <ul className="main-menu">
+                    <li><Link to={"/"}>Groom</Link></li>
+                    <li><Link to={"/"}>Bride</Link></li>
+                    <li><Link to={"/"}>Family</Link></li>
+                    <li><Link to={"/"}>Gifting</Link></li>
+                  </ul>
+              </div>
+
+              <div className="col-lg-2">
+                <div className="logo">
+                  <Link to={"/"}><img src="/image/logo.webp" alt="Logo" /></Link>
+                </div>
+              </div>
+
+              <div className="col-lg-5">
+                  <ul className="main-menu right-mainmenu">
+                    <li><Link to={"/"}><small>New</small>Wedding Closet</Link></li>
+                    <li><Link to={"/"}>Collections</Link></li>
+                    <li><Link to={"/"}>Appointment</Link></li>
+                  </ul>
+              </div>
+
+            </div>
+          </div>
+      </div>
+    </header>
+    </>
+  )
+}

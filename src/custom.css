@@ -65,6 +65,17 @@ margin-left: 24px !important;
 margin-right: 24px !important;
 }
 
+.gradient-color{
+background: linear-gradient(180deg, #AE0000 0, #840000 90%);
+-webkit-background-clip: text;
+-webkit-text-fill-color: #0000;
+color: #0000;
+}
+
+.footer-hider {
+  display: none;
+}
+
 
 /*-- button ---*/
 
@@ -169,6 +180,8 @@ text-align: center;
 -moz-transition: all 0.4s ease-out;
 -o-transition: all 0.4s ease-out;
 transition: all 0.4s ease-out;
+position: relative;
+z-index: 1;
 }
 
 .header-main{
@@ -242,7 +255,7 @@ position: relative;
 }
 
 .main-menu li a:hover{
-color: #AE0000;
+color: #9A0000;
 }
 
 .main-menu li a small{
@@ -1065,6 +1078,498 @@ font-size: 15px;
 margin-bottom: 12px;
 height: 38px;
 }
+
+/*------------*/
+
+.subheader{
+  position: relative;
+}
+
+.subheader:before {
+  background: rgb(0 0 0 / 40%);
+  bottom: 0;
+  content: "";
+  height: 100%;
+  left: 0;
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 100%;
+  z-index: 0;
+}
+
+.subheader .img-responsive{
+  width: 100%;
+}
+
+.subheader-text{
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  z-index: 1;
+  width: 500px;
+  padding: 0 12px;
+}
+
+.subheader-head{
+  font-size: 44px;
+  color: #ffffff;
+  margin-bottom: 8px;
+  line-height: 1.2;
+  text-transform: capitalize;
+  font-family: "Futura PT Medium";
+}
+
+.subheader-text ul li{ 
+display: inline-block;
+color: #fff;
+font-size: 15px;
+margin-right: 10px;
+}
+
+.subheader-text ul li:last-child{ 
+margin: 0;
+}
+
+.subheader-text ul li a{ 
+color: #fff;
+transition: all 0.2s ease-In;
+}
+
+.subheader-text ul li a:hover{ 
+color: #AB8744;
+}
+
+
+.pagebanner .subheader-head {
+    text-transform: uppercase;
+    letter-spacing: 4px;
+}
+
+.pagebanner span {
+  text-transform: uppercase;
+  font-size: 18px;
+  color: #ffffff;
+  margin-bottom: 8px;
+  line-height: 1.2;
+  font-family: "Futura PT Medium";
+  display: block;
+}
+
+/*--*/
+
+.contactpage{
+  margin: 60px 0px;
+}
+
+.contact-detail{
+  text-align: center;
+  border-bottom: 1px solid #EFE8DF;
+  padding-bottom: 50px;
+  margin-bottom: 50px;
+}
+
+.contact-detail p{
+    margin: 10px 0 0;
+}
+
+.divider-shape{
+  width: 260px;
+}
+
+.contact-detail ul{
+  margin-top: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.contact-detail ul li img{
+    width: 25px;
+    margin-right: 8px;
+}
+
+.contact-detail ul li{
+  color: rgb(0 0 0 / 70%);
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+}
+
+.contact-detail ul li a{
+  color: rgb(0 0 0 / 70%);
+  font-size: 15px;
+  transition: all 0.2s ease-In;
+}
+
+.contact-detail ul li a:hover {
+    color: #9A0000;
+}
+
+
+.contact-form .form-control {
+  border-color: rgb(0 0 0 / 60%);
+  box-shadow: none;
+  color: rgb(0 0 0 / 70%);
+  font-size: 15px;
+  height: 48px;
+  margin-bottom: 20px;
+  background: #FBFCFC;
+  border-radius: 8px;
+}
+
+.contact-form .form-control::placeholder {
+  font-size: 14px;     
+}
+
+.contact-form textarea {
+    height: 120px !important;
+}
+
+.contact-form select {
+    -webkit-appearance: auto;
+    appearance: auto;
+}
+
+.contact-form .default-btn{
+  width: 100%;
+}
+
+
+
+.aboutpage-year{
+margin: 60px 0px;
+}
+
+.aboutyear-text{
+text-align: center;
+}
+
+.aboutyear-text .heading {
+  margin-bottom: 8px;
+}
+
+.aboutyear-text .img-responsive{
+  margin: 70px auto 20px;
+  width: 84%;
+}
+
+.aboutyear-subhead{
+  font-family: "Futura PT Medium";
+  margin: 4px 0 0;
+  font-size: 18px;
+  text-transform: capitalize;
+}
+
+.aboutyear-image{
+  overflow: hidden;
+}
+
+.aboutyear-image img{
+  display: block;
+  max-width: 100%;
+  height: auto;
+  width: 75%;
+  margin: 50px auto;
+}
+
+
+
+.aboutemotion-text{
+    padding-left: 20px;
+}
+
+.aboutemotion-text .heading {
+    margin-bottom: 30px;
+}
+
+.aboutemotion-text .gradient-color{
+  font-family: "Futura PT Medium";
+  font-size: 17px;
+  margin-bottom: 13px;
+}
+
+.aboutemotion-text p:last-child {
+margin: 0;
+}
+
+
+.aboutpage-state{
+overflow: hidden;
+}
+
+.aboutstate-img1{
+width: 92%;
+}
+
+.aboutstate-img2{
+  width: 80%;
+}
+
+.aboutstate-text .heading{
+  margin-bottom: 8px;
+}
+
+.aboutstate-text p{
+  margin-bottom: 0px;
+}
+
+
+
+.aboutpage-piece{
+  margin: 60px 0px;
+}
+
+.aboutpage-piece .gradient-color{
+  text-align: center;
+  text-transform: uppercase;
+  font-size: 32px;
+  margin: 20px 0 0;
+}
+
+.aboutpiece-slider .slick-slide > div {
+    padding: 0px 12px;
+}
+
+.aboutpiece-slidebox a{
+position: relative;
+overflow: hidden;
+}
+
+.aboutpiece-slidebox a::before {
+content: "";
+position: absolute;
+width: 100%;
+height: 40%;
+left: 0;
+right: 0;
+bottom: 0;
+background: linear-gradient(180deg, transparent, rgb(0 0 0 / 70%) 90%);
+transition: all 0.4s ease-in-out;
+opacity: 0;
+}
+
+.aboutpiece-slidebox .img-responsive{
+width: 100%;
+}
+
+.aboutpiece-slidebox .heading {
+  color: #fff;
+  font-size: 32px;
+  margin-bottom: 0px;
+  position: absolute;
+  padding: 0 15px 18px;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  text-align: center;
+  z-index: 1;
+  width: 100%;
+  transition: all 0.4s ease-in-out;
+  transform: translateY(40px);
+  opacity: 0;
+}
+
+.aboutpiece-slidebox:hover .heading {
+opacity: 1;
+transform: translateY(0px);
+} 
+
+.aboutpiece-slidebox a:hover::before {
+opacity: 1;
+}
+
+.aboutpiece-head{
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.aboutpiece-head .heading {
+    margin-bottom: 5px;
+}
+
+
+.aboutpage-video{
+  margin: 60px 0px;
+  position: relative;
+}
+
+.aboutpage-video::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 60%;
+  left: 0;
+  right: 0;
+  top: 50%;
+  background: linear-gradient(0deg, #00000000, rgb(0 0 0 / 40%), #00000000);
+  transform: translateY(-50%);
+}
+
+.about-videobox{
+  position: absolute;
+  z-index: 1;
+  left: 50%;
+  top: 50%;
+  transform: translateX(-50%) translateY(-50%);
+  display: flex;
+  align-items: center;
+}
+
+.about-videobox span{
+    font-family: "Futura PT Medium";
+    font-size: 38px;
+    text-transform: capitalize;
+    color: #fff;
+}
+
+.video-play-button {
+  position: relative;
+  z-index: 1;
+  box-sizing: content-box;
+  display: inline-block;
+  width: 20px;
+  height: 19px;
+  border-radius: 50%;
+  padding: 18px 20px 18px 28px;
+  margin: 0 20px;
+}
+
+.video-play-button:before {
+content: "";
+position: absolute;
+z-index: 0;
+left: 50%;
+top: 50%;
+transform: translateX(-50%) translateY(-50%);
+display: block;
+width: 70px;
+height: 70px;
+background: #fff;
+border-radius: 50%;
+animation: pulse-border 1500ms ease-out infinite;
+}
+
+.video-play-button:after {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  left: 50%;
+  top: 50%;
+  transform: translateX(-50%) translateY(-50%);
+  display: block;
+  width: 70px;
+  height: 70px;
+  background: rgb(86 86 86 / 30%);
+  border-radius: 50%;
+  transition: all 200ms;
+  border: 1px solid #ffffff;
+  backdrop-filter: blur(3px);
+}
+
+.video-play-button span {
+display: block;
+position: relative;
+z-index: 3;
+width: 0;
+height: 0;
+border-left: 18px solid #ffffff;
+border-top: 10px solid transparent;
+border-bottom: 10px solid transparent;
+}
+
+@keyframes pulse-border {
+    0% {
+    transform: translateX(-50%) translateY(-50%) translateZ(0) scale(1);
+    opacity: 1;
+    }
+    100% {
+    transform: translateX(-50%) translateY(-50%) translateZ(0) scale(1.8);
+    opacity: 0;
+    }
+}
+
+/*---*/
+
+.error-page{
+  background: url(../public/image/error-back.webp) no-repeat;
+  background-size: cover;
+  height: 100vh;
+  margin-top: -129px;
+  padding-top: 129px;
+  position: relative;
+}
+
+.errorbox{
+  height: 100%;
+  width: 1140px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;  
+  padding: 40px 0px;
+}
+
+.error-textbox{
+  text-align: center;
+}
+
+.error-textbox h1, .error-textbox h2{
+  text-transform: uppercase;
+  font-size: 62px;
+  margin: 0;
+  line-height: 1;
+}
+
+.error-textbox img{
+    width: 400px;
+    margin: 30px auto;
+}
+
+.error-buttonbox{
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.error-buttonbox .default-btn:nth-child(2) {
+  border-color: rgb(0 0 0 / 60%);
+  color: #9A0000;
+}
+
+.error-buttonbox .default-btn:hover:nth-child(2) {
+  color: #ffffff;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

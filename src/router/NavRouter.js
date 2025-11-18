@@ -2,6 +2,10 @@ import ScrollToTop from "../hooks/ScrollToTop";
 import UserLayout from "./UserLayout";
 import { Routes, Route, Navigate } from 'react-router-dom';
 import Home from "../pages/Home/Home"
+import Contact from "../pages/Contact/Contact";
+import About from "../pages/About/About";
+import Error from "../pages/404/Error";
+import Collaboration from "../pages/Collaboration/Collaboration";
 
 export default function NavRouter() {
   return (
@@ -10,13 +14,17 @@ export default function NavRouter() {
     <Routes> 
         <Route path="/" element={<UserLayout />}>
             <Route index element={<Home />} />
+            <Route path="contact" element={<Contact/>} />
+            <Route path="about" element={<About/>} />
+            <Route path="collaboration" element={<Collaboration/>} />
+
         </Route>
 
         {/* Routes without footer*/}
         <Route element={<UserLayout footerHide="footer-hider" />}>
-          {/* <Route path="404" element={<Error/>} />
+          <Route path="404" element={<Error/>} />
           <Route path="*" element={<Navigate to={"/404"}/> }/>
-          <Route path="thankyou" element={<Thankyou />} /> */}
+          {/* <Route path="thankyou" element={<Thankyou />} /> */}
         </Route>
     </Routes>
     </>

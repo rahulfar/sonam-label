@@ -42,6 +42,8 @@
 
 .videoslider-inner p{ font-size: 13px;}
 
+.contact-detail ul li img { width: 20px; margin-right: 5px;}
+
 }
 
 
@@ -81,7 +83,12 @@
   .footer-social { padding: 15px 12px; margin-top: 30px;}
   .footer-logo p { width: auto;}
   .footer-logo img { width: 100px;}
-  
+
+  .subheader-head { font-size: 36px;}
+
+  .contact-detail ul li img { width: 20px; margin-right: 5px;}
+  .contact-detail ul li a, .contact-detail ul li { font-size: 14px;}
+
 }
 
 
@@ -155,6 +162,18 @@
   .footer-logo div:nth-child(2){flex: 1 1 50%;}
   .footer-logo div:nth-child(3){flex: 1 1 50%; padding-left: 10px;}
   .footer-logo p { width: auto;}
+
+  .subheader-text {width: 430px;}
+  .subheader-head { font-size: 30px;}
+  .subheader .img-responsive { height: 400px; object-fit: cover;}
+
+  .contactpage { margin: 40px 0px 50px;}
+  .divider-shape { width: 190px;}
+  .contact-detail ul { margin-top: 10px; flex-wrap: wrap;}
+  .contact-detail ul li { margin-top: 20px;}
+  .contact-detail ul li:nth-child(1), .contact-detail ul li:nth-child(2) {flex: 1 1 50%;}
+  .contact-detail ul li:nth-child(3) {flex: 1 1 100%;}
+  .contact-detail { padding-bottom: 30px; margin-bottom: 30px;}
 
 }
 
@@ -245,5 +264,23 @@
   .footer-logo div:nth-child(2){flex: 1 1 50%;}
   .footer-logo div:nth-child(3){flex: 1 1 50%; padding-left: 10px;}
   .footer-logo p { width: auto;}
+
+  .subheader-text { width: 100%;}
+  .subheader-head { font-size: 26px;}
+  .subheader .img-responsive { height: 350px; object-fit: cover;}
+
+  .contactpage { margin: 40px 0px 50px;}
+  .divider-shape { width: 190px;}
+  .contact-detail ul { margin-top: 10px; flex-direction: column;}
+  .contact-detail ul li { margin-top: 13px;}
+  .contact-detail ul li img { width: 23px;}
+  .contact-detail { padding-bottom: 30px; margin-bottom: 30px;}
+
+
+
+
+
+
+
    
 }

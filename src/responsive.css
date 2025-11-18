@@ -44,12 +44,18 @@
 
 .contact-detail ul li img { width: 20px; margin-right: 5px;}
 
+.errorbox { width: 960px;}
+.error-textbox img { width: 350px; margin: 22px auto;}
+.error-textbox h1, .error-textbox h2 { font-size: 44px;}
+
+
 }
 
 
 @media (min-width: 1200px) and (max-width: 1200px){
 
 .videoslider-inner p{ font-size: 15px;}
+.errorbox { width: 1140px;}
     
 }
 
@@ -88,6 +94,11 @@
 
   .contact-detail ul li img { width: 20px; margin-right: 5px;}
   .contact-detail ul li a, .contact-detail ul li { font-size: 14px;}
+
+  .error-page { margin-top: -112px; padding-top: 112px;}
+  .errorbox { width: 720px;}
+  .error-textbox img { width: 320px; margin: 22px auto;}
+  .error-textbox h1, .error-textbox h2 { font-size: 44px;}
 
 }
 
@@ -174,6 +185,19 @@
   .contact-detail ul li:nth-child(1), .contact-detail ul li:nth-child(2) {flex: 1 1 50%;}
   .contact-detail ul li:nth-child(3) {flex: 1 1 100%;}
   .contact-detail { padding-bottom: 30px; margin-bottom: 30px;}
+
+  .craftpage-content { margin: 50px 0px;}
+
+  .collabpage-name { margin: 50px 0px;}
+  .collabname-text .heading { margin-bottom: 12px;}
+  .collabname-image { margin: 30px 0 35px;}
+  .collabpage-slider { margin-bottom: 50px;}
+
+  .error-page { margin-top: -99px; padding-top: 99px;}
+  .errorbox { width: 540px;}
+  .error-textbox img { width: 320px; margin: 22px auto;}
+  .error-textbox h1, .error-textbox h2 { font-size: 40px;}
+  .error-buttonbox { margin-top: 30px;}
 
 }
 
@@ -266,7 +290,8 @@
   .footer-logo p { width: auto;}
 
   .subheader-text { width: 100%;}
-  .subheader-head { font-size: 26px;}
+  .subheader-head { font-size: 26px; margin-bottom: 6px;}
+  .subheader-text span { font-size: 12px; margin-bottom: 6px;}
   .subheader .img-responsive { height: 350px; object-fit: cover;}
 
   .contactpage { margin: 40px 0px 50px;}
@@ -276,11 +301,24 @@
   .contact-detail ul li img { width: 23px;}
   .contact-detail { padding-bottom: 30px; margin-bottom: 30px;}
 
+  .craftpage-content { margin: 50px 0px;}
 
+  .collabpage-name { margin: 50px 0px;}
+  .collabname-text .heading { margin-bottom: 12px;}
+  .collabname-image { margin: 30px 0 35px;}
+  .collabpage-slider { margin-bottom: 50px;}
 
+  .error-page { margin-top: -98px; padding-top: 98px;}
+  .errorbox { width: 100%;}
+  .error-textbox img { width: 260px; margin: 22px auto;}
+  .error-textbox h1, .error-textbox h2 { font-size: 36px;}
+  .error-buttonbox { margin-top: 30px;}
 
-
-
+  .aboutpage-year { margin: 50px 0px;}
+  .aboutyear-subhead { margin: 0px; font-size: 16px;}
+  .aboutyear-image img { width: 70%; margin: 30px auto;}
+  .aboutyear-text .img-responsive { margin: 40px auto 20px; width: 84%;}
+  
 
    
 }

@@ -1,18 +1,21 @@
 import React from 'react'
-import Pagebanner from '../../component/Pagebanner'
+import Subheader from '../../component/Subheader'
+import CollaborationContent from './CollaborationContent'
+import CollaborationSlider from './CollaborationSlider'
 
 export default function Collaboration() {
-    const bannerData = {
+    const subheadData = {
       image: '../image/collaboration-banner.webp',
       title: 'World of Sonam Label’s',
-      heading: 'Collaborations',
+      heading: 'Collaboration',
       pagename: 'Collaboration',
     }
 
   return (
     <>
-      <Pagebanner bannerData={bannerData}/>
-
+      <Subheader subheadData={subheadData}/>
+      <CollaborationContent/>
+      <CollaborationSlider/>
     </>
   )
 }

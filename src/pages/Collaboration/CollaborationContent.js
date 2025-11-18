@@ -1,0 +1,37 @@
+import React from 'react'
+import { Link } from "react-router-dom";
+
+export default function CollaborationContent() {
+  return (
+    <>
+    <section className="collabpage-name">
+        <div className="container">
+            <div className="row justify-content-center">
+                <div className="col-lg-10 col-md-10">
+                    <div className="collabname-text">
+                        <h1 className="heading">Sana Raees Khan x Sonam’s Label</h1>
+
+                        <p>“A collaboration that celebrates elegance, confidence, and effortless style. Sana Raees Khan joins hands with Sonam Label to create a collection that’s close to the heart blending timeless design with a touch of modern flair.”</p>
+
+                        <p>Each outfit tells a story of grace, strength, and individuality. From soft, flowy silhouettes to statement pieces that turn heads, every detail has been thoughtfully crafted to make you feel your most authentic self. Rich fabrics, hand-done embellishments, and soothing yet striking colors come together to reflect both Sana’s personal charm and Sonam Label’s contemporary aesthetic. Whether it’s a casual brunch or a festive evening, these pieces are made to move with you and make you shine.</p>
+                   
+                        <Link className="default-btn red-default">Explore</Link>
+
+                        <div className='collabname-image'>
+                            <img src="/image/collab-1.webp" className="img-responsive wow animate__animated animate__fadeInLeft" data-wow-duration="1.2s" data-wow-delay="0.4s" alt="collaboration" loading="lazy"/>
+                            <img src="/image/collab-2.webp" className="img-responsive wow animate__animated animate__fadeInRight" data-wow-duration="1.2s" data-wow-delay="0.4s" alt="collaboration" loading="lazy"/>
+                        </div>
+
+                        <h2 className="heading">Adhyata Designs x Sonam’s Label</h2>
+                        <p className="wow animate__animated animate__fadeInUp" data-wow-duration="1.2s" data-wow-delay="0.3s">“A collaboration that celebrates artistry, grace, and modern sophistication. Adhyata Designs joins hands with Sonam’s Label to present a collection that beautifully blends intricate craftsmanship with contemporary silhouettes a seamless fusion of timeless tradition and fresh, modern energy.”</p>
+
+                        <p className="wow animate__animated animate__fadeInUp" data-wow-duration="1.2s" data-wow-delay="0.3s">Each piece tells a story of refinement, confidence, and individuality. From delicate hand-embroidered details to statement cuts that exude effortless charm, every design is crafted to bring out your inner radiance. Luxurious textures, rich hues, and exquisite finishing come together to embody Adhyata’s artisanal legacy and Sonam’s modern aesthetic. Whether it’s an intimate gathering, a festive celebration, or a special moment worth remembering, these creations are made to move with you and make you shine a perfect harmony of tradition and trend.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    </>
+  )
+}

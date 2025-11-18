@@ -1142,13 +1142,7 @@ transition: all 0.2s ease-In;
 color: #AB8744;
 }
 
-
-.pagebanner .subheader-head {
-    text-transform: uppercase;
-    letter-spacing: 4px;
-}
-
-.pagebanner span {
+.subheader-text span {
   text-transform: uppercase;
   font-size: 18px;
   color: #ffffff;
@@ -1256,6 +1250,10 @@ text-align: center;
   width: 84%;
 }
 
+.aboutyear-text p:last-child{
+  margin: 0px;
+}
+
 .aboutyear-subhead{
   font-family: "Futura PT Medium";
   margin: 4px 0 0;
@@ -1320,6 +1318,10 @@ width: 92%;
 
 .aboutpage-piece{
   margin: 60px 0px;
+}
+
+.aboutpiece-slider{
+position: relative;
 }
 
 .aboutpage-piece .gradient-color{
@@ -1406,6 +1408,10 @@ opacity: 1;
   top: 50%;
   background: linear-gradient(0deg, #00000000, rgb(0 0 0 / 40%), #00000000);
   transform: translateY(-50%);
+}
+
+.aboutpage-video .img-responsive{
+width: 100%;
 }
 
 .about-videobox{
@@ -1510,7 +1516,7 @@ border-bottom: 10px solid transparent;
   align-items: center;
   justify-content: center;
   flex-direction: column;  
-  padding: 40px 0px;
+  padding: 40px 12px;
 }
 
 .error-textbox{
@@ -1547,33 +1553,100 @@ border-bottom: 10px solid transparent;
 }
 
 
+.collabpage-name{
+  margin: 60px 0px;
+}
+
+.collabname-text{
+  text-align: center;
+}
+
+.collabname-text .heading{
+  margin-bottom: 25px;
+  text-transform: uppercase;
+}
+
+.collabname-text p:last-child {
+  margin: 0;
+}
+
+.collabname-text .default-btn {
+  margin-top: 10px;
+}
+
+.collabname-image{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 30px 0 50px;
+  overflow: hidden;
+}
+
+.collabname-image img{
+    width: 48.6%;
+}
+
+.collabpage-slider{
+    margin-bottom: 60px;
+}
+
+.collabpage-slider .slick-slide > div {
+    padding: 0px 12px;
+}
+
+
+.craftpage-content{
+margin: 60px 0px;
+text-align: center;
+}
+
+.craftpage-content p:last-child {
+  margin: 0;
+}
+
+.craftpage-image img{
+  width: 100%;
+}
 
 
 
+.blogpage{
+  margin: 60px 0px;
+}
 
+.blogcard-row{
+  align-items: start;
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 25px;
+}
 
+.bloglist-box{
+  width: 50%;
+  padding: 0 12px;
+  margin-bottom: 30px;
+}
 
+.bloglist-box img{
+border-radius: 6px;
+}
 
+.bloglist-box span{
+  color: #000;
+  font-family: "Futura PT Medium";
+  display: block;
+  line-height: 1.2;
+  font-size: 24px;
+  margin: 10px 0 8px;
+  transition: all .2s ease-In-Out;
+}
 
+.bloglist-box:hover span{
+  color: #AE0000;
+}
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+.bloglist-box p{
+margin: 0;
+}
 
 

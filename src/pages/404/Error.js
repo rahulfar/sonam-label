@@ -1,5 +1,4 @@
 import { Link } from "react-router-dom";
-import Icons from "../../myIcon/Icons";
 
 export default function Error() {
   return (

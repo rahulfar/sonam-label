@@ -7,11 +7,11 @@ export default function AboutEmotion() {
         <div className="container">
             <div className="row align-items-center">
 
-                <div className="col-lg-5">
+                <div className="col-lg-5 col-md-5 order-2 order-md-1 order-lg-1">
                     <img src="/image/sonam.webp" className="img-responsive" alt="about" loading="lazy"/>
                 </div>
 
-                <div className="col-lg-7">
+                <div className="col-lg-7 col-md-7 order-1 order-md-2 order-lg-2">
                     <div className="aboutemotion-text wow animate__animated animate__fadeInUp" data-wow-duration="1s" data-wow-delay="0.1s">
                         <h4 className="heading">Bespoke Emotions</h4>
                         <p className='gradient-color'>“Craft is The Soul Made Tangible.”</p>

@@ -6,8 +6,10 @@ import "./responsive.css";
 import Router from './router/NavRouter';
 import { ToastContainer } from 'react-toastify';
 import { useEffect } from 'react';
+import { useLocation } from "react-router-dom";
 
 function App() {
+  const location = useLocation();
   
   useEffect(() => {
     if (!sessionStorage.getItem("first_landing_url")) {
@@ -15,10 +17,26 @@ function App() {
     }
   }, []);
 
+
+  const NormalizeTrailingSlash = () => {
+  useEffect(() => {
+      if (location.pathname !== '/' && location.pathname.endsWith('/')) {
+        window.history.replaceState(
+          null,
+          '',
+          location.pathname.slice(0, -1) + location.search + location.hash
+        );
+      }
+    }, []);
+
+    return null;
+  };
+
   return (
     <div className="App">
-      <ToastContainer/>
+      <NormalizeTrailingSlash/>
       <Router />
+      <ToastContainer/>
     </div>
   );
 }

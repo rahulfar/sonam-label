@@ -22,7 +22,7 @@ export default function AboutEach() {
     responsive: [
         {
           breakpoint: 991,
-          settings: { slidesToShow: 2, draggable: true, swipe: true, autoplay: true, },
+          settings: { slidesToShow: 3, draggable: true, swipe: true, autoplay: true, },
         },
         {
             breakpoint: 767,

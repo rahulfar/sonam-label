@@ -34,11 +34,12 @@ export default function Footer({footerHide}) {
                         <div className="col-lg-3 col-md-3 col-6">
                             <h4 className="footer-linkhead">Quick Links</h4>
                             <ul className="footer-links">
-                              <li><Link to={"/"}>About</Link></li>
-                              <li><Link to={"/"}>Collaborations</Link></li>
+                              <li><Link to={"/about"}>About</Link></li>
+                              <li><Link to={"/collaboration"}>Collaborations</Link></li>
                               <li><Link to={"/"}>Media wall</Link></li>
                               <li><Link to={"/"}>Occasion</Link></li>
-                              <li><Link to={"/"}>Contact</Link></li>
+                              <li><Link to={"/blog"}>Blog</Link></li>
+                              <li><Link to={"/contact"}>Contact</Link></li>
                             </ul>
                         </div>
 

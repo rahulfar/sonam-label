@@ -6,7 +6,7 @@ export default function AboutYear() {
     <section className="aboutpage-year">
         <div className="container">
             <div className="row justify-content-center">
-                <div className="col-lg-10">
+                <div className="col-lg-10 col-md-10">
                     <div className="aboutyear-text">
                         <h1 className="heading gradient-color">Sonam Label</h1>
                         <p className='aboutyear-subhead'>Craftsmanship, heritage, consciousness, and harmony lie at the heart of Our work.</p>

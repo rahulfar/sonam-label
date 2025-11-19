@@ -8,6 +8,7 @@ import Error from "../pages/404/Error";
 import Collaboration from "../pages/Collaboration/Collaboration";
 import CraftPreservation from "../pages/CraftPreservation/CraftPreservation";
 import Blog from "../pages/Blog/Blog";
+import BlogDetail from "../pages/BlogDetail/BlogDetail";
 
 export default function NavRouter() {
   return (
@@ -21,6 +22,8 @@ export default function NavRouter() {
             <Route path="collaboration" element={<Collaboration/>} />
             <Route path="craft-preservation" element={<CraftPreservation/>} />
             <Route path="blog" element={<Blog/>} />
+            <Route path="blog-detail" element={<BlogDetail/>} />
+
         </Route>
 
         {/* Routes without footer*/}

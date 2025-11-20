@@ -6,7 +6,7 @@ export default function CraftPreservation() {
     const subheadData = {
       image: '../image/craft-banner.webp',
       title: 'World of Sonam Label’s',
-      heading: 'Craft Preservation',
+      heading: 'Honouring Craft, Elevating Couture Legacy',
       pagename: 'Craft Preservation',
     }
 

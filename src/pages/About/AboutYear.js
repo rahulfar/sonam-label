@@ -9,23 +9,23 @@ export default function AboutYear() {
                 <div className="col-lg-10 col-md-10">
                     <div className="aboutyear-text">
                         <h1 className="heading gradient-color">Sonam Label</h1>
-                        <p className='aboutyear-subhead'>Craftsmanship, heritage, consciousness, and harmony lie at the heart of Our work.</p>
+                        <p className='aboutyear-subhead'>Where every bride finds her story, and every mother finds her peace.</p>
                         
                         <div className='aboutyear-image'>
                             <img src="/image/year.webp" alt="year" className="wow animate__animated animate__fadeInUp" data-wow-duration="1.1s" data-wow-delay="0.2s" loading="lazy"/>
                         </div>
 
-                        <p>Born in India, Sonam grew up surrounded by textiles, craft, and the quiet rhythm of handmade artistry. Her early years were shaped by stories of artisans, traditions passed through generations, and the evolving language of Indian design. Educated in fashion and driven by curiosity, she sought to blend India’s cultural roots with contemporary sensibilities, creating a language of clothing that feels both grounded and global.</p>
+                        <p>There are days that define a family - the day a daughter becomes a bride is one of them. At Sonam Label, our journey began in 2012 with a belief that a bridal ensemble is not created; it is understood. It carries emotions unspoken, dreams unfolding, and the gentle pride in a mother’s eyes as she watches her little girl step into a new world. Over the years, we haven’t just designed outfits - we’ve walked alongside families through the excitement, the chaos, the fittings, the tears, the laughter, and the moments that become memories. Every piece begins with a pause, a conversation, a feeling - because no two brides are the same, and no two families love in the same way.</p>
 
-                        <p>Her journey reflects a deep respect for authenticity and process. From studying traditional techniques to reimagining them with modern silhouettes, she found beauty in balance between the old and the new, the mindful and the modern. Each creation became a dialogue between craft and consciousness, inspired by travel, textures, and human connection.</p>
+                        <p>Our work is shaped by the women who trust us: the bride who wants to feel like herself, the mother wishing for perfection “just once,” and the family hoping their story is woven into every thread. Sonam Label stands as a quiet promise - to honour your emotions and craft ensembles that feel like home, celebration, and destiny. We don’t dress brides; we dress moments - the ones that live in photographs, in families, and in hearts.</p>
                    
 
                         <img src="/image/about-design.webp" className="img-responsive" alt="about" loading="lazy"/>
 
-                        <h2 className="heading">Rooted in Conscious Design</h2>
-                        <p className="wow animate__animated animate__fadeInUp" data-wow-duration="1.2s" data-wow-delay="0.4s">Founded with a vision to celebrate mindful craftsmanship, Sonam Label emerged as a space where heritage meets innovation. Every collection honors artisanship and traceability, weaving together natural fabrics, thoughtful details, and ethical production. The label’s philosophy lies in creating pieces that transcend seasons garments that tell stories of the maker, the material, and the mindful journey from thread to form.</p>
+                        <h2 className="heading">Rooted in Timeless Emotion</h2>
+                        <p className="wow animate__animated animate__fadeInUp" data-wow-duration="1.2s" data-wow-delay="0.4s">Every creation at Sonam Label begins with a feeling - a moment, a memory, or a dream a bride carries close to her heart. Our inspiration comes from the women who walk into our studio, their hopes, their quiet anxieties, and the stories they wish their wedding ensemble to hold. We shape our designs not from trends, but from emotions that deserve to be cherished.</p>
 
-                        <p className="wow animate__animated animate__fadeInUp" data-wow-duration="1.1s" data-wow-delay="0.5s">Through its slow and soulful approach, Sonam Label continues to redefine contemporary Indian wear not as fashion for a moment, but as expressions of identity, emotion, and enduring elegance.</p>
+                        <p className="wow animate__animated animate__fadeInUp" data-wow-duration="1.1s" data-wow-delay="0.5s">At Sonam Label, timeless elegance is created one outfit at a time. Each piece is crafted to make a bride feel understood, to reassure her mother, and to become an heirloom of love, comfort, and unforgettable moments.</p>
                     </div>
                 </div>
 

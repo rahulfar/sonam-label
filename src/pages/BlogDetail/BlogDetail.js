@@ -65,7 +65,7 @@ export default function BlogDetail() {
 
                         <div className="blogdetail-social">
                             <Link to={"https://www.facebook.com/profile.php?id=61561567174333"} target="_blank" aria-label="Facebook"><Icons name="facebook"/></Link>
-                            <Link to={"https://www.instagram.com/sonamlabel"} target="_blank" aria-label="instagram"><Icons name="instagram"/></Link>
+                            <Link to={"https://www.instagram.com/sonamslabel"} target="_blank" aria-label="instagram"><Icons name="instagram"/></Link>
                             <Link to={"https://www.pinterest.com/sonamlabel"} target="_blank" aria-label="pinterest"><Icons name="pinterest"/></Link>
                             <Link to={"https://www.youtube.com/@SonamLabel"} target="_blank" aria-label="youtube"><Icons name="youtube"/></Link>
                         </div>

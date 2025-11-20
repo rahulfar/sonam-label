@@ -4,7 +4,7 @@ import Icons from "../../myIcon/Icons";
 import Slider from "react-slick";
 import { Modal } from "react-bootstrap";
 
-export default function HomeVideoslider({ show, onHide }) {
+export default function HomeVideoslider() {
   const sliderRef = useRef(null);
   const [modalShow, setModalShow] = useState(false);
   const [activeVideo, setActiveVideo] = useState("");
@@ -15,31 +15,25 @@ export default function HomeVideoslider({ show, onHide }) {
         image: "/image/videothumb-1.webp",
         description: "Sonams Label Was Featured In Bigg Boss 17 Ft. Sana Raees Khan",
         title: "Bb17 X Sonams Label",
-        videoLink: "https://www.youtube.com/embed/2JreSRKamIo"
-    },
-    {
-        image: "/image/videothumb-2.webp",
-        description: "Sonams Label Was Featured In Bigg Boss 17 Ft. Sana Raees Khan",
-        title: "Engagement Ceremony",
-        videoLink: "https://www.youtube.com/embed/khABRFpw7ik"
+        videoLink: "../video/bigg-boss.mp4"
     },
     {
         image: "/image/videothumb-3.webp",
-        description: "Sonams Label Was Featured In Bigg Boss 17 Ft. Sana Raees Khan",
-        title: "Phere Ceremony",
-        videoLink: "https://www.youtube.com/embed/khABRFpw7ik"
-    },
-    {
-        image: "/image/videothumb-4.webp",
-        description: "Sonams Label Was Featured In Bigg Boss 17 Ft. Sana Raees Khan",
-        title: "The Big Awards",
-        videoLink: "https://www.youtube.com/embed/khABRFpw7ik"
+        description: "Words of Affirmation and trust from the very first client",
+        title: "Words of Trust",
+        videoLink: "../video/words-trust.mp4"
     },
     {
         image: "/image/videothumb-2.webp",
-        description: "Sonams Label Was Featured In Bigg Boss 17 Ft. Sana Raees Khan",
-        title: "Engagement Ceremony",
-        videoLink: "https://www.youtube.com/embed/khABRFpw7ik"
+        description: "A heartfelt testimonial celebrating Sonam’s couture artistry",
+        title: "Crafted With Pure Trust",
+        videoLink: "../video/crafted-with-trust.mp4"
+    },
+    {
+        image: "/image/videothumb-4.webp",
+        description: "Sonam was awarded Best Bridal and Groom Wear - Designer of the Year",
+        title: "The Big Awards",
+        videoLink: "../video/award.mp4"
     },
   ];
 

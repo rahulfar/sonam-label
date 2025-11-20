@@ -6,7 +6,7 @@ export default function Contact() {
 
     const subheadData = {
       image: '../image/contact-banner.webp',
-      heading: 'Your Journey to Timeless Elegance Begins Here',
+      heading: 'Your Dream Ensemble Is Just a Conversation Away',
       pagename: 'Contact Us',
     }
 
@@ -34,7 +34,7 @@ export default function Contact() {
                     <div className="contact-detail">
                         <h1 className="heading">Contact Us</h1>
                         <img src="/image/shape.webp" alt="shape" className='divider-shape' loading="lazy"/>
-                        <p>We'd love to hear from you. Fill out the form and we'll get in touch with you right away.</p>
+                        <p>From queries to couture - we’re here to help you shine, connect with us to bring your bridal story to life</p>
                         
                         <ul>
                             <li><img src="/image/phone.svg" alt="phone" loading="lazy"/>

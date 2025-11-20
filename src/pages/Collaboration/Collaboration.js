@@ -7,7 +7,7 @@ export default function Collaboration() {
     const subheadData = {
       image: '../image/collaboration-banner.webp',
       title: 'World of Sonam Label’s',
-      heading: 'Collaboration',
+      heading: 'A Showcase of Stars in Sonam’s Couture',
       pagename: 'Collaboration',
     }
 

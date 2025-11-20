@@ -36,7 +36,8 @@ export default function Footer({footerHide}) {
                             <ul className="footer-links">
                               <li><Link to={"/about"}>About</Link></li>
                               <li><Link to={"/collaboration"}>Collaborations</Link></li>
-                              <li><Link>Media wall</Link></li>
+                              <li><Link to={"/craft-preservation"}>Craft Preservation</Link></li>
+                              {/* <li><Link>Media wall</Link></li> */}
                               <li><Link>Occasion</Link></li>
                               <li><Link to={"/blog"}>Blog</Link></li>
                               <li><Link to={"/contact"}>Contact</Link></li>
@@ -72,7 +73,7 @@ export default function Footer({footerHide}) {
 
          <ul className="footer-social">
             <li><Link to={"https://www.facebook.com/profile.php?id=61561567174333"} target="_blank" aria-label="Facebook"><Icons name="facebook"/></Link></li>
-            <li><Link to={"https://www.instagram.com/sonamlabel"} target="_blank" aria-label="instagram"><Icons name="instagram"/></Link></li>
+            <li><Link to={"https://www.instagram.com/sonamslabel"} target="_blank" aria-label="instagram"><Icons name="instagram"/></Link></li>
             <li><Link to={"https://www.pinterest.com/sonamlabel"} target="_blank" aria-label="pinterest"><Icons name="pinterest"/></Link></li>
             <li><Link to={"https://www.youtube.com/@SonamLabel"} target="_blank" aria-label="youtube"><Icons name="youtube"/></Link></li>
           </ul>

@@ -16,7 +16,7 @@ export default function AboutStatement() {
             <div className="col-lg-4 col-sm-12 col-md-5">
                 <div className="aboutstate-text wow animate__animated animate__slideInRight" data-wow-duration="1.2s" data-wow-delay="0.1s">
                     <h3 className="heading">The Statement</h3>
-                    <p>Founded with a vision to celebrate mindful craftsmanship, the label embodies a harmonious blend of heritage and innovation. Each collection embraces authenticity and traceability, weaving natural fabrics, refined detailing, and conscious processes into timeless design. Every piece transcends seasons a narrative of the maker, the material, and the meaningful journey behind its creation.</p>
+                    <p>At Sonam Label, our vision is simple yet profound - to create pieces that honour the emotions behind a bride’s most cherished moments. Every design begins with intention, shaped by the stories families share and the meaning they hope their ensembles will carry. For us, clothing is not decoration; it is a vessel of identity, memory, and promise. Our purpose is to craft timeless pieces that make brides feel understood, mothers feel reassured, and every moment feel beautifully unforgettable.</p>
                 </div>
             </div>
 

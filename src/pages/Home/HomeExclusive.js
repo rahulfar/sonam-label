@@ -19,6 +19,14 @@ export default function HomeExclusive() {
     pauseOnHover: false,
     cssEase: "ease",
     responsive: [
+        // {
+        //     breakpoint: 2560,
+        //     settings: { slidesToShow: 3,}
+        // },
+        // {
+        //     breakpoint: 1440,
+        //     settings: { slidesToShow: 2,}
+        // },
         {
             breakpoint: 599,
             settings: { slidesToShow: 1,}
@@ -64,7 +72,7 @@ export default function HomeExclusive() {
                     <img src="/image/exclusive-slide-1.webp" className="img-responsive" alt="exclusive" loading="lazy"/>
                     <div>
                         <h4 className="heading">Banno</h4>
-                        <p>Exquisite red bridal lehenga</p>
+                        <p>Royal Grace, Redefined Always</p>
                         <Link className="default-btn">Know More</Link>
                     </div>
                 </div>
@@ -75,7 +83,7 @@ export default function HomeExclusive() {
                     <img src="/image/exclusive-slide-2.webp" className="img-responsive" alt="exclusive" loading="lazy"/>
                     <div>
                         <h4 className="heading">Kanak</h4>
-                        <p>Radiant yellow Haldi suit</p>
+                        <p>Wrapped in Haldi Radiance</p>
                         <Link className="default-btn">Know More</Link>
                     </div>
                 </div>
@@ -86,7 +94,7 @@ export default function HomeExclusive() {
                     <img src="/image/exclusive-slide-3.webp" className="img-responsive" alt="exclusive" loading="lazy"/>
                     <div>
                         <h4 className="heading">Anjum</h4>
-                        <p>tradition with a modern twist</p>
+                        <p>Celebrating Patterns of Love</p>
                         <Link className="default-btn">Know More</Link>
                     </div>
                 </div>
@@ -97,7 +105,7 @@ export default function HomeExclusive() {
                     <img src="/image/exclusive-slide-4.webp" className="img-responsive" alt="exclusive" loading="lazy"/>
                     <div>
                         <h4 className="heading">Ada</h4>
-                        <p>Radiant yellow Haldi suit</p>
+                        <p>Style Set to Rhythm</p>
                         <Link className="default-btn">Know More</Link>
                     </div>
                 </div>

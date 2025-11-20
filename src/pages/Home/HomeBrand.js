@@ -7,7 +7,7 @@ export default function HomeBrand() {
     <section className="banner-section">
         <div className="homebanner-text wow animate__animated animate__fadeInUp" data-wow-duration="1s" data-wow-delay="0.2s">
             <h2 className='heading'>The Brand</h2>
-            <p>Authentic Elegance, Royal Charm</p>
+            <p>Elegance Shaped From Your Story</p>
             <Link className="default-btn">Consult Now</Link>
         </div>
 

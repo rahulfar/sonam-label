@@ -11,9 +11,9 @@ export default function CollaborationContent() {
                     <div className="collabname-text">
                         <h1 className="heading">Sana Raees Khan x Sonam’s Label</h1>
 
-                        <p>“A collaboration that celebrates elegance, confidence, and effortless style. Sana Raees Khan joins hands with Sonam Label to create a collection that’s close to the heart blending timeless design with a touch of modern flair.”</p>
+                        <p>Sonam’s Label proudly collaborated with renowned public figure Sana Raees Khan during her journey in Bigg Boss 17, creating a standout fashion moment inside one of India’s most-watched reality spaces.</p>
 
-                        <p>Each outfit tells a story of grace, strength, and individuality. From soft, flowy silhouettes to statement pieces that turn heads, every detail has been thoughtfully crafted to make you feel your most authentic self. Rich fabrics, hand-done embellishments, and soothing yet striking colors come together to reflect both Sana’s personal charm and Sonam Label’s contemporary aesthetic. Whether it’s a casual brunch or a festive evening, these pieces are made to move with you and make you shine.</p>
+                        <p>Sana was featured wearing Sonam’s signature handcrafted ensemble, reflecting the brand’s commitment to refined craftsmanship, luxurious detailing, and timeless elegance. The collaboration highlighted how Sonam’s couture harmonises effortlessly with strong, dynamic personalities-bringing artistry, confidence, and individuality to the forefront. This moment not only showcased Sonam’s design vision on a national platform but also celebrated the power of couture in shaping unforgettable on-screen presence.</p>
                    
                         <Link className="default-btn red-default">Explore</Link>
 
@@ -23,7 +23,7 @@ export default function CollaborationContent() {
                         </div>
 
                         <h2 className="heading">Adhyata Designs x Sonam’s Label</h2>
-                        <p className="wow animate__animated animate__fadeInUp" data-wow-duration="1.2s" data-wow-delay="0.3s">“A collaboration that celebrates artistry, grace, and modern sophistication. Adhyata Designs joins hands with Sonam’s Label to present a collection that beautifully blends intricate craftsmanship with contemporary silhouettes a seamless fusion of timeless tradition and fresh, modern energy.”</p>
+                        <p className="wow animate__animated animate__fadeInUp" data-wow-duration="1.2s" data-wow-delay="0.3s">A collaboration that celebrates artistry, grace, and modern sophistication. Adhyata Designs joins hands with Sonam’s Label to present a collection that beautifully blends intricate craftsmanship with contemporary silhouettes a seamless fusion of timeless tradition and fresh, modern energy.</p>
 
                         <p className="wow animate__animated animate__fadeInUp" data-wow-duration="1.2s" data-wow-delay="0.3s">Each piece tells a story of refinement, confidence, and individuality. From delicate hand-embroidered details to statement cuts that exude effortless charm, every design is crafted to bring out your inner radiance. Luxurious textures, rich hues, and exquisite finishing come together to embody Adhyata’s artisanal legacy and Sonam’s modern aesthetic. Whether it’s an intimate gathering, a festive celebration, or a special moment worth remembering, these creations are made to move with you and make you shine a perfect harmony of tradition and trend.</p>
                     </div>

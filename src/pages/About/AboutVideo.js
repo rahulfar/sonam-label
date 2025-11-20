@@ -24,7 +24,7 @@ export default function AboutVideo() {
             <button className="popup-close" onClick={() => setModalShow(false)}><Icons name="cross" /></button>
             <iframe
             className="video-player"
-            src="https://www.youtube.com/embed/khABRFpw7ik?autoplay=1"
+            src="https://www.youtube.com/embed/CY5Co014CM8?autoplay=1"
             allow="autoplay; encrypted-media"
             allowFullScreen
             title="Video"

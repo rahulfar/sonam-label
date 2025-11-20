@@ -9,7 +9,7 @@ export default function HomeMessage() {
 
         <div className="homemessage-text wow animate__animated animate__slideInRight" data-wow-duration="1.1s" data-wow-delay="0.2s">
             <div>
-                <p>Sonam Label is a bridal couture house that transforms love, legacy, and artistry into timeless treasures luxurious yet versatile ensembles that embody tradition, modernity, and the royal elegance of every bride.</p>
+                <p>To every bride and every mother visiting, know this-your journey, your hopes, and your quiet expectations guide my hands. My work is simply an extension of your love and your dreams.</p>
                 <span>- Sonam Brahme</span>
             </div>
         </div>

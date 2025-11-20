@@ -14,11 +14,11 @@ export default function AboutEmotion() {
                 <div className="col-lg-7 col-md-7 order-1 order-md-2 order-lg-2">
                     <div className="aboutemotion-text wow animate__animated animate__fadeInUp" data-wow-duration="1s" data-wow-delay="0.1s">
                         <h4 className="heading">Bespoke Emotions</h4>
-                        <p className='gradient-color'>“Craft is The Soul Made Tangible.”</p>
+                        <p className='gradient-color'>“Emotion is the first stitch - everything else follows.”</p>
                         
-                        <p>With an innate love for handmade artistry, Sonam began her journey with a vision to preserve India’s craft heritage through a mindful, contemporary lens. What started as a fascination for textiles and traditional techniques soon evolved into a purpose-driven label rooted in authenticity and modern sensibility.</p>
+                        <p>Sonam designs with a rare combination of intuition and intention, driven by a desire to create pieces that feel personal, soulful, and truly unforgettable. Her techniques are rooted in precision, patience, and a deep respect for the moments her work becomes part of. As an upcoming luxury couturier, she chooses to remain selectively available, allowing her to pour undivided attention into every bride she works with.</p>
 
-                        <p>Available through select appointments, Sonam believes that true luxury lies in consciousness in garments created with patience, purity, and purpose. Each creation becomes a work of art that celebrates craftsmanship, individuality, and the enduring beauty of handmade design.</p>
+                        <p>This exclusivity is not about rarity - it is about responsibility. Every ensemble that leaves her studio carries the weight of her dedication, her vision, and her unwavering belief that luxury is not loud, but deeply felt. Each creation stands as a testament to her craft: thoughtful, intimate, and shaped by a love for the work that speaks louder than any introduction ever could.</p>
                     </div>
                 </div>
 

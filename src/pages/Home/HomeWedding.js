@@ -57,7 +57,7 @@ export default function HomeWedding() {
                     <img src="/image/wedding-slide-1.webp" className="img-responsive" alt="wedding" loading="lazy"/>
                     <div>
                         <h4 className="heading">Banno</h4>
-                        <p>Customised bridal wear</p>
+                        <p>Customised Bridal Wear</p>
                         <Link className="default-btn">Consult Now</Link>
                     </div>
                 </div>
@@ -68,7 +68,7 @@ export default function HomeWedding() {
                     <img src="/image/wedding-slide-2.webp" className="img-responsive" alt="wedding" loading="lazy"/>
                     <div>
                         <h4 className="heading">Mittrika</h4>
-                        <p>Customised bridal wear</p>
+                        <p>Couture Wear for Friends and Family</p>
                         <Link className="default-btn">Consult Now</Link>
                     </div>
                 </div>
@@ -79,18 +79,7 @@ export default function HomeWedding() {
                     <img src="/image/wedding-slide-3.webp" className="img-responsive" alt="wedding" loading="lazy"/>
                     <div>
                         <h4 className="heading">Riwaayat</h4>
-                        <p>Customised bridal wear</p>
-                        <Link className="default-btn">Consult Now</Link>
-                    </div>
-                </div>
-            </div>
-
-            <div>
-                <div className="wedding-slider">
-                    <img src="/image/wedding-slide-2.webp" className="img-responsive" alt="wedding" loading="lazy"/>
-                    <div>
-                        <h4 className="heading">Mittrika</h4>
-                        <p>Customised bridal wear</p>
+                        <p>Customised Gifting and Packaging</p>
                         <Link className="default-btn">Consult Now</Link>
                     </div>
                 </div>

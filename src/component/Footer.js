@@ -36,8 +36,8 @@ export default function Footer({footerHide}) {
                             <ul className="footer-links">
                               <li><Link to={"/about"}>About</Link></li>
                               <li><Link to={"/collaboration"}>Collaborations</Link></li>
-                              <li><Link to={"/"}>Media wall</Link></li>
-                              <li><Link to={"/"}>Occasion</Link></li>
+                              <li><Link>Media wall</Link></li>
+                              <li><Link>Occasion</Link></li>
                               <li><Link to={"/blog"}>Blog</Link></li>
                               <li><Link to={"/contact"}>Contact</Link></li>
                             </ul>
@@ -46,12 +46,12 @@ export default function Footer({footerHide}) {
                         <div className="col-lg-3 col-md-3 col-6">
                             <h4 className="footer-linkhead">Collections</h4>
                             <ul className="footer-links">
-                              <li><Link to={"/"}>Contemporary</Link></li>
-                              <li><Link to={"/"}>Festive</Link></li>
-                              <li><Link to={"/"}>Haldi</Link></li>
-                              <li><Link to={"/"}>Mehandi</Link></li>
-                              <li><Link to={"/"}>Sangeeet</Link></li>
-                              <li><Link to={"/"}>Wedding</Link></li>
+                              <li><Link>Contemporary</Link></li>
+                              <li><Link>Festive</Link></li>
+                              <li><Link>Haldi</Link></li>
+                              <li><Link>Mehandi</Link></li>
+                              <li><Link>Sangeeet</Link></li>
+                              <li><Link>Wedding</Link></li>
                             </ul>
                         </div>
 

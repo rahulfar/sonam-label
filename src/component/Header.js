@@ -43,7 +43,7 @@ export default function Header() {
                   <ul className="main-menu right-mainmenu">
                     <li><Link to={"/"}><small>New</small>Wedding Closet</Link></li>
                     <li><Link to={"/"}>Collections</Link></li>
-                    <li><Link to={"/"}>Appointment</Link></li>
+                    <li><Link to={"/contact"}>Appointment</Link></li>
                   </ul>
 
                   <div className="menu-toogle">

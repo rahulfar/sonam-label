@@ -9,6 +9,10 @@ import Collaboration from "../pages/Collaboration/Collaboration";
 import CraftPreservation from "../pages/CraftPreservation/CraftPreservation";
 import Blog from "../pages/Blog/Blog";
 import BlogDetail from "../pages/BlogDetail/BlogDetail";
+import Haldi from "../pages/Haldi/Haldi";
+import Mehandi from "../pages/Mehandi/Mehandi";
+import Sangeet from "../pages/Sangeet/Sangeet";
+import Contemporary from "../pages/Contemporary/Contemporary";
 
 export default function NavRouter() {
   return (
@@ -23,7 +27,10 @@ export default function NavRouter() {
             <Route path="craft-preservation" element={<CraftPreservation/>} />
             <Route path="blog" element={<Blog/>} />
             <Route path="blog-detail" element={<BlogDetail/>} />
-
+            <Route path="haldi" element={<Haldi/>} />
+            <Route path="mehandi" element={<Mehandi/>} />
+            <Route path="sangeet" element={<Sangeet/>} />
+            <Route path="contemporary" element={<Contemporary/>} />
         </Route>
 
         {/* Routes without footer*/}

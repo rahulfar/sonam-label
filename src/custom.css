@@ -11,6 +11,16 @@
     font-display:swap;
 }
 
+@font-face {
+    font-family: "Crimson Foam Regular";
+    src: url("../font/Crimson Foam Regular.eot");
+    src: url("../font/Crimson Foam Regular.eot?#iefix")format("embedded-opentype"),
+    url("../font/Crimson Foam Regular.woff2")format("woff2"),
+    url("../font/Crimson Foam Regular.woff")format("woff"),
+    url("../font/Crimson Foam Regular.ttf")format("truetype");
+    font-display:swap;
+}
+
 
 html{ 
 overflow-x: hidden;
@@ -940,6 +950,9 @@ color: #9A0000;
 margin-bottom: 18px;
 font-size: 21px;
 text-transform: capitalize;
+font-family: "Futura PT Medium";
+line-height: 1.2;
+display: block;
 }
 
 .footer-links{  
@@ -1559,6 +1572,7 @@ border-bottom: 10px solid transparent;
   color: #ffffff;
 }
 
+/*--*/
 
 .collabpage-name{
   margin: 60px 0px;
@@ -1834,7 +1848,273 @@ margin: 0;
   text-transform: uppercase;
 }
 
+/*---*/
 
+.haldipage-head{
+  text-align: center;
+  margin: 60px 0px;
+}
+
+.haldipage-head span{
+  color: rgb(40 40 40 / 70%);
+  font-family: "Futura PT Medium";
+  font-size: 16px;
+  text-transform: uppercase;
+  display: block;
+}
+
+.haldipage-head p{
+    margin-bottom: 25px;
+}
+
+.haldipage-head h1{
+  font-family: "Crimson Foam Regular";
+  font-size: 86px;
+  line-height: .8;
+  margin: 15px 0 12px;
+}
+
+
+.p-relative{
+position: relative;
+}
+
+.haldipage-image .slick-slider {
+    margin: 0px -12px;
+}
+
+.haldipage-image .slick-slider .slick-slide > div {
+    padding: 0px 12px;
+}
+
+.haldipage-image .default-arrowleft,
+.haldipage-image .default-arrowright{
+  display: none;
+}
+
+
+.haldipage-book{ 
+margin: 60px 0px;
+}
+
+.haldipage-book .heading {
+  margin-bottom: 10px;
+  line-height: 1.1;
+}
+
+.haldipage-book p {
+  margin-bottom: 25px;
+}
+
+
+.haldipage-gallery .slick-slide > div {
+    padding: 0px 12px;
+}
+
+
+
+.haldipage-craft{
+margin: 50px 0px 60px;
+text-align: center;
+}
+
+.haldipage-craft p{
+margin: 10px 0px 0px;
+}
+
+
+
+.haldipage-insta{
+margin-bottom: 60px;
+overflow: hidden;
+}
+
+.insta-slider{
+position: relative;
+}
+
+.haldipage-insta .exclusive-controls {
+padding: 0;
+width: 150px;
+margin: 20px auto 0;
+}
+
+.haldipage-insta .slick-slider {
+margin: 0px -12px;
+}
+
+.haldipage-insta .slick-slider .slick-slide > div {
+padding: 0px 12px;
+}
+
+.instaslider-box{
+position: relative;
+overflow: hidden;
+}
+
+.instaslider-box::before {
+content: "";
+position: absolute;
+width: 100%;
+height: 100%;
+left: 0;
+right: 0;
+bottom: 0;
+background: rgb(0 0 0 / 40%);
+transition: all 0.4s ease-in-out;
+opacity: 0;
+}
+
+.instaslider-box::after {
+content: "";
+position: absolute;
+width: 92%;
+height: 92%;
+left: 50%;
+top: 50%;
+transform: translate(-50%, -50%);
+border: 1px solid rgb(255 255 255 / 50%);
+transition: all 0.4s ease-in-out;
+opacity: 0;
+}
+
+.instaslider-box div{
+  position: absolute;
+  padding: 0 20px;
+  top: 58%;
+  left: 0;
+  right: 0;
+  z-index: 1;
+  width: 100%;
+  transition: all 0.4s ease-in-out;
+  transform: translateY(-50%);
+  opacity: 0;
+  text-align: center;
+}
+
+.instaslider-box p{
+  font-family: "Futura PT Medium";
+  line-height: 1.2;
+  color: #fff;
+  font-size: 22px;
+  margin-bottom: 40px;
+}
+
+.instaslider-box span{
+  color: #fff;
+  text-transform: uppercase;
+  font-size: 14px;
+}
+
+.instaslider-box:hover div{
+  opacity: 1;
+  top: 50%;
+}
+
+.instaslider-box:hover::before, 
+.instaslider-box:hover::after {
+opacity: 1;
+}
+
+
+.haldipage-feature {
+  margin: 60px 0px;
+}
+
+.haldipage-feature .heading {
+    font-size: 22px;
+    margin-bottom: 20px;
+    font-family: "Futura PT Medium";
+    text-align: center;
+}
+
+.feature-logobox {
+  padding: 0px 45px;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  height: 50px;
+}
+
+.feature-other{
+  padding: 0px 25px;
+}
+
+.haldiservice-head{
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.haldiservice-head span{
+    font-size: 15px;
+    margin-bottom: 4px;
+    display: block;
+}
+
+.service-accord .card {
+  border-radius: 0px;
+  overflow: hidden;
+  border: 0px;
+  margin-bottom: 20px;
+  transition: all 0.4s ease-in-out;
+  background: none;
+}
+
+.service-accord .card:last-child {
+  margin-bottom: 0px;
+}
+
+.service-accord .card-header {
+  padding: 0px;
+  background-color: rgb(204 168 89 / 8%);
+  border: 1px solid rgb(0 0 0 / 8%);
+  border-radius: 5px;
+}
+
+.service-accord .accordion-item {
+  background: none;
+  border: 0px;
+}
+
+.service-accord .accordion-body {
+  padding: 0px 20px 20px;
+}
+
+.service-accord .accordion-body p{
+  margin: 0;
+}
+
+.service-accord .accordion-button {
+    background-color: transparent !important;
+    box-shadow: none !important;
+    padding: 15px 20px;
+    color: #000 !important;
+    transition: all 0.2s ease;
+    font-size: 22px;
+    font-family: "Futura PT Medium";
+    text-transform: capitalize;
+}
+
+.service-accord .accordion-button::after{
+  background-size: 15px;
+  width: 15px;
+  height: 15px;
+}
+
+.service-accord .active.card .accordion-button {
+    background: linear-gradient(180deg, #AE0000 0, #840000 90%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: #0000;
+    color: #0000;
+}
+
+.service-accord .active .card-header{
+    border-color: #840000;
+}
+
+.service-accord .active .accordion-button::after{
+  filter: invert(14%) sepia(95%) saturate(2591%) hue-rotate(350deg) brightness(50%) contrast(121%);
+}
 
 
 

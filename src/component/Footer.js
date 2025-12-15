@@ -17,7 +17,7 @@ export default function Footer({footerHide}) {
                                 </div>
 
                                 <div>
-                                  <h4 className="footer-linkhead">Enquire</h4>
+                                  <label className="footer-linkhead">Enquire</label>
                                   <ul className="footer-info">
                                       <li><Link to="mailto:info@sonamlabel.com">info@sonamlabel.com</Link></li>
                                       <li><Link to="tel:+919552221979">(+91) 955 222 1979</Link></li>
@@ -25,14 +25,14 @@ export default function Footer({footerHide}) {
                                 </div>
 
                                 <div>
-                                  <h4 className="footer-linkhead">Office</h4>
+                                  <label className="footer-linkhead">Office</label>
                                   <p>Lodha Belmondo, Tower 11, Pune, Maharashtra</p>
                                 </div>
                             </div> 
                         </div>
 
                         <div className="col-lg-3 col-md-3 col-6">
-                            <h4 className="footer-linkhead">Quick Links</h4>
+                            <label className="footer-linkhead">Quick Links</label>
                             <ul className="footer-links">
                               <li><Link to={"/about"}>About</Link></li>
                               <li><Link to={"/collaboration"}>Collaborations</Link></li>
@@ -45,20 +45,20 @@ export default function Footer({footerHide}) {
                         </div>
 
                         <div className="col-lg-3 col-md-3 col-6">
-                            <h4 className="footer-linkhead">Collections</h4>
+                            <label className="footer-linkhead">Collections</label>
                             <ul className="footer-links">
-                              <li><Link>Contemporary</Link></li>
+                              <li><Link to={"/contemporary"}>Contemporary</Link></li>
                               <li><Link>Festive</Link></li>
-                              <li><Link>Haldi</Link></li>
-                              <li><Link>Mehandi</Link></li>
-                              <li><Link>Sangeeet</Link></li>
+                              <li><Link to={"/haldi"}>Haldi</Link></li>
+                              <li><Link to={"/mehandi"}>Mehandi</Link></li>
+                              <li><Link to={"/sangeet"}>Sangeet</Link></li>
                               <li><Link>Wedding</Link></li>
                             </ul>
                         </div>
 
                         <div className="col-lg-3 col-md-3 col-12">
                             <div className="footer-subscribe">
-                                <h4 className="footer-linkhead">Stay in the loop!</h4>
+                                <label className="footer-linkhead">Stay in the loop!</label>
                                 <p>Get our monthly newsletter and special subscriber offers sent right to your inbox.</p>
                                 <form>
                                   <input className="form-control" name="email" type="email" placeholder="Email Address" />

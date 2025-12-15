@@ -51,6 +51,10 @@
 .blogcard-row .bloglist-box:nth-child(4n+2) img, .blogcard-row .bloglist-box:nth-child(4n+3) img { height: 460px;}
 .bloglist-box span { font-size: 22px;}
 
+.feature-logobox { padding: 0px 40px;}
+.feature-other { padding: 0px 15px;}
+.haldipage-head h1 { font-size: 74px;}
+
 
 }
 
@@ -62,6 +66,10 @@
 
 .blogcard-row .bloglist-box:nth-child(4n+2) img, .blogcard-row .bloglist-box:nth-child(4n+3) img { height: 560px;}
 .bloglist-box span { font-size: 24px;}
+
+.feature-logobox { padding: 0px 45px;}
+.feature-other { padding: 0px 25px;}
+.haldipage-head h1 { font-size: 86px;}
     
 }
 
@@ -121,6 +129,13 @@
   .nextprev-box div {padding-left: 10px;}
   .nextprev-box div h5 { font-size: 16px;}
   .nextprev-box div p {margin: 3px 0 3px; font-size: 14px;}
+
+  .haldipage-head h1 { font-size: 62px;}
+  .haldipage-image .default-arrowleft, .haldipage-image .default-arrowright{ display: flex;}
+  .service-accord .card { margin-bottom: 15px;}
+  .service-accord .accordion-button {  padding: 10px 12px; font-size: 18px;}
+  .service-accord .accordion-body { padding: 0px 10px 12px;}
+
 
 }
 
@@ -257,6 +272,24 @@
   .nextprev-box div p {margin: 3px 0 3px; font-size: 14px;}
   .blogdetail-social { position: unset; display: flex;align-items: center; justify-content: center; margin-top: 20px;}
   .blogdetail-social a { margin: 0 5px;}
+
+  .haldipage-head { text-align: center; margin: 50px 0px;}
+  .haldipage-head span { font-size: 15px;}
+  .haldipage-head h1 { font-size: 56px;}
+  .haldipage-head p { margin-bottom: 16px;}
+  .haldipage-image .default-arrowleft, .haldipage-image .default-arrowright{ display: flex;}
+  .haldipage-feature { margin: 50px 0px;}
+  .feature-other { padding: 0px 15px;}
+  .haldiservice-head { margin-bottom: 25px;}
+  .service-accord {margin-bottom: 40px;}
+  .service-accord .card { margin-bottom: 15px;}
+  .service-accord .accordion-button {  padding: 12px 15px; font-size: 19px;}
+  .service-accord .accordion-body { padding: 0px 15px 15px;}
+  .haldipage-book { margin: 50px 0px;}
+  .haldipage-book p { margin-bottom: 15px;}
+  .haldipage-book .img-responsive { margin-top: 30px;}
+  .haldipage-craft { margin: 40px 0px 50px;}
+  .haldipage-insta { margin-bottom: 50px;}
 
 
 }
@@ -397,7 +430,6 @@
   .blogcard-row .bloglist-box:nth-child(4n+2) img, .blogcard-row .bloglist-box:nth-child(4n+3) img { height: auto;}
   .bloglist-box span { font-size: 22px;}
 
-
   .blogdetail { margin: 25px 0px 50px;}
   .blogdetail-head p { margin: 4px 0 0;}
   .blogdetail-head { margin-bottom: 25px;}
@@ -410,6 +442,25 @@
   .nextprev-box div p {margin: 3px 0 3px; font-size: 14px;}
   .blogdetail-social { position: unset; display: flex;align-items: center; justify-content: center; margin-top: 20px;}
   .blogdetail-social a { margin: 0 5px;}
+
+  .haldipage-head { text-align: center; margin: 50px 0px;}
+  .haldipage-head span { font-size: 14px;}
+  .haldipage-head h1 { font-size: 54px;}
+  .haldipage-head p { margin-bottom: 16px;}
+  .haldipage-image .default-arrowleft, .haldipage-image .default-arrowright{ display: flex;}
+  .haldipage-feature { margin: 50px 0px;}
+  .feature-other { padding: 0px 15px;}
+  .haldiservice-head { margin-bottom: 25px;}
+  .service-accord {margin-bottom: 40px;}
+  .service-accord .card { margin-bottom: 15px;}
+  .service-accord .accordion-button {  padding: 12px 15px; font-size: 18px;}
+  .service-accord .accordion-body { padding: 0px 15px 15px;}
+  .haldipage-book { margin: 50px 0px;}
+  .haldipage-book p { margin-bottom: 15px;}
+  .haldipage-book .img-responsive { margin-top: 30px;}
+  .haldipage-craft { margin: 40px 0px 50px;}
+  .haldipage-insta { margin-bottom: 50px;}
+
 
    
 }

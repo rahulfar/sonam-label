@@ -1852,7 +1852,7 @@ margin: 0;
 
 .haldipage-head{
   text-align: center;
-  margin: 60px 0px;
+  margin: 60px 0px 45px;
 }
 
 .haldipage-head span{
@@ -2116,17 +2116,133 @@ opacity: 1;
   filter: invert(14%) sepia(95%) saturate(2591%) hue-rotate(350deg) brightness(50%) contrast(121%);
 }
 
+/*-----*/
+
+.processpage{
+  padding: 60px 0px;
+  position: relative;
+  overflow: hidden;
+}
+
+.process-head{
+  text-align: center;
+}
+
+.process-head .heading{
+  margin-bottom: 10px;
+}
+
+.process-head p:last-child{
+  margin-bottom: 0;
+}
+
+.process-stepbox{
+  text-align: center;
+  margin-top: 60px;
+}
+
+.process-stepbox img{
+ width: 160px;
+}
+
+.prostep-head{
+  font-size: 26px;
+  text-transform: capitalize;
+  margin: 32px 0 12px;
+}
+
+.process-stepbox p{
+ margin: 0;
+ line-height: 1.8;
+}
+
+.process-stepbtun{
+  text-align: center;
+  margin-top: 25px;
+}
+
+.process-shape{
+  position: absolute;
+  top: 80px;
+  right: 0;
+  width: 90%;
+  height: 96%;
+  z-index: -1;
+}
+
+/*-------*/
+
+.gifthead-banner{
+  position: relative;
+  text-align: center;
+  padding-top: 40px;
+}
+
+.gifthead-banner .img-responsive{
+  margin-bottom: 25px;
+}
+
+.gifthead-bird{
+  position: absolute;
+  left: 15px;
+  top: -33px;
+  width: 90px;
+}
 
 
+.giftpage-luxury{
+
+}
+
+.giftluxury-box {
+text-align: center;
+  margin-top: 30px;
+}
+
+.giftluxury-box img{
+    width: 52px;
+}
+
+.giftluxury-box span{
+    font-size: 22px;
+    margin: 18px 0 6px;
+    font-family: "Futura PT Medium";
+    display: block;
+}
+
+.giftluxury-box p{
+    margin-bottom: 0px;
+}
 
 
+.giftpage-art .heading{
+margin-bottom: 6px;
+}
 
+.giftart-box{
+  margin-top: 24px;
+}
 
+.giftart-mobile{
+display: none;
+}
 
+.giftart-mobile .slick-slider {
+    margin: 0px -12px;
+}
 
+.giftart-mobile .slick-slider .slick-slide > div {
+    padding: 0px 12px;
+}
 
+.giftpage-video{
+    margin: 70px 0px 50px;
+    position: relative;
+}
 
-
+.giftpage-gallery{
+  margin: 60px 0;
+}
 
 
 

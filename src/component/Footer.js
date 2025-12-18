@@ -37,8 +37,8 @@ export default function Footer({footerHide}) {
                               <li><Link to={"/about"}>About</Link></li>
                               <li><Link to={"/collaboration"}>Collaborations</Link></li>
                               <li><Link to={"/craft-preservation"}>Craft Preservation</Link></li>
-                              {/* <li><Link>Media wall</Link></li> */}
-                              <li><Link>Occasion</Link></li>
+                              <li><Link to={"/our-process"}>Our Process</Link></li>
+                              {/* <li><Link>Occasion</Link></li> */}
                               <li><Link to={"/blog"}>Blog</Link></li>
                               <li><Link to={"/contact"}>Contact</Link></li>
                             </ul>

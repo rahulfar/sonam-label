@@ -291,6 +291,13 @@
   .haldipage-craft { margin: 40px 0px 50px;}
   .haldipage-insta { margin-bottom: 50px;}
 
+  .processpage { padding: 50px 0px;}
+  .process-stepbox { margin-top: 40px;}
+  .process-stepbox img { width: 120px;}
+  .prostep-head { font-size: 22px; margin: 18px 0 8px;}
+  .process-stepbox p { line-height: 1.7;}
+  .process-stepbtun { margin-top: 20px;}
+  .process-shape { top: 50px; height: 100%;}
 
 }
 
@@ -461,6 +468,13 @@
   .haldipage-craft { margin: 40px 0px 50px;}
   .haldipage-insta { margin-bottom: 50px;}
 
+  .processpage { padding: 50px 0px;}
+  .process-stepbox { margin-top: 40px;}
+  .process-stepbox img { width: 120px;}
+  .prostep-head { font-size: 20px; margin: 18px 0 8px;}
+  .process-stepbox p { line-height: 1.7;}
+  .process-stepbtun { margin-top: 20px;}
+  .process-shape { top: 50px; height: 100%;}
 
-   
+
 }

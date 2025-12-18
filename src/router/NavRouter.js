@@ -13,6 +13,9 @@ import Haldi from "../pages/Haldi/Haldi";
 import Mehandi from "../pages/Mehandi/Mehandi";
 import Sangeet from "../pages/Sangeet/Sangeet";
 import Contemporary from "../pages/Contemporary/Contemporary";
+import Wedding from "../pages/Wedding/Wedding";
+import Process from "../pages/Process/Process";
+import Gifting from "../pages/Gifting/Gifting";
 
 export default function NavRouter() {
   return (
@@ -31,6 +34,9 @@ export default function NavRouter() {
             <Route path="mehandi" element={<Mehandi/>} />
             <Route path="sangeet" element={<Sangeet/>} />
             <Route path="contemporary" element={<Contemporary/>} />
+            <Route path="wedding" element={<Wedding/>} />
+            <Route path="our-process" element={<Process/>} />
+            <Route path="gifting" element={<Gifting/>} />
         </Route>
 
         {/* Routes without footer*/}

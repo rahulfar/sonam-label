@@ -335,6 +335,120 @@ width: 65%;
 width: 100%;
 }
 
+
+/*--- drop menu ----*/
+
+.main-menu .dropdown-menu{
+padding:  0px;
+top: 82px !important;
+transform: translateY(20px) !important;
+transition: all .4s ease-out;
+opacity: 0;
+visibility: hidden;
+display: block;
+left: 0 !important;
+right: 0 !important;
+margin: 0 auto;
+width: 1120px;
+border: 0px;
+border-radius: 0px;
+background: none;
+}
+
+.main-menu .dropdown-menu.show{
+opacity: 1;
+visibility: visible;
+transform: translateY(0px) !important;
+}
+
+.main-menu li .nav-item, .main-menu .has-dropdown {
+position: static;
+}
+
+.main-menu .dropdown .dropdown-toggle::after{
+  display: none;
+}
+
+.bigmenu-data{
+  background: #fff;
+  border: 1px solid rgb(0 0 0 / 10%);
+  padding: 15px;
+  width: 60%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.bigmenu-tablink{
+flex-direction: column;
+width: 50%;
+padding: 15px 0px 0px 15px;
+}
+
+.bigmenu-tablink p{
+    font-family: "Futura PT Medium";
+    color: rgb(0 0 0 / 90%);
+    font-size: 20px;
+    text-transform: uppercase;
+    line-height: 1;
+    margin-bottom: 3px;
+}
+
+.bigmenu-tablink .nav-item{
+  margin-top: 15px;
+}
+
+.bigmenu-tablink .nav-item a{
+  padding: 0;
+  transition: all 0.30s ease-In-Out;
+  display: inline-block;
+}
+
+.bigmenu-tablink .nav-item a:hover {
+    padding-left: 15px;
+}
+
+.bigmenu-tablink .nav-item a:before {
+  position: absolute;
+  content: '';
+  background: #9A0000;
+  width: 0px;
+  height: 1.4px;
+  transition: all 0.25s ease-In;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.bigmenu-tablink .nav-item a:hover:before {
+    width: 10px;
+}
+
+
+.bigmenu-tablink .nav-item a.active {
+    padding-left: 15px;
+    color: #9A0000;
+}
+
+.bigmenu-tablink .nav-item a.active:before {
+    width: 10px;
+}
+
+
+
+.bigmenu-tabcontent{
+width: 50%;
+}
+
+.bigmenu-tabcontent .tab-pane{
+    transition: all .6s ease-in-out;
+}
+
+
+
+
+
+
+
 /*------*/
 
 .banner-section{
@@ -2325,33 +2439,46 @@ opacity: 1;
 /*------- thankyou -------*/
 
 .thankyou-page{
-  padding-top: 70px;
+  padding-top: 130px;
   height: 100vh;
   background: url(../public/image/thankyou-back.webp) no-repeat;
   background-size: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
 }
 
 .thankpage-box{
-  width: 700px;
+  width: 750px;
   margin: 0 auto;
   display: flex;
   align-items: center;
   justify-content: center;
   height: 100%;
-  padding: 0px 12px;
+  padding: 12px;
   text-align: center;
 }
 
+.thankpage-box .heading{
+  font-size: 32px;
+  margin: 20px 0 8px;
+}
+
 .thankpage-box p{
-  font-size: 16px;
-  margin: 40px 0 0;
+  margin: 0;
 }
 
 .thankpage-box .img-responsive{
-  width: 70%;
+  width: 68%;
   margin: 0 auto;
 }
 
+.thankpage-box .footer-social {
+    padding: 0;
+    border: 0 ;
+    margin-top: 25px;
+}
 
 
 

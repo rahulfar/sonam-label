@@ -55,6 +55,9 @@
 .feature-other { padding: 0px 15px;}
 .haldipage-head h1 { font-size: 74px;}
 
+.main-menu .dropdown-menu { width: 940px;}
+.bigmenu-data { width: 64%;}
+
 
 }
 
@@ -70,6 +73,9 @@
 .feature-logobox { padding: 0px 45px;}
 .feature-other { padding: 0px 25px;}
 .haldipage-head h1 { font-size: 86px;}
+
+.main-menu .dropdown-menu { width: 1120px;}
+.bigmenu-data { width: 60%;}
     
 }
 
@@ -90,7 +96,7 @@
   .stick { padding: 8px 0px; top: 0px;}
 
   .main-menu li a { font-size: 13px;}
-  .main-menu li { margin-left: 6px; padding-left: 6px;}
+  .main-menu li { margin-left: 4px; padding-left: 4px;}
   .main-menu li a small { font-size: 8px; top: -12px;}
 
   .homemessage-text { padding: 30px;}
@@ -136,6 +142,17 @@
   .service-accord .accordion-button {  padding: 10px 12px; font-size: 18px;}
   .service-accord .accordion-body { padding: 0px 10px 12px;}
 
+  .thankyou-page { padding-top: 99px;}
+  .thankpage-box { width: 720px;}
+  .thankpage-box .heading { font-size: 28px;}
+  .thankpage-box .img-responsive { width: 60%;}
+
+
+  .main-menu .dropdown-menu { top: 71px !important; width: 700px;}
+  .bigmenu-data { width: 70%;}
+  .bigmenu-tablink .nav-item { margin-top: 8px;}
+  .bigmenu-tablink { padding: 8px 0px 0px 8px;}
+  .bigmenu-tablink p { font-size: 18px;}
 
 }
 
@@ -299,6 +316,11 @@
   .process-stepbtun { margin-top: 20px;}
   .process-shape { top: 50px; height: 100%;}
 
+  .thankyou-page { padding-top: 99px;}
+  .thankpage-box { width: 540px;}
+  .thankpage-box .heading { font-size: 24px;}
+  .thankpage-box .img-responsive { width: 63%;}
+
 }
 
 
@@ -332,7 +354,7 @@
   .header-area { padding: 8px 0px; top: 28px;}
   .stick { padding: 6px 0px; top: 0px;}
 
-  .banner-section .img-responsive { height: 350px; object-fit: cover;}
+  .banner-section .img-responsive { height: 380px; object-fit: cover;}
   .homebanner-text {padding: 0 15px 15px;}
   .homebanner-text p { font-size: 12px; letter-spacing: 1px; margin: 8px 0 0px;}
   .homebanner-text .default-btn { margin: 13px 5px 0;}
@@ -475,6 +497,11 @@
   .process-stepbox p { line-height: 1.7;}
   .process-stepbtun { margin-top: 20px;}
   .process-shape { top: 50px; height: 100%;}
+
+  .thankyou-page { padding-top: 98px;}
+  .thankpage-box { width: 100%;}
+  .thankpage-box .heading { font-size: 22px;}
+  .thankpage-box .img-responsive { width: 270px;}
 
 
 }

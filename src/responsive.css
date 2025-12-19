@@ -154,6 +154,15 @@
   .bigmenu-tablink { padding: 8px 0px 0px 8px;}
   .bigmenu-tablink p { font-size: 18px;}
 
+  .weddtrad-1 { padding-right: 0px; margin-top: 30px;}
+  .weddtrad-1 .heading { font-size: 20px; margin: 8px 0 25px;}
+  .weddtrad-2 { padding-left: 0px;}
+  .weddtrad-2 p { margin: 25px 0 0;}
+  .logotab-content p { font-size: 21px;}
+  .logotab-link a img { height: 26px;}
+
+  .giftluxury-box span { font-size: 20px;}
+
 }
 
 
@@ -320,6 +329,30 @@
   .thankpage-box { width: 540px;}
   .thankpage-box .heading { font-size: 24px;}
   .thankpage-box .img-responsive { width: 63%;}
+
+  .weddtrad-1 { padding-right: 0px; margin-top: 0px;text-align: center;}
+  .weddtrad-1 .heading { margin: 8px 0 20px;}
+  .weddtrad-2 {padding-left: 0px; margin-top: 20px;}
+  .weddtrad-2 p { margin: 20px 0 0;}
+  .wedd-logotab { padding: 40px 0px; margin-top: 50px;}
+  .logotab-content p { font-size: 18px;}
+  .logotab-link { margin-top: 25px;}
+  .logotab-link a img { height: 25px;}
+
+  .giftpage-head .haldipage-head { margin-top: 30px;}
+  .gifthead-banner { padding-top: 30px;}
+  .gifthead-bird { left: 10px; top: -25px; width: 65px;}
+  .gifthead-banner .img-responsive { margin-bottom: 20px;}
+  .giftart-desktop{display: none;}
+  .giftart-mobile { display: block;}
+  .giftart-mobile .default-mobilearrow{display: flex;}
+  .giftart-box { margin-top: 0px;}
+  .giftpage-art .heading { margin-bottom: 28px;}
+  .giftpage-video { margin: 53px 0px 50px;}
+  .giftluxury-box img { width: 45px;}
+  .giftluxury-box span { font-size: 20px; margin: 12px 0 6px;}
+  .giftpage-gallery { margin: 50px 0;}
+  
 
 }
 
@@ -502,6 +535,30 @@
   .thankpage-box { width: 100%;}
   .thankpage-box .heading { font-size: 22px;}
   .thankpage-box .img-responsive { width: 270px;}
+
+  .weddtrad-1 { padding-right: 0px; margin-top: 0px;text-align: center;}
+  .weddtrad-1 .heading { margin: 8px 0 20px;}
+  .weddtrad-2 {padding-left: 0px; margin-top: 20px;}
+  .weddtrad-2 p { margin: 20px 0 0;}
+  .wedd-logotab { padding: 40px 0px; margin-top: 50px;}
+  .logotab-content p { font-size: 18px;}
+  .logotab-link { margin-top: 25px;}
+  .logotab-link a { margin: 0 8px;}
+  .logotab-link a img { height: 20px;}
+
+  .giftpage-head .haldipage-head { margin-top: 30px;}
+  .gifthead-banner { padding-top: 30px;}
+  .gifthead-bird { left: 10px; top: -25px; width: 65px;}
+  .gifthead-banner .img-responsive { margin-bottom: 20px;}
+  .giftart-desktop{display: none;}
+  .giftart-mobile { display: block;}
+  .giftpage-art .heading { margin-bottom: 28px;}
+  .giftart-box { margin-top: 0px;}
+  .giftpage-video { margin: 53px 0px 50px;}
+  .giftpage-video .about-videobox { width: 95%;}
+  .giftluxury-box img { width: 45px;}
+  .giftluxury-box span { font-size: 20px; margin: 12px 0 6px;}
+  .giftpage-gallery { margin: 50px 0;}
 
 
 }

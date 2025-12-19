@@ -12,17 +12,17 @@ import WeddingEmotion from './WeddingEmotion';
 export default function Wedding() {
     const subheadData = {
       image: '../image/wedding-banner.webp',
-      heading: 'Celebrate Your Wedding Story With Couture Made Just for You',
+      heading: 'Wedding Story With Couture Made Just for You',
       pagename: 'Wedding',
     }
 
 
     const headdata = {
         title: "Crafting Weddings That Tell Your Love Story",
-        heading: "Crafting Moments That Last Forever",
-        description:"Your wedding day deserves artistry that feels deeply personal and beautifully timeless. At Sonam Label, we craft bridal ensembles that celebrate your story through refined silhouettes, intricate hand-embellished details, and couture-level finishing. Every piece is thoughtfully designed to honour tradition while embracing contemporary elegance, ensuring you feel radiant, confident, and utterly yourself as you step into one of life’s most cherished moments.",
+        heading: "Moments That Last a Lifetime",
+        description:"Your wedding day deserves bridalwear that feels deeply personal and timeless. At Sonam Label, we design ensembles that celebrate your unique story through refined silhouettes, intricate hand-embellished details, and couture-level finishing. Each piece is thoughtfully created to honour tradition while embracing modern elegance, ensuring you feel radiant, confident, and beautifully yourself as you step into one of life’s most cherished moments.",
         buttonText: "Learn More",
-        link: "",
+        link: "/contact",
     };
 
 
@@ -36,8 +36,8 @@ export default function Wedding() {
 
 
     const haldiCraft = {
-      heading: "Luxury Bridal Wear for Every Bride",
-      description:"At Sonam Label, every bride is invited into a world where timeless craftsmanship meets contemporary elegance. Each gown is thoughtfully made with luxurious fabrics, graceful drapes, and exquisite detailing designed to flatter, comfort, and empower you. Whether you walk down the aisle or celebrate with loved ones, our bridal wear brings forward your natural radiance and makes every moment feel like a cherished memory."
+      heading: "Luxury Bridalwear for Every Bride",
+      description:"At Sonam Label, every bride is invited into a world where meticulous craftsmanship meets contemporary elegance. Each gown is made from luxurious fabrics, featuring graceful drapes and exquisite detailing designed for comfort, confidence, and effortless beauty. Whether walking down the aisle or celebrating with loved ones, our bridalwear enhances your natural radiance and ensures every moment feels extraordinary and unforgettable."
     };
 
 

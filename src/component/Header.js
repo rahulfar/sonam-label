@@ -4,9 +4,13 @@ import React from 'react'
 import { NavDropdown } from "react-bootstrap";
 import Nav from "react-bootstrap/Nav";
 import Tab from "react-bootstrap/Tab";
+import MobileMenu from './MobileMenu';
 
 export default function Header() {
   const [isSticky, setIsSticky] = useState(false);
+
+  const [isOpen, setIsOpen] = useState(false);
+  const handleToggleMenu = useCallback(() => setIsOpen((prev) => !prev), []);
 
   const [activeKey, setActiveKey] = useState("plat-tab1");
   const [dropdownOpen2, setDropdownOpen2] = useState(false);
@@ -115,7 +119,7 @@ export default function Header() {
               </div>
 
               <div className="col-lg-2 col-md-2 col-sm-6 col-6">
-                <div className="logo">
+                <div className="logo"> 
                   <Link to={"/"}><img src="/image/logo.webp" alt="Logo" /></Link>
                 </div>
               </div>
@@ -127,7 +131,7 @@ export default function Header() {
                     <li><Link to={"/contact"}>Appointment</Link></li>
                   </ul>
 
-                  <div className="menu-toogle">
+                  <div className="menu-toogle" onClick={handleToggleMenu}>
                     <div className="menu-line icon-top"></div>
                     <div className="menu-line icon-center"></div>
                     <div className="menu-line icon-bottom"></div>
@@ -138,6 +142,8 @@ export default function Header() {
           </div>
       </div>
     </header>
+
+    <MobileMenu isOpen={isOpen} setIsOpen={setIsOpen} />
     </>
   )
 }

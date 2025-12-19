@@ -12,7 +12,7 @@ import HaldiService from '../Haldi/HaldiService';
 export default function Mehandi() {
     const subheadData = {
       image: '../image/mehandi-banner.webp',
-      heading: 'Vibrant Mehandi Looks Designed for Joyful Celebrations',
+      heading: 'Vibrant Mehandi Looks for Joyful Celebrations',
       pagename: 'Mehandi',
     }
 
@@ -20,9 +20,9 @@ export default function Mehandi() {
     const headdata = {
         title: "Celebrate the Artistry of Mehandi Style",
         heading: "Radiant Bridalwear, Curated with Heart",
-        description:"At Sonam Label, Mehandi elegance is reimagined through handcrafted ensembles that blend timeless artistry with modern allure. Each outfit features intricate embroidery, vibrant colour palettes, fluid drapes, and signature artisanal detailing—crafted to capture the joy and movement of your celebration. Thoughtfully designed for comfort, confidence, and a radiant bridal glow, our Mehandi edit ensures you feel beautifully yourself, effortlessly graceful, and truly celebrated on your special day.",
+        description:"At Sonam Label, Mehandi elegance is reimagined through handcrafted ensembles that marry timeless artistry with modern charm. Each outfit features intricate embroidery, lively colour palettes, fluid drapes, and signature artisanal detailing, designed to capture the joy and movement of your celebration. Crafted for comfort, confidence, and a natural bridal glow, our Mehandi collection ensures every bride feels effortlessly graceful, radiant, and fully celebrated on her special day.",
         buttonText: "Learn More",
-        link: "",
+        link: "/contact",
     };
 
 
@@ -40,23 +40,23 @@ export default function Mehandi() {
       accordions: [
         {
           title: "Curated Mehandi Looks",
-          description:"Enjoy personalised accessory styling to match your Mehandi look. From floral jewellery to statement pieces, our stylists guide you to harmonious colours, textures, & finishes."
+          description:"Receive personalised guidance on selecting accessories that harmonise with your outfit. From floral jewellery to statement pieces, our stylists help you choose colours, textures, and finishes that highlight your radiance."
         },
         {
           title: "Floral & Jewellery Styling",
-          description:"Enjoy personalised accessory styling to match your Mehandi look. From floral jewellery to statement pieces, our stylists guide you to harmonious colours, textures, & finishes."
+          description:"Enhance your look with handpicked floral accessories and jewellery designed to complement your outfit and elevate your Mehandi style."
         },
         {
           title: "Bride-Focused Silhouettes",
-          description:"Enjoy personalised accessory styling to match your Mehandi look. From floral jewellery to statement pieces, our stylists guide you to harmonious colours, textures, & finishes."
+          description:"Every silhouette is tailored with the bride in mind, balancing comfort and elegance while allowing you to move freely and celebrate with ease."
         },
         {
           title: "Trousseau Mini-Curation",
-          description:"Enjoy personalised accessory styling to match your Mehandi look. From floral jewellery to statement pieces, our stylists guide you to harmonious colours, textures, & finishes."
+          description:"Build a cohesive Mehandi wardrobe with select pieces that transition effortlessly from ceremony rituals to post-event celebrations."
         },
         {
           title: "Hand-Crafted Ritual Gifts",
-          description:"Enjoy personalised accessory styling to match your Mehandi look. From floral jewellery to statement pieces, our stylists guide you to harmonious colours, textures, & finishes."
+          description:"Add thoughtful touches with carefully curated ritual gifts, hand-packed to reflect tradition, celebration, and heartfelt charm."
         },
       ]
     };
@@ -73,7 +73,7 @@ export default function Mehandi() {
 
     const haldiCraft = {
       heading: "Elevating Every Mehandi Moment",
-      description:"Your Mehandi ensemble should bring together joy, tradition, and comfort. At Sonam Label, we create bespoke pieces that honour cultural artistry with contemporary ease—featuring hand-embellished fabrics, graceful drapes, and exquisite detailing. Designed for movement, celebration, and your most memorable moments, each piece is crafted to make you feel radiant and truly yourself, reflecting beauty, confidence, and meaningful cultural expression."
+      description:"Your Mehandi ensemble should embody joy, tradition, and comfort. At Sonam Label, we craft bespoke pieces that celebrate cultural artistry with contemporary ease featuring hand embellished fabrics, graceful drapes, and exquisite detailing. Designed for movement, celebration, and memorable moments, each outfit is created to make you feel radiant, confident, and beautifully yourself, reflecting both elegance and meaningful cultural expression."
     };
 
 

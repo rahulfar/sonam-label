@@ -58,7 +58,7 @@ export default function HomeWedding() {
                     <div>
                         <h4 className="heading">Banno</h4>
                         <p>Customised Bridal Wear</p>
-                        <Link className="default-btn">Consult Now</Link>
+                        <Link to={"/wedding"} className="default-btn">Consult Now</Link>
                     </div>
                 </div>
             </div>
@@ -69,7 +69,7 @@ export default function HomeWedding() {
                     <div>
                         <h4 className="heading">Mittrika</h4>
                         <p>Couture Wear for Friends and Family</p>
-                        <Link className="default-btn">Consult Now</Link>
+                        <Link to={"/contemporary"} className="default-btn">Consult Now</Link>
                     </div>
                 </div>
             </div>
@@ -80,7 +80,7 @@ export default function HomeWedding() {
                     <div>
                         <h4 className="heading">Riwaayat</h4>
                         <p>Customised Gifting and Packaging</p>
-                        <Link className="default-btn">Consult Now</Link>
+                        <Link to={"/gifting"} className="default-btn">Consult Now</Link>
                     </div>
                 </div>
             </div>

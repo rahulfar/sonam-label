@@ -73,7 +73,7 @@ export default function HomeExclusive() {
                     <div>
                         <h4 className="heading">Banno</h4>
                         <p>Royal Grace, Redefined Always</p>
-                        <Link className="default-btn">Know More</Link>
+                        <Link to={"/wedding"} className="default-btn">Know More</Link>
                     </div>
                 </div>
             </div>
@@ -84,7 +84,7 @@ export default function HomeExclusive() {
                     <div>
                         <h4 className="heading">Kanak</h4>
                         <p>Wrapped in Haldi Radiance</p>
-                        <Link className="default-btn">Know More</Link>
+                        <Link to={"/haldi"} className="default-btn">Know More</Link>
                     </div>
                 </div>
             </div>
@@ -95,7 +95,7 @@ export default function HomeExclusive() {
                     <div>
                         <h4 className="heading">Anjum</h4>
                         <p>Celebrating Patterns of Love</p>
-                        <Link className="default-btn">Know More</Link>
+                        <Link to={"/mehandi"} className="default-btn">Know More</Link>
                     </div>
                 </div>
             </div>
@@ -106,7 +106,7 @@ export default function HomeExclusive() {
                     <div>
                         <h4 className="heading">Ada</h4>
                         <p>Style Set to Rhythm</p>
-                        <Link className="default-btn">Know More</Link>
+                        <Link to={"/sangeet"} className="default-btn">Know More</Link>
                     </div>
                 </div>
             </div>

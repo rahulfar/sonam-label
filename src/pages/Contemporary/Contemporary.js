@@ -20,9 +20,9 @@ export default function Contemporary() {
     const headdata = {
         title: "Where Heritage Meets Modern Elegance",
         heading: "The Art of Contemporary Indian Fashion",
-        description:"At Sonam Label, contemporary fashion emerges through refined silhouettes, intricate craftsmanship, and a modern design language shaped by Indian artistry. Each look blends subtle embellishments, fluid structure, and timeless hues tailored for today’s confident woman. Created for comfort and versatility, our Contemporary Edit lets you express individuality with effortless elegance, making every moment feel beautifully intentional and crafted to honor your unique style journey.",
+        description:"At Sonam Label, contemporary fashion is reimagined through refined silhouettes, intricate craftsmanship, and a modern design language inspired by Indian artistry. Each ensemble combines subtle embellishments, fluid structures, and timeless hues tailored for today’s confident woman. Designed for comfort, versatility, and expressive style, our Contemporary Edit allows you to celebrate individuality with effortless elegance, making every moment feel intentional, personal, and beautifully crafted.",
         buttonText: "Learn More",
-        link: "",
+        link: "/contact",
     };
 
 
@@ -40,23 +40,23 @@ export default function Contemporary() {
       accordions: [
         {
           title: "Modern Glamour, Redefined",
-          description:"Every ensemble reflects meticulous craftsmanship with hand embroidery, metallic accents, and layered textures, creating a youthful, expressive, & distinctly Sonam aesthetic."
+          description:"Every outfit reflects meticulous craftsmanship, featuring hand embroidery, metallic accents, and layered textures, creating a youthful, expressive, and distinctly Sonam aesthetic."
         },
         {
           title: "Artful Embroidery & Luxe Textures",
-          description:"Every ensemble reflects meticulous craftsmanship with hand embroidery, metallic accents, and layered textures, creating a youthful, expressive, & distinctly Sonam aesthetic."
+          description:"From intricate threadwork to thoughtfully layered fabrics, each piece is designed to embody sophistication, style, and individuality while celebrating heritage."
         },
         {
           title: "Effortlessly Statement-Making",
-          description:"Every ensemble reflects meticulous craftsmanship with hand embroidery, metallic accents, and layered textures, creating a youthful, expressive, & distinctly Sonam aesthetic."
+          description:"Our ensembles make an understated yet striking impression, balancing contemporary silhouettes with artisanal detailing to create versatile, memorable looks."
         },
         {
           title: "Designed for Celebrations & Beyond",
-          description:"Every ensemble reflects meticulous craftsmanship with hand embroidery, metallic accents, and layered textures, creating a youthful, expressive, & distinctly Sonam aesthetic."
+          description:"Perfect for weddings, soirées, or festive occasions, every creation is made for ease of movement, comfort, and confident expression."
         },
         {
           title: "The Sonam Signature",
-          description:"Every ensemble reflects meticulous craftsmanship with hand embroidery, metallic accents, and layered textures, creating a youthful, expressive, & distinctly Sonam aesthetic."
+          description:"Distinctive craftsmanship, innovative design, and cultural depth define the Sonam aesthetic, allowing every piece to resonate with elegance and modernity."
         },
       ]
     };
@@ -73,7 +73,7 @@ export default function Contemporary() {
 
     const haldiCraft = {
       heading: "Where Fresh Design Finds Its Rhythm",
-      description:"Where fresh design meets effortless sophistication, Sonam Label’s contemporary edit redefines modern Indian fashion with fluid silhouettes, subtle textures, and thoughtfully crafted details. Each piece is tailored for versatility, comfort, and expressive style—allowing you to move with confidence and ease. Designed for today’s woman who values elegance, individuality, and beautifully refined simplicity always."
+      description:"Sonam Label’s contemporary edit redefines modern Indian fashion with fluid silhouettes, subtle textures, and thoughtfully crafted details. Tailored for today’s woman who values elegance, individuality, and refined simplicity, each piece enables confident movement, effortless style, and expressive sophistication."
     };
 
 

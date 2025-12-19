@@ -433,8 +433,6 @@ padding: 15px 0px 0px 15px;
     width: 10px;
 }
 
-
-
 .bigmenu-tabcontent{
 width: 50%;
 }
@@ -444,7 +442,149 @@ width: 50%;
 }
 
 
+/*----- mobile menu ----*/
 
+.mobilemenu-area {
+  width: 100%;
+  height: 100%;
+  background: #ffffff;
+  position: fixed;
+  top: 0;
+  right: 0;
+  z-index: 10;
+  -moz-transition: all 0.5s ease;
+  -webkit-transition: all 0.5s ease;
+  -ms-transition: all 0.5s ease;
+  -o-transition: all 0.5s ease;
+  transition: all 0.5s ease;
+  padding: 18px;
+  overflow-y: scroll;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.mobilemenu-area::-webkit-scrollbar {
+  display: none;
+}
+
+.mobilemenu-area.close-menu {
+  transform: translateX(100%);
+}
+
+.mobilemenu-area.open-menu {
+  transform: translateX(0px);
+  opacity: 1;
+}
+
+.mobilemenu-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  position: relative;
+  z-index: 11;
+}
+
+.mobilemenu-header img {
+  width: 70px;
+}
+
+.menu-close-btn {
+  font-size: 20px;
+  font-weight: 600;
+  transition: all 0.2s ease-in;
+  color: #000000;
+  line-height: 1;
+  background: none;
+  border: 0;
+  padding: 0;
+  transition: all 0.2s ease-In;
+}
+
+.menu-close-btn:hover {
+  color: #9A0000;
+}
+
+.mobile-mainmenu li a {
+  color: #000;
+  font-size: 15px;
+  transition: all .2s ease-In;
+  text-transform: capitalize;
+  position: relative;
+  border-bottom: 1px solid #D9D9D9;
+  padding: 12px 0px;
+  display: block;
+}
+ 
+.mobile-mainmenu li a:hover {
+  color: #9A0000;
+}
+
+.mobile-mainmenu li:last-child a{
+  border: 0px;
+}
+
+.mobile-mainmenu li a svg{
+font-size: 12px;
+}
+ 
+.mobilemenu-inner {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  left: 0;
+  right: 0;
+  transition: all 0.5s ease;
+  padding: 98px 18px 18px;
+  transform: translateX(-100%);
+}
+
+.mobilemenu-inner.open-inner {
+  transform: translateX(0%);
+}
+
+.mobileinner-data {
+  background: #fff;
+  height: 100%;
+}
+
+.menu-back {
+  color: rgb(0 0 0 / 60%);
+  font-size: 16px;
+  font-weight: 500;
+  transition: all 0.2s ease-In;
+  display: flex;
+  align-items: center;
+}
+
+.menu-back svg{
+    font-size: 12px;
+    margin-right: 1px;
+}
+
+.mobileinner-link {
+margin-top: 10px;
+}
+
+.mobileinner-link a {
+    color: #000;
+    font-size: 15px;
+    transition: all .2s ease-In;
+    text-transform: capitalize;
+    position: relative;
+    border-bottom: 1px solid #D9D9D9;
+    padding: 12px 0px;
+    display: block;
+}
+
+.mobileinner-link a:hover {
+    color: #9A0000;
+}
+ 
+ 
+ 
 
 
 
@@ -2351,17 +2491,16 @@ display: none;
 
 .giftpage-video{
     margin: 70px 0px 50px;
-    position: relative;
+}
+
+.giftpage-video.aboutpage-video::before{
+  display: none;
 }
 
 .giftpage-gallery{
   margin: 60px 0;
 }
 
-
-.weddpage-trad{
-
-}
 
 .weddtrad-1 {
 padding-right: 20px;

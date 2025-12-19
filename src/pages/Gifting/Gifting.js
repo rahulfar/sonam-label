@@ -17,7 +17,7 @@ export default function Gifting() {
 
   return (
     <>
-      <GiftingHead/>
+      <section className='giftpage-head'><GiftingHead/></section>
       <GiftingArt/>
       <GiftingVideo/>
       <GiftingLuxury/>

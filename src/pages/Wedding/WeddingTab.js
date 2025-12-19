@@ -9,23 +9,23 @@ export default function WeddingTab() {
         <div className="container">
             <div className="row justify-content-center"> 
 
-                <div className="col-lg-10">
+                <div className="col-lg-10 col-md-10"> 
                     <Tab.Container defaultActiveKey="logo-tab1">
                         <Tab.Content className="logotab-content">
                             <Tab.Pane eventKey="logo-tab1">
-                                <p>“Sonam Label is redefining contemporary Indian couture with meticulous craftsmanship and personalised artistry bringing timeless bridal traditions to a global audience with modern elegance and heartfelt authenticity.”</p>
+                                <p>“Recognised by Forbes, Sonam Label represents the business of refined Indian couture. Built on disciplined craftsmanship and bespoke artistry, the brand seamlessly blends heritage bridal techniques with contemporary design, positioning Indian luxury as a globally relevant, high-value enterprise.”</p>
                             </Tab.Pane>
 
                             <Tab.Pane eventKey="logo-tab2">
-                                <p>“Sonam Label is redefining contemporary Indian couture with meticulous craftsmanship and personalised artistry bringing timeless bridal traditions to a global audience with modern elegance and heartfelt authenticity.”</p>
+                                <p>“As featured in Vogue, Sonam Label reimagines Indian couture with quiet opulence and emotional storytelling. Every creation reflects meticulous handwork and personalised detail, transforming bridal traditions into modern heirlooms defined by elegance, individuality, and grace.”</p>
                             </Tab.Pane>
 
                             <Tab.Pane eventKey="logo-tab3">
-                                <p>“Sonam Label is redefining contemporary Indian couture with meticulous craftsmanship and personalised artistry bringing timeless bridal traditions to a global audience with modern elegance and heartfelt authenticity.”</p>
+                                <p>“Spotlighted by ELLE, Sonam Label celebrates modern Indian femininity through couture that feels both intimate and expressive. Rooted in artisanal excellence and personalised craftsmanship, the brand brings a fresh, confident sensibility to timeless bridal narratives.”</p>
                             </Tab.Pane>
 
                             <Tab.Pane eventKey="logo-tab4">
-                                <p>“Sonam Label is redefining contemporary Indian couture with meticulous craftsmanship and personalised artistry bringing timeless bridal traditions to a global audience with modern elegance and heartfelt authenticity.”</p>
+                                <p>“Featured in Business of Fashion, Sonam Label exemplifies the evolution of Indian couture into a globally conscious luxury brand. With a focus on craftsmanship, customisation, and design integrity, the label bridges tradition and modernity through a strategically refined couture practice.”</p>
                             </Tab.Pane>
                         </Tab.Content>
 

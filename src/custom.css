@@ -2245,5 +2245,116 @@ display: none;
 }
 
 
+.weddpage-trad{
+
+}
+
+.weddtrad-1 {
+padding-right: 20px;
+margin-top: 40px;
+}
+
+.weddtrad-1 span{
+    font-size: 13px;
+}
+
+.weddtrad-1 span img{
+    width: 10px;
+    vertical-align: baseline;
+}
+
+.weddtrad-1 span img:first-child{
+ margin-right: 5px;
+}
+
+.weddtrad-1 span img:last-child{
+ margin-left: 5px;
+}
+
+.weddtrad-1 .heading {
+    font-size: 24px;
+    margin: 8px 0 30px;
+}
+
+.weddtrad-2 {
+padding-left: 20px;
+}
+
+.weddtrad-2 p{
+margin: 30px 0 0;
+}
+
+.wedd-logotab{
+    background: #EFE8DF;
+    padding: 60px 0px;
+    margin-top: 60px;
+}
+
+.logotab-content p{
+  font-family: "Futura PT Medium";
+  text-align: center;
+  font-size: 22px;
+  margin: 0;
+}
+
+.logotab-link{
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.logotab-link a{
+padding: 0;
+}
+
+.logotab-link a img{
+height: 30px;
+opacity: .3;
+  transition: all .2s ease-In;
+}
+
+.logotab-link a:hover img{
+opacity: 1;
+}
+
+.logotab-link a.active img{
+opacity: 1;
+}
+
+
+/*------- thankyou -------*/
+
+.thankyou-page{
+  padding-top: 70px;
+  height: 100vh;
+  background: url(../public/image/thankyou-back.webp) no-repeat;
+  background-size: cover;
+}
+
+.thankpage-box{
+  width: 700px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 0px 12px;
+  text-align: center;
+}
+
+.thankpage-box p{
+  font-size: 16px;
+  margin: 40px 0 0;
+}
+
+.thankpage-box .img-responsive{
+  width: 70%;
+  margin: 0 auto;
+}
+
+
+
+
+
 
 

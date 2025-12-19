@@ -5,6 +5,9 @@ import HaldiBook from '../Haldi/HaldiBook';
 import HaldiGallery from '../Haldi/HaldiGallery';
 import HaldiCraft from '../Haldi/HaldiCraft';
 import HaldiInstagram from '../Haldi/HaldiInstagram';
+import WeddingTradition from './WeddingTradition';
+import WeddingTab from './WeddingTab';
+import WeddingEmotion from './WeddingEmotion';
 
 export default function Wedding() {
     const subheadData = {
@@ -50,9 +53,9 @@ export default function Wedding() {
     <>
     <Subheader subheadData={subheadData}/>
     <HaldiHead headdata={headdata}/>
-    
-    
-    
+    <WeddingTradition/>
+    <WeddingTab/>
+    <WeddingEmotion/>
     <HaldiBook/>
     <HaldiGallery haldigallery={haldigallery}/>
     <HaldiCraft haldiCraft={haldiCraft}/>

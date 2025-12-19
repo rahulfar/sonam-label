@@ -35,10 +35,9 @@ export default function Footer({footerHide}) {
                             <label className="footer-linkhead">Quick Links</label>
                             <ul className="footer-links">
                               <li><Link to={"/about"}>About</Link></li>
-                              <li><Link to={"/collaboration"}>Collaborations</Link></li>
+                              <li><Link to={"/collaboration"}>Collaboration</Link></li>
                               <li><Link to={"/craft-preservation"}>Craft Preservation</Link></li>
                               <li><Link to={"/our-process"}>Our Process</Link></li>
-                              {/* <li><Link>Occasion</Link></li> */}
                               <li><Link to={"/blog"}>Blog</Link></li>
                               <li><Link to={"/contact"}>Contact</Link></li>
                             </ul>
@@ -48,11 +47,11 @@ export default function Footer({footerHide}) {
                             <label className="footer-linkhead">Collections</label>
                             <ul className="footer-links">
                               <li><Link to={"/contemporary"}>Contemporary</Link></li>
-                              <li><Link>Festive</Link></li>
+                              {/* <li><Link>Festive</Link></li> */}
                               <li><Link to={"/haldi"}>Haldi</Link></li>
                               <li><Link to={"/mehandi"}>Mehandi</Link></li>
                               <li><Link to={"/sangeet"}>Sangeet</Link></li>
-                              <li><Link>Wedding</Link></li>
+                              <li><Link to={"/wedding"}>Wedding</Link></li>
                             </ul>
                         </div>
 

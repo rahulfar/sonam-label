@@ -26,10 +26,10 @@ export default function Header() {
 
               <div className="col-lg-5 col-md-5 mobile-menu">
                   <ul className="main-menu">
-                    <li><Link to={"/"}>Groom</Link></li>
-                    <li><Link to={"/"}>Bride</Link></li>
-                    <li><Link to={"/"}>Family</Link></li>
-                    <li><Link to={"/"}>Gifting</Link></li>
+                    <li><Link to={"/about"}>About</Link></li>
+                    <li><Link to={"/"}>Collection</Link></li>
+                    <li><Link to={"/our-process"}>Our Process</Link></li>
+                    <li><Link to={"/gifting"}>Gifting</Link></li>
                   </ul>
               </div>
 
@@ -41,8 +41,8 @@ export default function Header() {
 
               <div className="col-lg-5 col-md-5 col-sm-6 col-6">
                   <ul className="main-menu right-mainmenu">
-                    <li><Link to={"/"}><small>New</small>Wedding Closet</Link></li>
-                    <li><Link to={"/"}>Collections</Link></li>
+                    <li><Link to={"/wedding"}><small>New</small>Wedding Closet</Link></li>
+                    <li><Link to={"/collaboration"}>Collaboration</Link></li>
                     <li><Link to={"/contact"}>Appointment</Link></li>
                   </ul>
 

@@ -16,6 +16,7 @@ import Contemporary from "../pages/Contemporary/Contemporary";
 import Wedding from "../pages/Wedding/Wedding";
 import Process from "../pages/Process/Process";
 import Gifting from "../pages/Gifting/Gifting";
+import Thankyou from "../pages/thankyou/Thankyou";
 
 export default function NavRouter() {
   return (
@@ -43,7 +44,7 @@ export default function NavRouter() {
         <Route element={<UserLayout footerHide="footer-hider" />}>
           <Route path="404" element={<Error/>} />
           <Route path="*" element={<Navigate to={"/404"}/> }/>
-          {/* <Route path="thankyou" element={<Thankyou />} /> */}
+          <Route path="thankyou" element={<Thankyou />} />
         </Route>
     </Routes>
     </>

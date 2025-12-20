@@ -8,7 +8,7 @@ const SEO = ({ seoData, initialSeo }) => {
   return (
     <Helmet>
 
-      <title>{seo?.title || ''}</title>
+      <title>{seo?.meta_title || ''}</title>
       <meta name="keywords" content={seo?.keywords || ''} />
       <meta name="description" content={seo?.description || ''} />
       <link rel="canonical" href={seo?.canonical_tag || ""} />
@@ -19,14 +19,14 @@ const SEO = ({ seoData, initialSeo }) => {
       <meta property="og:description" content={seo?.og_description || ''} />
       <meta property="og:url" content={seo?.og_url || ""} />
       <meta property="og:site_name" content={seo?.og_site_name || ''} />
-      {seo.og_image && <meta property="og:image" content={seo.og_image || ""} />}
+      {seo.og_image && <meta property="og:image" content={seo.og_image_url || ""} />}
 
       {/* Twitter Meta Tags */}
-      <meta name="twitter:card" content={seo?.twitter_card || ''} />
-      <meta name="twitter:site" content={seo?.twitter_site || '@default_site'} />
-      <meta name="twitter:title" content={seo?.twitter_title || 'Default Title'} />
-      <meta name="twitter:description" content={seo?.twitter_description || ''} />
-      {seo.meta_twitter_image && <meta name="twitter:image" content={seo.twitter_image || ""} />}
+      <meta name="twitter:card" content={seo?.meta_twitter_card || ''} />
+      <meta name="twitter:site" content={seo?.meta_twitter_site || '@default_site'} />
+      <meta name="twitter:title" content={seo?.meta_twitter_title || 'Default Title'} />
+      <meta name="twitter:description" content={seo?.meta_twitter_description || ''} />
+      {seo.meta_twitter_image && <meta name="twitter:image" content={seo.meta_twitter_image || ""} />}
 
 
       {/* All Schema */}

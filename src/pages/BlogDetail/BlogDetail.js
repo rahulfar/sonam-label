@@ -12,10 +12,10 @@ const truncateText = (htmlString, maxLength) => {
     return plainText.length > maxLength ? plainText.substring(0, maxLength) + "..." : plainText;
 };
 
-export default function BlogDetail() {
+export default function BlogDetail({initialData}) {
     const navigate = useNavigate();
     const {blog_slug} = useParams();
-    const [data, setData] = useState([]);
+    const [data, setData] = useState(initialData || []);
     const [allBlog, setAllBlog] = useState([]);
 
     useEffect(() => {

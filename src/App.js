@@ -38,14 +38,14 @@ function App({initialData, initialSeo}) {
 
   const Detailfetcher = async () => {
     try {
-      const response = await fetch(`${BaseUrl}/api/seo-by-url${location.pathname}`, {
+      const response = await fetch(`${BaseUrl}/api/seo${location.pathname}`, {
         method: 'GET',
       });
       const result = await response.json();
-      if (result.seo === false) {
+      if (result.success === false) {
         throw new Error(`API error: ${result.message}`);
       }
-      setSeoData(result.seo);
+      setSeoData(result.data);
     } catch (error) {
       console.error('Fetch error:', error.message);
     }

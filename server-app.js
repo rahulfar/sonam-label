@@ -139,10 +139,9 @@ async function fetchSeo(urlPath) {
     return {};
   }
   try {
-    const response = await fetch(`${BaseUrl}/api/seo-by-url${urlPath}`);
-    // const data = await response.json();
-    // return data.seo || {};
-    return {};
+    const response = await fetch(`${BaseUrl}/api/seo${urlPath}`);
+    const data = await response.json();
+    return data.data || {};
   } catch (err) {
     console.error("Error fetching SEO data:", err);
     return {};

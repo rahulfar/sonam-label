@@ -16,8 +16,12 @@ function App({initialData, initialSeo}) {
   const location = useLocation();
   
   useEffect(() => {
-    if (!sessionStorage.getItem("first_landing_url")) {
-      sessionStorage.setItem("first_landing_url", window.location.href);
+    if (typeof window !== "undefined") {
+      const existingSource = sessionStorage.getItem("source_url");
+      if (!existingSource) {
+        const landingUrl = window.location.href;
+        sessionStorage.setItem("source_url", landingUrl);
+      }
     }
   }, []);
 

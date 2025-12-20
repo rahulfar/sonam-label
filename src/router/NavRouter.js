@@ -16,8 +16,9 @@ import Contemporary from "../pages/Contemporary/Contemporary";
 import Wedding from "../pages/Wedding/Wedding";
 import Process from "../pages/Process/Process";
 import Gifting from "../pages/Gifting/Gifting";
+import React from "react";
 
-export default function NavRouter() {
+export default function NavRouter({initialData}) {
   return (
     <>
     <ScrollToTop />
@@ -28,7 +29,7 @@ export default function NavRouter() {
             <Route path="about" element={<About/>} />
             <Route path="collaboration" element={<Collaboration/>} />
             <Route path="craft-preservation" element={<CraftPreservation/>} />
-            <Route path="blog" element={<Blog/>} />
+            <Route path="blog" element={<Blog initialData={initialData}/>} />
             <Route path="blog-detail" element={<BlogDetail/>} />
             <Route path="haldi" element={<Haldi/>} />
             <Route path="mehandi" element={<Mehandi/>} />

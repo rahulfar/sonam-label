@@ -1,4 +1,5 @@
 import IconsData from './IconsData';
+import React from 'react';
 
 const Icons = ({ name }) => {
 const iconPath = IconsData[name]["path"];

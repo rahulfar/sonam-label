@@ -54,8 +54,8 @@ export default function HaldiImage({haldiimage}) {
                 <div className="col-lg-12">
                     <div className="p-relative">
                         <Slider {...settings} ref={sliderRef}>
-                        {haldiimage.map((img) => (
-                            <img src={img.src} className="img-responsive" alt={img.alt} loading="lazy"/>
+                        {haldiimage.map((img, ind) => (
+                            <img key={ind} src={img.src} className="img-responsive" alt={img.alt} loading="lazy"/>
                         ))}
                         </Slider>
                         <CustomArrows />

@@ -1,7 +1,50 @@
-import React from 'react'
+import React, { useState, useEffect } from 'react'
+import { BaseUrl } from "../../helper/BaseUrl";
+import axios from "axios";
 import { Link } from 'react-router-dom'
 
+const truncateText = (htmlString, maxLength) => {
+    if (!htmlString || typeof htmlString !== "string") return "";
+    const plainText = htmlString.replace(/<\/?[^>]+(>|$)/g, "");
+    return plainText.length > maxLength ? plainText.substring(0, maxLength) + "..." : plainText;
+};
+
 export default function BlogCard() {
+    const [allData, setAllData] = useState([]);
+    const [visibleCount, setVisibleCount] = useState(4); // show 6 initially
+    const [isLoadMore, setIsLoadMore] = useState(true);  
+
+    useEffect(() => {
+    const dataFetcher = async () => {
+        try {
+        const response = await axios.get(`${BaseUrl}/api/blog`);
+        // console.log("API response:", response.data);
+        setAllData(response.data?.data || []); 
+        } catch (error) {
+        console.error("Data fetch error:", error);
+        }
+    };
+
+    dataFetcher();
+    }, []);
+
+    const handleLoadMore = () => {
+        if (isLoadMore) {
+        const newCount = Math.min(visibleCount + 3, allData.length);
+        setVisibleCount(newCount);
+        if (newCount >= allData.length) {
+            setIsLoadMore(false);
+        }
+        } else {
+        setVisibleCount(4); // show 6 initially
+        setIsLoadMore(true);
+        }
+    };
+
+    if (!allData) {
+        return null;
+    }
+
   return (
     <>
     <section className="blogpage">
@@ -12,70 +55,26 @@ export default function BlogCard() {
                     <h1 className="heading center-heading">Our Blogs</h1>
 
                     <div className="blogcard-row">
-                        <div className="bloglist-box">
-                            <Link to={"/blog-detail"}>
+                        {allData.slice(0, visibleCount).map((data, index) => (
+                        <div className="bloglist-box" key={index}>
+                            <Link to={`/blog/${data.slug}`}>
                                 <div>
-                                    <img src="/image/blogpost-1.webp" loading="lazy" className="img-responsive" alt="Blog"/>
+                                    <img src={`${BaseUrl}${data.listing_image}`} loading="lazy" className="img-responsive" alt={data.alt}/>
                                 </div>
-                                <span>Top Bridal Lehenga Trends for Current Year</span>
-                                <p>2025 brides are rewriting the bridal rulebook mixing tradition with modern flair. From bold colors to unique details, here are the top bridal lehenga trends to inspire your dream look.</p>
+                                <span>{truncateText(data.title, 90)}</span>
+                                <p>{truncateText(data.shortdescription, 120)}</p>
                             </Link>
                         </div>
-
-                        <div className="bloglist-box">
-                            <Link to={"/blog-detail"}>
-                                <div>
-                                    <img src="/image/blogpost-2.webp" loading="lazy" className="img-responsive" alt="Blog"/>
-                                </div>
-                                <span>How to Choose the Perfect Bridal Lehenga for Your Body Type</span>
-                                <p>Finding the perfect bridal lehenga is about choosing a silhouette that flatters your body type and boosts your confidence, not just the color or design.</p>
-                            </Link>
-                        </div>
-
-                        <div className="bloglist-box">
-                            <Link to={"/blog-detail"}>
-                                <div>
-                                    <img src="/image/blogpost-3.webp" loading="lazy" className="img-responsive" alt="Blog"/>
-                                </div>
-                                <span>Bridal Lehenga vs Saree: What’s Better for Your Wedding Day?</span>
-                                <p>Choosing between a lehenga and a saree comes down to style, comfort, and tradition—lehengas offer modern glam, while sarees bring timeless elegance.</p>
-                            </Link>
-                        </div>
-
-                        <div className="bloglist-box">
-                            <Link to={"/blog-detail"}>
-                                <div>
-                                    <img src="/image/blogpost-4.webp" loading="lazy" className="img-responsive" alt="Blog"/>
-                                </div>
-                                <span>10 Must-Know Tips Before Buying Your Bridal Lehenga</span>
-                                <p>Buying your bridal lehenga? Don’t miss these 10 quick tips to make the right choice with style and confidence.</p>
-                            </Link>
-                        </div>
-
-                        <div className="bloglist-box">
-                            <Link to={"/blog-detail"}>
-                                <div>
-                                    <img src="/image/blogpost-5.webp" loading="lazy" className="img-responsive" alt="Blog"/>
-                                </div>
-                                <span>Best Places to Buy Bridal Lehengas in (City/Region)</span>
-                                <p>Looking for the perfect bridal lehenga in (City/Region)? Here are the top places that offer stunning designs, quality craftsmanship, and something for every budget.</p>
-                            </Link>
-                        </div>
-
-                        <div className="bloglist-box">
-                            <Link to={"/blog-detail"}>
-                                <div>
-                                    <img src="/image/blogpost-6.webp" loading="lazy" className="img-responsive" alt="Blog"/>
-                                </div>
-                                <span>Luxury Bridal Lehengas Worth the Splurge in Year 2025</span>
-                                <p>Dreaming of a statement bridal look? These luxury lehengas of 2025 are worth every penny for their exquisite craftsmanship, rich fabrics, and timeless appeal.</p>
-                            </Link>
-                        </div>
+                        ))}
                     </div>
-
+                    
+                    {allData.length > 4 && (
                     <div className='text-center'>
-                        <Link className="default-btn red-default">View More</Link>
+                        <Link onClick={handleLoadMore} className="default-btn red-default">
+                            {isLoadMore ? "View More" : "View Less"}
+                        </Link>
                     </div>
+                    )}
                 </div> 
 
             </div>

@@ -30,7 +30,7 @@ export default function NavRouter() {
             <Route path="collaboration" element={<Collaboration/>} />
             <Route path="craft-preservation" element={<CraftPreservation/>} />
             <Route path="blog" element={<Blog/>} />
-            <Route path="blog-detail" element={<BlogDetail/>} />
+            <Route path="blog/:blog_slug" element={<BlogDetail/>} />
             <Route path="haldi" element={<Haldi/>} />
             <Route path="mehandi" element={<Mehandi/>} />
             <Route path="sangeet" element={<Sangeet/>} />

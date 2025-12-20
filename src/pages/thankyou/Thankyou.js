@@ -6,13 +6,13 @@ import Icons from "../../myIcon/Icons";
 export default function Thankyou() {
     const navigate = useNavigate();
 
-    // useEffect(() => {
-    //     const timer = setTimeout(() => {
-    //     navigate("/"); 
-    //     }, 3000);
+    useEffect(() => {
+        const timer = setTimeout(() => {
+        navigate("/"); 
+        }, 3000);
 
-    //     return () => clearTimeout(timer); 
-    // }, [navigate]);
+        return () => clearTimeout(timer); 
+    }, [navigate]);
 
   return (
     <>

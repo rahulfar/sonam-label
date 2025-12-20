@@ -15,7 +15,7 @@ export default function CollaborationContent() {
 
                         <p>Sana was featured wearing Sonam’s signature handcrafted ensemble, reflecting the brand’s commitment to refined craftsmanship, luxurious detailing, and timeless elegance. The collaboration highlighted how Sonam’s couture harmonises effortlessly with strong, dynamic personalities-bringing artistry, confidence, and individuality to the forefront. This moment not only showcased Sonam’s design vision on a national platform but also celebrated the power of couture in shaping unforgettable on-screen presence.</p>
                    
-                        <Link className="default-btn red-default">Explore</Link>
+                        <Link to={"/contact"} className="default-btn red-default">Explore</Link>
 
                         <div className='collabname-image'>
                             <img src="/image/collab-1.webp" className="img-responsive wow animate__animated animate__fadeInLeft" data-wow-duration="1.2s" data-wow-delay="0.4s" alt="collaboration" loading="lazy"/>

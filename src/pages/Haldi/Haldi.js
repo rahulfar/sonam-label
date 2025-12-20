@@ -20,9 +20,9 @@ export default function Haldi() {
     const headdata = {
         title: "Celebrate Haldi Elegance",
         heading: "Vibrant Bridalwear, Thoughtfully Curated",
-        description:"Sonam Label crafts elegant Haldi ensembles that blend modern style with timeless Indian artistry, featuring vibrant colours, graceful silhouettes, and delicate handcrafted details. Each outfit is made for comfort, movement, and a radiant bridal glow. Personalized styling and made-to-measure fits ensure every bride feels confident, celebrated, and beautifully connected to her cultural traditions. Every piece reflects care, creativity, and the spirit of Haldi ceremonies.",
+        description:"Sonam Label designs refined Haldi ensembles that celebrate colour, joy, and tradition through a contemporary lens. Each outfit blends vibrant hues, graceful silhouettes, and delicate handcrafted details rooted in Indian artistry. Created for ease of movement and all-day comfort, our Haldi looks allow the bride to glow naturally while fully enjoying every ritual. With personalised styling and made-to-measure fits, every ensemble feels confident, meaningful, and deeply connected to cultural traditions. Each piece is crafted with intention, creativity, and heartfelt care.",
         buttonText: "Learn More",
-        link: "",
+        link: "/contact",
     };
 
 
@@ -40,23 +40,23 @@ export default function Haldi() {
       accordions: [
         {
           title: "Curated Haldi Looks",
-          description:"Enjoy personalised styling for your Haldi ceremony. Our stylist guides colour, accessory, & texture choices to highlight your radiance & complement your outfit."
+          description:"Receive personalised guidance to select colours, silhouettes, and textures that enhance your natural glow and reflect the joyful spirit of your Haldi celebration."
         },
         {
           title: "Floral Accessory Edit",
-          description:"Enjoy personalised styling for your Haldi ceremony. Our stylist guides colour, accessory, & texture choices to highlight your radiance & complement your outfit."
+          description:"Complete your look with handpicked floral jewellery and accessories that complement your outfit while adding freshness, charm, and festive elegance."
         },
         {
           title: "Bride-Focused Styling",
-          description:"Enjoy personalised styling for your Haldi ceremony. Our stylist guides colour, accessory, & texture choices to highlight your radiance & complement your outfit."
+          description:"Every styling decision is centred around the bride. From outfit balance to accessory pairing, we ensure your look feels effortless, flattering, and uniquely yours."
         },
         {
           title: "Trousseau Mini-Curation",
-          description:"Enjoy personalised styling for your Haldi ceremony. Our stylist guides colour, accessory, & texture choices to highlight your radiance & complement your outfit."
+          description:"Build a cohesive Haldi wardrobe with thoughtfully selected pieces that transition seamlessly from ceremony moments to post-event celebrations."
         },
         {
           title: "Hand-Packed Ritual Gifts",
-          description:"Enjoy personalised styling for your Haldi ceremony. Our stylist guides colour, accessory, & texture choices to highlight your radiance & complement your outfit."
+          description:"Add a thoughtful touch to your Haldi with beautifully curated ritual gifts, carefully packed to reflect warmth, tradition, and celebration."
         },
       ]
     };
@@ -73,7 +73,7 @@ export default function Haldi() {
 
     const haldiCraft = {
       heading: "Crafting Your Perfect Haldi Moment",
-      description:"Your Haldi ceremony deserves an outfit that reflects joy, colour, and tradition. At Sonam Label, we create bespoke Haldi ensembles that blend modern design with timeless craftsmanship, tailored for comfort and radiant confidence. Every detail-from vibrant hues to artisanal accents-is thoughtfully curated to make your Haldi look unique, meaningful, and truly unforgettable. Ensuring each moment feels special and beautifully aligned with your celebration today."
+      description:"Your Haldi ceremony deserves an ensemble that reflects joy, colour, and heartfelt tradition. At Sonam Label, we create bespoke Haldi outfits that blend modern design with artisanal craftsmanship, tailored for comfort and confident elegance. From vibrant palettes to intricate accents, every detail is thoughtfully curated to make your Haldi look personal, meaningful, and truly unforgettable, ensuring each moment feels beautifully aligned with your celebration."
     };
 
 

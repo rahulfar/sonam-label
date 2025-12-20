@@ -335,6 +335,260 @@ width: 65%;
 width: 100%;
 }
 
+
+/*--- drop menu ----*/
+
+.main-menu .dropdown-menu{
+padding:  0px;
+top: 82px !important;
+transform: translateY(20px) !important;
+transition: all .4s ease-out;
+opacity: 0;
+visibility: hidden;
+display: block;
+left: 0 !important;
+right: 0 !important;
+margin: 0 auto;
+width: 1120px;
+border: 0px;
+border-radius: 0px;
+background: none;
+}
+
+.main-menu .dropdown-menu.show{
+opacity: 1;
+visibility: visible;
+transform: translateY(0px) !important;
+}
+
+.main-menu li .nav-item, .main-menu .has-dropdown {
+position: static;
+}
+
+.main-menu .dropdown .dropdown-toggle::after{
+  display: none;
+}
+
+.bigmenu-data{
+  background: #fff;
+  border: 1px solid rgb(0 0 0 / 10%);
+  padding: 15px;
+  width: 60%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.bigmenu-tablink{
+flex-direction: column;
+width: 50%;
+padding: 15px 0px 0px 15px;
+}
+
+.bigmenu-tablink p{
+    font-family: "Futura PT Medium";
+    color: rgb(0 0 0 / 90%);
+    font-size: 20px;
+    text-transform: uppercase;
+    line-height: 1;
+    margin-bottom: 3px;
+}
+
+.bigmenu-tablink .nav-item{
+  margin-top: 15px;
+}
+
+.bigmenu-tablink .nav-item a{
+  padding: 0;
+  transition: all 0.30s ease-In-Out;
+  display: inline-block;
+}
+
+.bigmenu-tablink .nav-item a:hover {
+    padding-left: 15px;
+}
+
+.bigmenu-tablink .nav-item a:before {
+  position: absolute;
+  content: '';
+  background: #9A0000;
+  width: 0px;
+  height: 1.4px;
+  transition: all 0.25s ease-In;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.bigmenu-tablink .nav-item a:hover:before {
+    width: 10px;
+}
+
+
+.bigmenu-tablink .nav-item a.active {
+    padding-left: 15px;
+    color: #9A0000;
+}
+
+.bigmenu-tablink .nav-item a.active:before {
+    width: 10px;
+}
+
+.bigmenu-tabcontent{
+width: 50%;
+}
+
+.bigmenu-tabcontent .tab-pane{
+    transition: all .6s ease-in-out;
+}
+
+
+/*----- mobile menu ----*/
+
+.mobilemenu-area {
+  width: 100%;
+  height: 100%;
+  background: #ffffff;
+  position: fixed;
+  top: 0;
+  right: 0;
+  z-index: 10;
+  -moz-transition: all 0.5s ease;
+  -webkit-transition: all 0.5s ease;
+  -ms-transition: all 0.5s ease;
+  -o-transition: all 0.5s ease;
+  transition: all 0.5s ease;
+  padding: 18px;
+  overflow-y: scroll;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.mobilemenu-area::-webkit-scrollbar {
+  display: none;
+}
+
+.mobilemenu-area.close-menu {
+  transform: translateX(100%);
+}
+
+.mobilemenu-area.open-menu {
+  transform: translateX(0px);
+  opacity: 1;
+}
+
+.mobilemenu-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  position: relative;
+  z-index: 11;
+}
+
+.mobilemenu-header img {
+  width: 70px;
+}
+
+.menu-close-btn {
+  font-size: 20px;
+  font-weight: 600;
+  transition: all 0.2s ease-in;
+  color: #000000;
+  line-height: 1;
+  background: none;
+  border: 0;
+  padding: 0;
+  transition: all 0.2s ease-In;
+}
+
+.menu-close-btn:hover {
+  color: #9A0000;
+}
+
+.mobile-mainmenu li a {
+  color: #000;
+  font-size: 15px;
+  transition: all .2s ease-In;
+  text-transform: capitalize;
+  position: relative;
+  border-bottom: 1px solid #D9D9D9;
+  padding: 12px 0px;
+  display: block;
+}
+ 
+.mobile-mainmenu li a:hover {
+  color: #9A0000;
+}
+
+.mobile-mainmenu li:last-child a{
+  border: 0px;
+}
+
+.mobile-mainmenu li a svg{
+font-size: 12px;
+}
+ 
+.mobilemenu-inner {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  left: 0;
+  right: 0;
+  transition: all 0.5s ease;
+  padding: 98px 18px 18px;
+  transform: translateX(-100%);
+}
+
+.mobilemenu-inner.open-inner {
+  transform: translateX(0%);
+}
+
+.mobileinner-data {
+  background: #fff;
+  height: 100%;
+}
+
+.menu-back {
+  color: rgb(0 0 0 / 60%);
+  font-size: 16px;
+  font-weight: 500;
+  transition: all 0.2s ease-In;
+  display: flex;
+  align-items: center;
+}
+
+.menu-back svg{
+    font-size: 12px;
+    margin-right: 1px;
+}
+
+.mobileinner-link {
+margin-top: 10px;
+}
+
+.mobileinner-link a {
+    color: #000;
+    font-size: 15px;
+    transition: all .2s ease-In;
+    text-transform: capitalize;
+    position: relative;
+    border-bottom: 1px solid #D9D9D9;
+    padding: 12px 0px;
+    display: block;
+}
+
+.mobileinner-link a:hover {
+    color: #9A0000;
+}
+ 
+ 
+ 
+
+
+
+
 /*------*/
 
 .banner-section{
@@ -2237,12 +2491,135 @@ display: none;
 
 .giftpage-video{
     margin: 70px 0px 50px;
-    position: relative;
+}
+
+.giftpage-video.aboutpage-video::before{
+  display: none;
 }
 
 .giftpage-gallery{
   margin: 60px 0;
 }
+
+
+.weddtrad-1 {
+padding-right: 20px;
+margin-top: 40px;
+}
+
+.weddtrad-1 span{
+    font-size: 13px;
+}
+
+.weddtrad-1 span img{
+    width: 10px;
+    vertical-align: baseline;
+}
+
+.weddtrad-1 span img:first-child{
+ margin-right: 5px;
+}
+
+.weddtrad-1 span img:last-child{
+ margin-left: 5px;
+}
+
+.weddtrad-1 .heading {
+    font-size: 24px;
+    margin: 8px 0 30px;
+}
+
+.weddtrad-2 {
+padding-left: 20px;
+}
+
+.weddtrad-2 p{
+margin: 30px 0 0;
+}
+
+.wedd-logotab{
+    background: #EFE8DF;
+    padding: 60px 0px;
+    margin-top: 60px;
+}
+
+.logotab-content p{
+  font-family: "Futura PT Medium";
+  text-align: center;
+  font-size: 22px;
+  margin: 0;
+}
+
+.logotab-link{
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.logotab-link a{
+padding: 0;
+}
+
+.logotab-link a img{
+height: 30px;
+opacity: .3;
+  transition: all .2s ease-In;
+}
+
+.logotab-link a:hover img{
+opacity: 1;
+}
+
+.logotab-link a.active img{
+opacity: 1;
+}
+
+
+/*------- thankyou -------*/
+
+.thankyou-page{
+  padding-top: 130px;
+  height: 100vh;
+  background: url(../public/image/thankyou-back.webp) no-repeat;
+  background-size: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+}
+
+.thankpage-box{
+  width: 750px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 12px;
+  text-align: center;
+}
+
+.thankpage-box .heading{
+  font-size: 32px;
+  margin: 20px 0 8px;
+}
+
+.thankpage-box p{
+  margin: 0;
+}
+
+.thankpage-box .img-responsive{
+  width: 68%;
+  margin: 0 auto;
+}
+
+.thankpage-box .footer-social {
+    padding: 0;
+    border: 0 ;
+    margin-top: 25px;
+}
+
+
 
 
 

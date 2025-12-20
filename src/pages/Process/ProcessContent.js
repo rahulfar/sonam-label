@@ -11,41 +11,39 @@ export default function ProcessContent() {
                     <div className="process-head">
                         <h1 className="heading">The Sonam Label Bespoke Journey</h1>
 
-                        <p>At Sonam Label, every bridal ensemble begins with you. We believe your Mehendi or Haldi outfit should reflect your personality, your rituals, and your story. From choosing the fabrics and palette to defining the embroidery, silhouettes, and embellishment details, our process is built around your vision. You share your preferences - we shape them into a beautifully crafted, couture-level creation made exclusively for you.</p>
+                        <p>At Sonam Label, every bridal or festive ensemble begins with you. We believe your Haldi, Mehendi, or Wedding outfit should reflect your personality, your rituals, and your unique story. From selecting fabrics and palettes to defining embroidery, silhouettes, and embellishments, our couture process is centred around your vision. You share your inspiration, and we transform it into a beautifully crafted, couture level creation made exclusively for you.</p>
                             
-                        <p>Sonam Label shapes your vision into refined reality with thoughtful design, hand-embellished artistry, transparent collaboration, and flawless tailored finishes-blending tradition and modern elegance for a confidently personal celebration.</p>
+                        <p>Our bespoke process combines thoughtful design, hand-embellished artistry, transparent collaboration, and flawless tailoring blending tradition with modern elegance to create an outfit that feels confidently personal and utterly unforgettable.</p>
                     </div>
                 </div>
 
                 <div className="col-lg-8 col-md-8">
                     <div className="process-stepbox wow animate__animated animate__slideInUp" data-wow-duration="1.2s" data-wow-delay="0.1s">
                         <img src="/image/process-step-1.webp" alt="step" loading="lazy"/>
-                        <h2 className='prostep-head'>Give us a peek into your style</h2>
-                        <p>Tell us about yourself, your event, and the mood you want to create. Show us your ideas references, colours, moods, or anything that inspires your dream outfit. Fabric choices, preferred colours, silhouettes, embellishments, and your budget-everything that matters. Reach us through WhatsApp, call, or email-whatever feels easiest for you.</p>
+                        <h2 className='prostep-head'>Give Us a Peek Into Your Style</h2>
+                        <p>Tell us about yourself, your event, and the mood you want to create. Share your ideas, references, colours, fabrics, preferred silhouettes, embellishments, and budget. Connect with us via WhatsApp, call, or email whatever feels easiest. Your inspiration guides the creation of a truly personalised outfit.</p>
                     </div>
 
                     <div className="process-stepbox wow animate__animated animate__slideInUp" data-wow-duration="1.2s" data-wow-delay="0.1s">
                         <img src="/image/process-step-2.webp" alt="step" loading="lazy"/>
                         <h3 className='prostep-head'>Approve Your Custom Design Sketch</h3>
-                        <p>We translate your ideas into a personalised sketch crafted by our design team. You’ll receive the sketch for review, edits, and approval. (A nominal sketch fee is adjusted in your final order.) Once approved, your dedicated project dashboard lets you track every detail of your outfit’s journey.</p>
+                        <p>Our design team translates your vision into a personalised sketch. You’ll review, suggest edits, and approve the design. (A nominal sketch fee is included and adjusted in your final order.) Once approved, you gain access to a dedicated project dashboard to track every detail of your outfit’s journey.</p>
                     </div>
 
                     <div className="process-stepbox wow animate__animated animate__slideInUp" data-wow-duration="1.2s" data-wow-delay="0.1s">
                         <img src="/image/process-step-3.webp" alt="step" loading="lazy"/>
-                        <h4 className='prostep-head'>Give us finer details</h4>
-                        <p>Measurements & Exact Color (we will provide you fabric swatches to choose from). On confirmation production will start.</p>
-                        <p>Work in progress pictures will be sent to you and uploaded on dashboard. On completion of production we send you the images of your outfit.</p>
+                        <h4 className='prostep-head'>Finalise Details & Production</h4>
+                        <p>Confirm your measurements and exact colours we provide fabric swatches for you to choose from. Production begins once details are finalised. Work-in-progress photos are shared and uploaded on your dashboard, so you can follow every stage of creation.</p>
                     </div>
 
                     <div className="process-stepbox wow animate__animated animate__slideInUp" data-wow-duration="1.2s" data-wow-delay="0.1s">
                         <img src="/image/process-step-4.webp" alt="step" loading="lazy"/>
-                        <h4 className='prostep-head'>Be ready to be dazzled as your outfit arrives at your doorstep</h4>
-                        <p>Payment (Balance + Shipping If applicable)</p>
-                        <p>We hand package your outfit and dispatch it with love.</p>
+                        <h4 className='prostep-head'>Be Ready to Be Dazzled</h4>
+                        <p>Once your outfit is completed, we share final images before dispatch. After payment of balance and shipping (if applicable), your couture creation is hand-packaged and delivered to your doorstep with love and care.</p>
                     </div>
 
                     <div className='process-stepbtun'>
-                        <Link className="default-btn red-default">start now</Link>
+                        <Link to={"/contact"} className="default-btn red-default">Start Your Bespoke Journey Today</Link>
                     </div>
                 </div>
 

@@ -6,7 +6,7 @@ const { renderToString } = require("react-dom/server");
 const { StaticRouter } = require("react-router-dom/server");
 const { HelmetProvider } = require("react-helmet-async");
 // const cors = require('cors');
-const BaseUrl = "http://139.59.12.251:8005/";
+const BaseUrl = "http://139.59.6.206/sonamlabel";
 
 
 /* ------------------------------------------------------------------
@@ -153,298 +153,21 @@ async function fetchSeo(urlPath) {
 /* ------------------------------------------------------------------
    Home page Data
    -------------------------------------------------------------------*/
-app.get("/", async (req, res) => {
-  try {
+// app.get("/", async (req, res) => {
+//   try {
 
-    const response = await fetch(`${BaseUrl}api/combine-single-resources`);
-    const resources = await response.json();
-    const initialData = resources || {}
-    const initialSeo = await fetchSeo(req.url);
-    await renderPage(res, req, initialData, initialSeo);
-  } catch (err) {
-    console.error("Error fetching blogs:", err);
-    const initialSeo = await fetchSeo(req.url);
-    await renderPage(res, req, [], initialSeo);
-  }
-});
+//     const response = await fetch(`${BaseUrl}/api/combine-single-resources`);
+//     const resources = await response.json();
+//     const initialData = resources || {}
+//     const initialSeo = await fetchSeo(req.url);
+//     await renderPage(res, req, initialData, initialSeo);
+//   } catch (err) {
+//     console.error("Error fetching blogs:", err);
+//     const initialSeo = await fetchSeo(req.url);
+//     await renderPage(res, req, [], initialSeo);
+//   }
+// });
 
-/* ------------------------------------------------------------------
-   risk-gen-i page Data
-   -------------------------------------------------------------------*/
-app.get("/risk-gen-i", async (req, res) => {
-  try {
-
-    const response = await fetch(`${BaseUrl}api/combine-single-resources`);
-    const resources = await response.json();
-    const initialData = resources || {}
-    const initialSeo = await fetchSeo(req.url);
-    await renderPage(res, req, initialData, initialSeo);
-  } catch (err) {
-    console.error("Error fetching blogs:", err);
-    const initialSeo = await fetchSeo(req.url);
-    await renderPage(res, req, [], initialSeo);
-  }
-});
-
-/* ------------------------------------------------------------------
-   Revenue Cycle Process Automation page Data
-   -------------------------------------------------------------------*/
-app.get("/revenue-cycle-process-automation", async (req, res) => {
-  try {
-
-    const response = await fetch(`${BaseUrl}api/combine-single-resources`);
-    const resources = await response.json();
-    const initialData = resources || {}
-    const initialSeo = await fetchSeo(req.url);
-    await renderPage(res, req, initialData, initialSeo);
-  } catch (err) {
-    console.error("Error fetching blogs:", err);
-    const initialSeo = await fetchSeo(req.url);
-    await renderPage(res, req, [], initialSeo);
-  }
-});
-
-/* ------------------------------------------------------------------
-   Orthopadic page Data
-   -------------------------------------------------------------------*/
-app.get("/orthopedic-billing-solutions", async (req, res) => {
-  try {
-
-    const response = await fetch(`${BaseUrl}api/combine-single-resources`);
-    const resources = await response.json();
-    const initialData = resources || {}
-    const initialSeo = await fetchSeo(req.url);
-    await renderPage(res, req, initialData, initialSeo);
-  } catch (err) {
-    console.error("Error fetching blogs:", err);
-    const initialSeo = await fetchSeo(req.url);
-    await renderPage(res, req, [], initialSeo);
-  }
-});
-
-/* ------------------------------------------------------------------
-   Meet The Team page Data
-   -------------------------------------------------------------------*/
-app.get("/our-team", async (req, res) => {
-  try {
-    const response = await fetch(`${BaseUrl}api/teams`);
-    const teamData = await response.json();
-    const initialData = teamData.teams || [];
-
-    const initialSeo = await fetchSeo(req.url);
-    await renderPage(res, req, initialData, initialSeo);
-  } catch (err) {
-    console.error("Error fetching blogs:", err);
-    const initialSeo = await fetchSeo(req.url);
-    await renderPage(res, req, [], initialSeo);
-  }
-});
-
-/* ------------------------------------------------------------------
-   Leadership page Data
-   -------------------------------------------------------------------*/
-app.get("/leadership", async (req, res) => {
-  try {
-    const response = await fetch(`${BaseUrl}api/leaderships`);
-    const leadershipData = await response.json();
-    const initialData = leadershipData.leaderships || [];
-
-    const initialSeo = await fetchSeo(req.url);
-    await renderPage(res, req, initialData, initialSeo);
-  } catch (err) {
-    console.error("Error fetching blogs:", err);
-    const initialSeo = await fetchSeo(req.url);
-    await renderPage(res, req, [], initialSeo);
-  }
-});
-
-/* ------------------------------------------------------------------
-   Leadership Details page Data
-   -------------------------------------------------------------------*/
-app.get("/leadership/:leadership_slug", async (req, res) => {
-  try {
-
-    const [leadResponse, resourceResponse] = await Promise.all([
-      fetch(`${BaseUrl}api/leadership/view/${req.params.leadership_slug}`),
-      fetch(`${BaseUrl}api/combine-single-resources`)
-    ]);
-
-    const leadData = await leadResponse.json();
-    const resources = await resourceResponse.json();
-    
-    const initialData = {
-      leadership: leadData?.leadership,
-      resources
-    }
-
-    const initialSeo = await fetchSeo(req.url);
-    await renderPage(res, req, initialData, initialSeo);
-  } catch (err) {
-    console.error("Error fetching blog detail:", err);
-    const initialSeo = await fetchSeo(req.url);
-    await renderPage(res, req, {}, initialSeo);
-  }
-});
-
-/* ------------------------------------------------------------------
-   Infographics list page Data
-   -------------------------------------------------------------------*/
-app.get("/infographics", async (req, res) => {
-  try {
-
-    const [infoResponse, resourceResponse] = await Promise.all([
-      fetch(`${BaseUrl}api/infographics`),
-      fetch(`${BaseUrl}api/combine-single-resources`)
-    ]);
-
-    const infoData = await infoResponse.json();
-    const resources = await resourceResponse.json();
-
-    const initialData = {
-      blogs: infoData?.infographics,
-      resources
-    }
-
-    const initialSeo = await fetchSeo(req.url);
-    await renderPage(res, req, initialData, initialSeo);
-  } catch (err) {
-    console.error("Error fetching blogs:", err);
-    const initialSeo = await fetchSeo(req.url);
-    await renderPage(res, req, {}, initialSeo);
-  }
-});
-
-
-/* ------------------------------------------------------------------
-   Video list page Data
-   -------------------------------------------------------------------*/
-app.get("/videos", async (req, res) => {
-  try {
-
-    const [vidResponse, resourceResponse] = await Promise.all([
-      fetch(`${BaseUrl}api/videos`),
-      fetch(`${BaseUrl}api/combine-single-resources`)
-    ]);
-
-    const vidData = await vidResponse.json();
-    const resources = await resourceResponse.json();
-
-    const initialData = {
-      videos: vidData?.videos,
-      resources
-    }
-
-    const initialSeo = await fetchSeo(req.url);
-    await renderPage(res, req, initialData, initialSeo);
-  } catch (err) {
-    console.error("Error fetching blogs:", err);
-    const initialSeo = await fetchSeo(req.url);
-    await renderPage(res, req, {}, initialSeo);
-  }
-});
-
-/* ------------------------------------------------------------------
-   Newsletter list page Data
-   -------------------------------------------------------------------*/
- app.get("/newsletter", async (req, res) => {
-  try {
-    const response = await fetch(`${BaseUrl}api/newsletters`);
-    const Data = await response.json();
-    const initialData = Data.newsletters || [];
-
-    const initialSeo = await fetchSeo(req.url);
-    await renderPage(res, req, initialData, initialSeo);
-  } catch (err) {
-    console.error("Error fetching blogs:", err);
-    const initialSeo = await fetchSeo(req.url);
-    await renderPage(res, req, [], initialSeo);
-  }
-});
-
-
-/* ------------------------------------------------------------------
-   Newsletter Details page Data
-   -------------------------------------------------------------------*/
-app.get("/newsletter/:newsletter_slug", async (req, res) => {
-  try {
-
-    const [newsResponse, resourceResponse] = await Promise.all([
-      fetch(`${BaseUrl}api/newsletter/view/${req.params.newsletter_slug}`),
-      fetch(`${BaseUrl}api/combine-single-resources`)
-    ]);
-
-    const newsData = await newsResponse.json();
-    const resources = await resourceResponse.json();
-    
-    const initialData = {
-      newsletter: newsData?.newsletter,
-      resources
-    }
-
-    const initialSeo = await fetchSeo(req.url);
-    await renderPage(res, req, initialData, initialSeo);
-  } catch (err) {
-    console.error("Error fetching blog detail:", err);
-    const initialSeo = await fetchSeo(req.url);
-    await renderPage(res, req, {}, initialSeo);
-  }
-});
-
-/* ------------------------------------------------------------------
-   Press-Release list page Data
-   -------------------------------------------------------------------*/
-app.get("/press-release", async (req, res) => {
-  try {
-
-    const [Response, resourceResponse] = await Promise.all([
-      fetch(`${BaseUrl}api/press-releases`),
-      fetch(`${BaseUrl}api/combine-single-resources`)
-    ]);
-
-    const Data = await Response.json();
-    const resources = await resourceResponse.json();
-
-    const initialData = {
-      pressreleases: Data?.pressreleases,
-      resources
-    }
-
-    const initialSeo = await fetchSeo(req.url);
-    await renderPage(res, req, initialData, initialSeo);
-  } catch (err) {
-    console.error("Error fetching blogs:", err);
-    const initialSeo = await fetchSeo(req.url);
-    await renderPage(res, req, {}, initialSeo);
-  }
-});
-
-/* ------------------------------------------------------------------
-   Press-Release Details page Data
-   -------------------------------------------------------------------*/
-app.get("/press-release/:pressrelease_slug", async (req, res) => {
-  try {
-
-    const [Response, resourceResponse] = await Promise.all([
-      fetch(`${BaseUrl}api/press-release/view/${req.params.pressrelease_slug}`),
-      fetch(`${BaseUrl}api/combine-single-resources`)
-    ]);
-
-    const Data = await Response.json();
-    const resources = await resourceResponse.json();
-    
-    const initialData = {
-      pressrelease: Data?.pressrelease,
-      resources
-    }
-
-    const initialSeo = await fetchSeo(req.url);
-    await renderPage(res, req, initialData, initialSeo);
-  } catch (err) {
-    console.error("Error fetching blog detail:", err);
-    const initialSeo = await fetchSeo(req.url);
-    await renderPage(res, req, {}, initialSeo);
-  }
-});
 
 /* ------------------------------------------------------------------
    Blogs list page Data
@@ -452,25 +175,16 @@ app.get("/press-release/:pressrelease_slug", async (req, res) => {
 app.get("/blog", async (req, res) => {
   try {
 
-    const [blogResponse, resourceResponse] = await Promise.all([
-      fetch(`${BaseUrl}api/blogs`),
-      fetch(`${BaseUrl}api/combine-single-resources`)
-    ]);
-
-    const blogData = await blogResponse.json();
-    const resources = await resourceResponse.json();
-
-    const initialData = {
-      blogs: blogData?.blogs,
-      resources
-    }
+    const response = await fetch(`${BaseUrl}/api/blog`)
+    const blogData = await response.json();
+    const initialData = blogData?.data;
 
     const initialSeo = await fetchSeo(req.url);
     await renderPage(res, req, initialData, initialSeo);
   } catch (err) {
-    console.error("Error fetching blogs:", err);
+    console.error("Error fetching blog detail:", err);
     const initialSeo = await fetchSeo(req.url);
-    await renderPage(res, req, {}, initialSeo);
+    await renderPage(res, req, [], initialSeo);
   }
 });
 
@@ -479,19 +193,9 @@ app.get("/blog", async (req, res) => {
    -------------------------------------------------------------------*/
 app.get("/blog/:blog_slug", async (req, res) => {
   try {
-
-    const [blogResponse, resourceResponse] = await Promise.all([
-      fetch(`${BaseUrl}api/blog/view/${req.params.blog_slug}`),
-      fetch(`${BaseUrl}api/combine-single-resources`)
-    ]);
-
-    const blogData = await blogResponse.json();
-    const resources = await resourceResponse.json();
-    
-    const initialData = {
-      blog: blogData?.blog,
-      resources
-    }
+    const response = await fetch(`${BaseUrl}/api/blog/${req.params.blog_slug}`)
+    const blogData = await response.json();
+    const initialData = blogData?.data;
 
     const initialSeo = await fetchSeo(req.url);
     await renderPage(res, req, initialData, initialSeo);
@@ -499,44 +203,6 @@ app.get("/blog/:blog_slug", async (req, res) => {
     console.error("Error fetching blog detail:", err);
     const initialSeo = await fetchSeo(req.url);
     await renderPage(res, req, {}, initialSeo);
-  }
-});
-
-/* ------------------------------------------------------------------
-   All resources page Data
-   -------------------------------------------------------------------*/
-app.get("/resources", async (req, res) => {
-  try {
-
-    const response = await fetch(`${BaseUrl}api/combine-multi-resources`)
-    const resourceData = await response.json();
-    const initialData = resourceData || {};
-
-    const initialSeo = await fetchSeo(req.url);
-    await renderPage(res, req, initialData, initialSeo);
-  } catch (err) {
-    console.error("Error fetching blog detail:", err);
-    const initialSeo = await fetchSeo(req.url);
-    await renderPage(res, req, [], initialSeo);
-  }
-});
-
-/* ------------------------------------------------------------------
-   Case Study page Data
-   -------------------------------------------------------------------*/
-app.get("/case-study", async (req, res) => {
-  try {
-
-    const response = await fetch(`${BaseUrl}api/casestudys`)
-    const caseData = await response.json();
-    const initialData = caseData.casestudys || [];
-
-    const initialSeo = await fetchSeo(req.url);
-    await renderPage(res, req, initialData, initialSeo);
-  } catch (err) {
-    console.error("Error fetching blog detail:", err);
-    const initialSeo = await fetchSeo(req.url);
-    await renderPage(res, req, [], initialSeo);
   }
 });
 
@@ -553,7 +219,7 @@ app.get("/*", async (req, res) => {
 /* ------------------------------------------------------------------
    listening the app
    -------------------------------------------------------------------*/
-app.listen(8012, () => {
-  console.log("✅ SSR server running at http://localhost:8012");
+app.listen(3000, () => {
+  console.log("✅ SSR server running at http://localhost:3000");
 });
 

@@ -48,7 +48,7 @@ export default function HomeStyle() {
                     <img src="/image/homestyle-1.webp" className="img-responsive" alt="style" loading="lazy"/>
                     <div>
                         <h4 className='heading'>Style Your Child</h4>
-                        <Link className="default-btn">Discover Now</Link>
+                        <Link to={"/contemporary"} className="default-btn">Discover Now</Link>
                     </div>
                 </div>
             </div>
@@ -58,7 +58,7 @@ export default function HomeStyle() {
                     <img src="/image/homestyle-2.webp" className="img-responsive" alt="style" loading="lazy"/>
                     <div>
                         <h4 className='heading'>Craft Your Dream</h4>
-                        <Link className="default-btn">Curate Your Look</Link>
+                        <Link to={"/wedding"} className="default-btn">Curate Your Look</Link>
                     </div>
                 </div>
             </div>

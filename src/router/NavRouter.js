@@ -17,36 +17,37 @@ import Wedding from "../pages/Wedding/Wedding";
 import Process from "../pages/Process/Process";
 import Gifting from "../pages/Gifting/Gifting";
 import React from "react";
+import Thankyou from "../pages/thankyou/Thankyou";
 
-export default function NavRouter({initialData}) {
+export default function NavRouter({ initialData }) {
   return (
     <>
-    <ScrollToTop />
-    <Routes> 
+      <ScrollToTop />
+      <Routes>
         <Route path="/" element={<UserLayout />}>
-            <Route index element={<Home />} />
-            <Route path="contact" element={<Contact/>} />
-            <Route path="about" element={<About/>} />
-            <Route path="collaboration" element={<Collaboration/>} />
-            <Route path="craft-preservation" element={<CraftPreservation/>} />
-            <Route path="blog" element={<Blog initialData={initialData}/>} />
-            <Route path="blog-detail" element={<BlogDetail/>} />
-            <Route path="haldi" element={<Haldi/>} />
-            <Route path="mehandi" element={<Mehandi/>} />
-            <Route path="sangeet" element={<Sangeet/>} />
-            <Route path="contemporary" element={<Contemporary/>} />
-            <Route path="wedding" element={<Wedding/>} />
-            <Route path="our-process" element={<Process/>} />
-            <Route path="gifting" element={<Gifting/>} />
+          <Route index element={<Home />} />
+          <Route path="contact" element={<Contact />} />
+          <Route path="about" element={<About />} />
+          <Route path="collaboration" element={<Collaboration />} />
+          <Route path="craft-preservation" element={<CraftPreservation />} />
+          <Route path="blog" element={<Blog initialData={initialData} />} />
+          <Route path="blog/:blog_slug" element={<BlogDetail initialData={initialData} />} />
+          <Route path="haldi" element={<Haldi />} />
+          <Route path="mehandi" element={<Mehandi />} />
+          <Route path="sangeet" element={<Sangeet />} />
+          <Route path="contemporary" element={<Contemporary />} />
+          <Route path="wedding" element={<Wedding />} />
+          <Route path="our-process" element={<Process />} />
+          <Route path="gifting" element={<Gifting />} />
         </Route>
 
         {/* Routes without footer*/}
         <Route element={<UserLayout footerHide="footer-hider" />}>
-          <Route path="404" element={<Error/>} />
-          <Route path="*" element={<Navigate to={"/404"}/> }/>
-          {/* <Route path="thankyou" element={<Thankyou />} /> */}
+          <Route path="404" element={<Error />} />
+          <Route path="*" element={<Navigate to={"/404"} />} />
+          <Route path="thankyou" element={<Thankyou />} />
         </Route>
-    </Routes>
+      </Routes>
     </>
   )
 }

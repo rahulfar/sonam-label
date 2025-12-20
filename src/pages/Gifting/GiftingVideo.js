@@ -8,7 +8,7 @@ export default function GiftingVideo() {
 
   return (
     <>
-    <section className="giftpage-video">
+    <section className="giftpage-video aboutpage-video">
         <div className="about-videobox">
             <span>Elegant Wraps</span>
             <Link onClick={() => { setModalShow(true);}} className="video-play-button"><span></span></Link>

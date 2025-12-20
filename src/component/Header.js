@@ -1,9 +1,20 @@
 import { useEffect, useState, useCallback } from 'react'
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import React from 'react'
+import { NavDropdown } from "react-bootstrap";
+import Nav from "react-bootstrap/Nav";
+import Tab from "react-bootstrap/Tab";
+import MobileMenu from './MobileMenu';
 
 export default function Header() {
   const [isSticky, setIsSticky] = useState(false);
+
+  const [isOpen, setIsOpen] = useState(false);
+  const handleToggleMenu = useCallback(() => setIsOpen((prev) => !prev), []);
+
+  const [activeKey, setActiveKey] = useState("plat-tab1");
+  const [dropdownOpen2, setDropdownOpen2] = useState(false);
+  const location = useLocation();
 
   const handleScroll = useCallback(() => {
     const heightFromTop = window.scrollY;
@@ -14,6 +25,31 @@ export default function Header() {
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, [handleScroll]);
+
+
+  useEffect(() => {
+    setDropdownOpen2(false); // close dropdown on navigation
+  }, [location.pathname]);
+
+
+  useEffect(() => {
+    const slug = location.pathname.replace("/", "");
+
+    if (tabMap[slug]) {
+      setActiveKey(tabMap[slug]);
+    } else {
+      setActiveKey("plat-tab1"); // default
+    }
+  }, [location.pathname]);
+
+
+  const tabMap = {
+    haldi: "plat-tab1",
+    mehandi: "plat-tab2",
+    sangeet: "plat-tab3",
+    contemporary: "plat-tab4",
+    wedding: "plat-tab5",
+  };
 
   return (
     <>
@@ -26,27 +62,76 @@ export default function Header() {
 
               <div className="col-lg-5 col-md-5 mobile-menu">
                   <ul className="main-menu">
-                    <li><Link to={"/"}>Groom</Link></li>
-                    <li><Link to={"/"}>Bride</Link></li>
-                    <li><Link to={"/"}>Family</Link></li>
-                    <li><Link to={"/"}>Gifting</Link></li>
+                    <li><Link to={"/about"}>About</Link></li>
+
+                    <li  className="has-dropdown">
+                      <NavDropdown id="nav-dropdown-dark-example" title="Collection" menuVariant="light" show={dropdownOpen2} onToggle={(isOpen) => setDropdownOpen2(isOpen)}>
+                        <div className="bigmenu-data">
+                          <Tab.Container activeKey={activeKey} onSelect={setActiveKey}>
+                            <Nav className="bigmenu-tablink">
+                              <p>Collection</p>
+                              <Nav.Item>
+                                <Nav.Link to={"/haldi"} as={Link} eventKey="plat-tab1" onMouseEnter={() => setActiveKey("plat-tab1")}>Haldi</Nav.Link>
+                              </Nav.Item>
+
+                              <Nav.Item>
+                                <Nav.Link to={"/mehandi"} as={Link} eventKey="plat-tab2" onMouseEnter={() => setActiveKey("plat-tab2")}>Mehandi</Nav.Link>
+                              </Nav.Item>
+
+                              <Nav.Item>
+                                <Nav.Link to={"/sangeet"} as={Link} eventKey="plat-tab3" onMouseEnter={() => setActiveKey("plat-tab3")}>Sangeet</Nav.Link>
+                              </Nav.Item>
+
+                              <Nav.Item>
+                                <Nav.Link to={"/contemporary"} as={Link} eventKey="plat-tab4" onMouseEnter={() => setActiveKey("plat-tab4")}>Contemporary</Nav.Link>
+                              </Nav.Item>
+
+                              <Nav.Item>
+                                <Nav.Link to={"/wedding"} as={Link} eventKey="plat-tab5" onMouseEnter={() => setActiveKey("plat-tab5")}>Wedding</Nav.Link>
+                              </Nav.Item>
+                            </Nav>
+
+                            <Tab.Content className="bigmenu-tabcontent">
+                                <Tab.Pane eventKey="plat-tab1">
+                                  <img src="/image/tabmenu-img1.webp" className="img-responsive" alt="Collection" />
+                                </Tab.Pane>
+                                <Tab.Pane eventKey="plat-tab2">
+                                  <img src="/image/tabmenu-img2.webp" className="img-responsive" alt="Collection" />
+                                </Tab.Pane>
+                                <Tab.Pane eventKey="plat-tab3">
+                                  <img src="/image/tabmenu-img3.webp" className="img-responsive" alt="Collection" />
+                                </Tab.Pane>
+                                <Tab.Pane eventKey="plat-tab4">
+                                  <img src="/image/tabmenu-img4.webp" className="img-responsive" alt="Collection" />
+                                </Tab.Pane>
+                                <Tab.Pane eventKey="plat-tab5">
+                                  <img src="/image/tabmenu-img5.webp" className="img-responsive" alt="Collection" />
+                                </Tab.Pane>
+                            </Tab.Content>
+                          </Tab.Container>
+                        </div>
+                      </NavDropdown>
+                    </li>
+
+                    <li><Link to={"/our-process"}>Our Process</Link></li>
+                    <li><Link to={"/gifting"}>Gifting</Link></li>
                   </ul>
               </div>
 
               <div className="col-lg-2 col-md-2 col-sm-6 col-6">
-                <div className="logo">
+                <div className="logo"> 
                   <Link to={"/"}><img src="/image/logo.webp" alt="Logo" /></Link>
                 </div>
               </div>
 
               <div className="col-lg-5 col-md-5 col-sm-6 col-6">
                   <ul className="main-menu right-mainmenu">
-                    <li><Link to={"/"}><small>New</small>Wedding Closet</Link></li>
-                    <li><Link to={"/"}>Collections</Link></li>
+                    <li><Link to={"/wedding"}><small>New</small>Wedding Closet</Link></li>
+                    <li><Link to={"/collaboration"}>Collaboration</Link></li>
                     <li><Link to={"/contact"}>Appointment</Link></li>
                   </ul>
 
-                  <div className="menu-toogle">
+                  <div className="menu-toogle" onClick={handleToggleMenu}>
                     <div className="menu-line icon-top"></div>
                     <div className="menu-line icon-center"></div>
                     <div className="menu-line icon-bottom"></div>
@@ -57,6 +142,8 @@ export default function Header() {
           </div>
       </div>
     </header>
+
+    <MobileMenu isOpen={isOpen} setIsOpen={setIsOpen} />
     </>
   )
 }

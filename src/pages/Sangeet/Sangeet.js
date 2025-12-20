@@ -12,7 +12,7 @@ import HaldiService from '../Haldi/HaldiService';
 export default function Sangeet() {
     const subheadData = {
       image: '../image/sangeet-banner.webp',
-      heading: 'Sangeet Styles That Blend Luxury, Comfort, & Celebration',
+      heading: 'Sangeet Styles: Luxury, Comfort, & Celebration',
       pagename: 'Sangeet',
     }
 
@@ -20,9 +20,9 @@ export default function Sangeet() {
     const headdata = {
         title: "celebrate the rhythm of sangeet style",
         heading: "Designed For Joyful Movement",
-        description:"At Sonam Label, Sangeet fashion comes alive through dynamic silhouettes crafted for effortless movement. Each ensemble blends artisanal craftsmanship with modern charm, offering fluid drapes, rhythmic embellishments, and vibrant hues inspired by celebration. Thoughtfully tailored for comfort and elegance, our Sangeet edit ensures you feel radiant, confident, and beautifully in sync with every beat of your special night, creating memories that last forever always.",
+        description:"At Sonam Label, Sangeet fashion comes alive through dynamic silhouettes crafted for effortless movement. Each ensemble merges artisanal craftsmanship with modern elegance, featuring fluid drapes, rhythmic embellishments, and vibrant hues inspired by festive celebration. Designed for comfort, style, and confidence, our Sangeet collection ensures you feel radiant, graceful, and perfectly in sync with every beat of your special night, creating memories that last a lifetime.",
         buttonText: "Learn More",
-        link: "",
+        link: "/contact",
     };
 
 
@@ -40,23 +40,23 @@ export default function Sangeet() {
       accordions: [
         {
           title: "Curated Sangeet Looks",
-          description:"Our stylists curate accessories, tones, and finishes that elevate your Sangeet outfit, ensuring you look radiant and perfectly styled under vibrant lights."
+          description:"Our stylists provide personalised guidance on accessories, colours, and finishes to elevate your Sangeet ensemble, ensuring you shine under the vibrant lights."
         },
         {
           title: "Dance-Ready Styling & Accessories",
-          description:"Our stylists curate accessories, tones, and finishes that elevate your Sangeet outfit, ensuring you look radiant and perfectly styled under vibrant lights."
+          description:"Handpicked accessories and jewellery are selected to complement your outfit while allowing freedom of movement for all your dance moments."
         },
         {
           title: "Bride-Focused Silhouettes",
-          description:"Our stylists curate accessories, tones, and finishes that elevate your Sangeet outfit, ensuring you look radiant and perfectly styled under vibrant lights."
+          description:"Silhouettes are tailored for the bride, combining elegance and comfort so you can celebrate freely and feel confident throughout the evening."
         },
         {
           title: "Trousseau Mini-Curation",
-          description:"Our stylists curate accessories, tones, and finishes that elevate your Sangeet outfit, ensuring you look radiant and perfectly styled under vibrant lights."
+          description:"Complete your Sangeet wardrobe with curated pieces that transition beautifully from ceremony to after-party, maintaining cohesive style and festive flair."
         },
         {
           title: "Hand-Crafted Celebration Gifts",
-          description:"Our stylists curate accessories, tones, and finishes that elevate your Sangeet outfit, ensuring you look radiant and perfectly styled under vibrant lights."
+          description:"Thoughtfully curated gifts, hand-packed with care, add meaningful touches to your Sangeet celebrations, reflecting joy, tradition, and celebration."
         },
       ]
     };
@@ -73,7 +73,7 @@ export default function Sangeet() {
 
     const haldiCraft = {
       heading: "Celebrating Every Sangeet Moment",
-      description:"At Sonam Label, Sangeet style is envisioned for movement, joy, and radiant celebration. Each ensemble blends artisanal craftsmanship with contemporary elegance, featuring fluid drapes, shimmering accents, and silhouettes that flow effortlessly with every beat. Thoughtfully designed for comfort, confidence, and expressive rhythm, our Sangeet edit ensures you feel luminous, graceful, and beautifully connected to every moment of your musical night."
+      description:"Sangeet style at Sonam Label is designed for movement, joy, and radiant celebration. Each ensemble features hand-embellished fabrics, flowing drapes, and shimmering accents that move gracefully with every beat. Thoughtfully crafted for comfort and confidence, our Sangeet collection ensures you feel luminous, elegant, and beautifully attuned to every special moment of your musical night."
     };
 
 

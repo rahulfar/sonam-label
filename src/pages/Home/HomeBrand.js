@@ -8,7 +8,7 @@ export default function HomeBrand() {
         <div className="homebanner-text wow animate__animated animate__fadeInUp" data-wow-duration="1s" data-wow-delay="0.2s">
             <h2 className='heading'>The Brand</h2>
             <p>Elegance Shaped From Your Story</p>
-            <Link className="default-btn">Consult Now</Link>
+            <Link to={"/about"} className="default-btn">know Now</Link>
         </div>
 
         <img src="/image/brand-banner.webp" className="img-responsive" alt="brand" loading="lazy"/>

@@ -2,7 +2,7 @@ import React from 'react'
 import Subheader from '../../component/Subheader'
 import BlogCard from './BlogCard'
 
-export default function Blog() {
+export default function Blog({initialData}) {
     const subheadData = {
       image: '../image/blog-banner.webp',
       heading: 'From the Loom Heritage, Fashion, Culture',
@@ -12,7 +12,7 @@ export default function Blog() {
   return (
     <>
     <Subheader subheadData={subheadData}/>
-    <BlogCard/>
+    <BlogCard initialData={initialData}/>
     </>
   )
 }

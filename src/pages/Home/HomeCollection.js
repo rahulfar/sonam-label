@@ -39,7 +39,7 @@ export default function HomeCollection() {
                     <img src="/image/collection-1.webp" className="img-responsive" alt="collection" loading="lazy"/>
                     <div>
                         <h4 className="heading">Ethereal Lehengas Collection</h4>
-                        <Link className="default-btn">Explore</Link>
+                        <Link to={"/wedding"} className="default-btn">Explore</Link>
                     </div>
                 </div>
             </div>
@@ -49,7 +49,7 @@ export default function HomeCollection() {
                     <img src="/image/collection-2.webp" className="img-responsive" alt="collection" loading="lazy"/>
                     <div>
                         <h4 className="heading">Regal couture Collection</h4>
-                        <Link className="default-btn">Explore</Link>
+                        <Link to={"/mehandi"} className="default-btn">Explore</Link>
                     </div>
                 </div>
             </div>

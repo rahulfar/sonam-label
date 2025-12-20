@@ -1,8 +1,61 @@
-import { Link } from "react-router-dom";
+import React, { useState} from "react";
+import { BaseUrl } from "../helper/BaseUrl";
+import { toast } from "react-toastify";
+import { Link, useNavigate } from "react-router-dom";
 import Icons from "../myIcon/Icons";
-import React from 'react'
 
 export default function Footer({footerHide}) {
+  const navigate = useNavigate();
+  const [loading, setLoading] = useState(false);
+
+  const currentUrl = typeof window !== "undefined" ? window.location.href : "";
+  const sourceUrl = typeof window !== "undefined" ? sessionStorage.getItem("source_url") || "" : "";
+  const [formData, setFormData] = useState({
+    email: "",
+    source_url: sourceUrl,
+    // current_url: currentUrl,
+  })
+
+  const handleChange = (e) => {
+    const { name, value } = e.target;
+
+    setFormData(prev => ({
+      ...prev,
+      source_url: sourceUrl,
+      // current_url: currentUrl,
+      [name]: value
+    }));
+  };
+
+
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+    try {
+      setLoading(true);
+      const response = await fetch(`${BaseUrl}/api/newslatter-saves`, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(formData),
+      });
+
+      const result = await response.json();
+
+      if (result.success === true) {
+        toast.success(result.message)
+        navigate("/thankyou");
+      } else {
+        toast.error(result.message)
+      }
+    } catch (error) {
+      console.error("Error:", error);
+      toast.error("Something went wrong while submitting the form.");
+    } finally {
+      setLoading(false);
+    }
+  }
+
   return (
     <>
     <footer className={`footer ${footerHide || ""}`}>
@@ -59,9 +112,11 @@ export default function Footer({footerHide}) {
                             <div className="footer-subscribe">
                                 <label className="footer-linkhead">Stay in the loop!</label>
                                 <p>Get our monthly newsletter and special subscriber offers sent right to your inbox.</p>
-                                <form>
-                                  <input className="form-control" name="email" type="email" placeholder="Email Address" />
-                                  <Link className="default-btn red-default">Subscribe Now</Link>
+                                <form onSubmit={handleSubmit}>
+                                  <input value={formData.email} onChange={handleChange} type="email" name="email" placeholder="Email Address" className="form-control"/>
+                                  <button type="submit" className="default-btn red-default">
+                                      {loading ? "submitting..." : "Subscribe Now"}
+                                  </button>
                                 </form>
                             </div>
                         </div>

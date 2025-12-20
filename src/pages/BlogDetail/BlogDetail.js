@@ -1,8 +1,49 @@
-import React from 'react'
+import React, { useState, useEffect } from 'react'
 import { Link } from "react-router-dom";
 import Icons from "../../myIcon/Icons";
+import { BaseUrl } from "../../helper/BaseUrl";
+import { useNavigate } from 'react-router-dom';
+import { useParams } from 'react-router-dom';
+import axios from "axios";
+
+const truncateText = (htmlString, maxLength) => {
+    if (!htmlString || typeof htmlString !== "string") return "";
+    const plainText = htmlString.replace(/<\/?[^>]+(>|$)/g, "");
+    return plainText.length > maxLength ? plainText.substring(0, maxLength) + "..." : plainText;
+};
 
 export default function BlogDetail() {
+    const navigate = useNavigate();
+    const {blog_slug} = useParams();
+    const [data, setData] = useState([]);
+    const [allBlog, setAllBlog] = useState([]);
+
+    useEffect(() => {
+      const fetchData = async () => {
+        try {
+          const response = await axios.get(`${BaseUrl}/api/blog/${blog_slug}`);
+          setData(response.data?.data);
+          if(response.error){
+            navigate("/404")
+          }
+        } catch (error) {
+          console.error("Error fetching blog data:", error);
+        }
+      };
+  
+      fetchData();
+    }, [blog_slug]);
+
+
+    const convertDate = (dateString) => {
+        const date = new Date(dateString);
+        const months = ["Jan", "Feb", "March", "April", "May", "June", "July", "Aug", "Sep", "Oct", "Nov", "Dec"];
+        const month = months[date.getMonth()];
+        const day = date.getDate();
+        const year = date.getFullYear();
+        return `${month} ${day}, ${year}`;
+    };
+
   return (
     <>
     <section className="blogdetail">
@@ -10,6 +51,69 @@ export default function BlogDetail() {
             <div className="row justify-content-center">
 
                 <div className="col-lg-10 col-md-10">
+                    <div className='blogdetail-head'>
+                        <span>{convertDate(data?.created_at)}</span>
+                        <h1 className="heading gradient-color">{data?.title}</h1>
+                        <p>Written By {data?.author_name}</p>
+                    </div>
+
+                    <div className='blogdetail-content'>
+                        <img src={`${BaseUrl}${ data?.image1 }`} className="img-responsive mt-0" alt="blog"/>
+
+                        {data?.shortdescription && <p dangerouslySetInnerHTML={{ __html: data.shortdescription }} />}
+
+                        {data?.first_description && <div dangerouslySetInnerHTML={{ __html: data.first_description }} />}
+
+
+                        <img src={`${BaseUrl}${ data?.image2 }`} className="img-responsive" alt="blog" loading="lazy"/>
+
+                        {data?.second_description && <div dangerouslySetInnerHTML={{ __html: data.second_description }} />}
+
+
+                        <img src={`${BaseUrl}${ data?.image3 }`} className="img-responsive" alt="blog" loading="lazy"/>
+
+                        {data?.third_description && <div dangerouslySetInnerHTML={{ __html: data.third_description }} />}
+
+
+                        <img src={`${BaseUrl}${ data?.image4 }`} className="img-responsive" alt="blog" loading="lazy"/>
+
+                        {data?.fourth_description && <div dangerouslySetInnerHTML={{ __html: data.fourth_description }} />}
+
+
+                        <div className="blogdetail-social">
+                            <Link to={"https://www.facebook.com/profile.php?id=61561567174333"} target="_blank" aria-label="Facebook"><Icons name="facebook"/></Link>
+                            <Link to={"https://www.instagram.com/sonamslabel"} target="_blank" aria-label="instagram"><Icons name="instagram"/></Link>
+                            <Link to={"https://www.pinterest.com/sonamlabel"} target="_blank" aria-label="pinterest"><Icons name="pinterest"/></Link>
+                            <Link to={"https://www.youtube.com/@SonamLabel"} target="_blank" aria-label="youtube"><Icons name="youtube"/></Link>
+                        </div>
+                    </div>
+
+                    <div className='blog-nextprev'>
+                        {data?.previous_blog && (
+                        <Link to={`/blog/${data.previous_blog.slug}`} className='nextprev-box'>
+                            <img src={`${BaseUrl}${data.previous_blog.listing_image}`} alt={data.previous_blog.alt} loading="lazy"/>
+                            <div>
+                                <h5>{truncateText(data.previous_blog.title, 30)}</h5>
+                                <p>{truncateText(data.previous_blog.shortdescription, 65)}</p>
+                                <span className='gradient-color'>Previous Post</span>
+                            </div>
+                        </Link>
+                        )}
+
+                        {data?.next_blog && (
+                        <Link to={`/blog/${data.next_blog.slug}`} className='nextprev-box'>
+                            <img src={`${BaseUrl}${data.next_blog.listing_image}`} alt={data.next_blog.alt} loading="lazy"/>
+                            <div>
+                                <h5>{truncateText(data.next_blog.title, 30)}</h5>
+                                <p>{truncateText(data.next_blog.shortdescription, 65)}</p>
+                                <span className='gradient-color'>Next Post</span>
+                            </div>
+                        </Link>
+                        )}
+                    </div>
+                </div> 
+
+                {/* <div className="col-lg-10 col-md-10">
                     <div className='blogdetail-head'>
                         <span>7 Days Ago</span>
                         <h1 className="heading gradient-color">Top Bridal Lehenga Trends for 2025</h1>
@@ -90,7 +194,7 @@ export default function BlogDetail() {
                             </div>
                         </Link>
                     </div>
-                </div> 
+                </div>  */}
 
             </div>
         </div>

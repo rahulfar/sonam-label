@@ -27,7 +27,6 @@ export default function Footer({footerHide}) {
     }));
   };
 
-
   const handleSubmit = async (e) => {
     e.preventDefault();
     try {
@@ -44,6 +43,11 @@ export default function Footer({footerHide}) {
 
       if (result.success === true) {
         toast.success(result.message)
+        setFormData(prev => ({
+            ...prev,
+            email: ""
+        }));
+
         navigate("/thankyou");
       } else {
         toast.error(result.message)

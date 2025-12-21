@@ -97,7 +97,6 @@ export default function Contact() {
             const result = await response.json();
 
             if (result.success === true) {
-            toast.success(result.message)
             navigate("/thankyou");
             } else {
             toast.error(result.message)

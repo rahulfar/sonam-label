@@ -42,7 +42,6 @@ export default function Footer({footerHide}) {
       const result = await response.json();
 
       if (result.success === true) {
-        toast.success(result.message)
         setFormData(prev => ({
             ...prev,
             email: ""

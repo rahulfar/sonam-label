@@ -148,26 +148,6 @@ async function fetchSeo(urlPath) {
   }
 }
 
-
-/* ------------------------------------------------------------------
-   Home page Data
-   -------------------------------------------------------------------*/
-// app.get("/", async (req, res) => {
-//   try {
-
-//     const response = await fetch(`${BaseUrl}/api/combine-single-resources`);
-//     const resources = await response.json();
-//     const initialData = resources || {}
-//     const initialSeo = await fetchSeo(req.url);
-//     await renderPage(res, req, initialData, initialSeo);
-//   } catch (err) {
-//     console.error("Error fetching blogs:", err);
-//     const initialSeo = await fetchSeo(req.url);
-//     await renderPage(res, req, [], initialSeo);
-//   }
-// });
-
-
 /* ------------------------------------------------------------------
    Blogs list page Data
    -------------------------------------------------------------------*/

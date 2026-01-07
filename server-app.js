@@ -6,7 +6,7 @@ const { renderToString } = require("react-dom/server");
 const { StaticRouter } = require("react-router-dom/server");
 const { HelmetProvider } = require("react-helmet-async");
 // const cors = require('cors');
-const BaseUrl = "http://139.59.6.206/sonamlabel";
+const BaseUrl = "https://admin.sonamlabel.com";
 
 
 /* ------------------------------------------------------------------
@@ -198,7 +198,7 @@ app.get("/*", async (req, res) => {
 /* ------------------------------------------------------------------
    listening the app
    -------------------------------------------------------------------*/
-app.listen(3000, () => {
-  console.log("✅ SSR server running at http://localhost:3000");
+app.listen(8015, () => {
+  console.log("✅ SSR server running at http://localhost:8015");
 });
 

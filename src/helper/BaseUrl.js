@@ -1,1 +1,2 @@
-export const BaseUrl = "http://139.59.6.206/sonamlabel"
+export const BaseUrl = "https://admin.sonamlabel.com"
+ 

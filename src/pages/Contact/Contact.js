@@ -3,10 +3,12 @@ import Subheader from '../../component/Subheader'
 import { BaseUrl } from "../../helper/BaseUrl";
 import { toast } from "react-toastify";
 import { Link, useNavigate } from "react-router-dom";
+import ReCAPTCHA from "react-google-recaptcha";
 
 export default function Contact() {
     const navigate = useNavigate();
     const [loading, setLoading] = useState(false);
+    const [captchaToken, setCaptchaToken] = useState(null);
 
     const currentUrl = typeof window !== "undefined" ? window.location.href : "";
     const sourceUrl = typeof window !== "undefined" ? sessionStorage.getItem("source_url") || "" : "";
@@ -40,6 +42,12 @@ export default function Contact() {
             [name]: updatedValue,
         }));
     };
+
+
+    const handleCaptcha = (value) => {
+        setCaptchaToken(value);
+    };
+
 
     const handleSubmit = async (e) => { 
         e.preventDefault();
@@ -81,6 +89,11 @@ export default function Contact() {
 
         if (!formData.state.trim()) {
             toast.error("State is required.");
+            return;
+        }
+
+        if (!captchaToken) {
+            toast.error("Please complete the CAPTCHA");
             return;
         }
 
@@ -185,6 +198,10 @@ export default function Contact() {
 
                             <div className="col-lg-12">
                                 <textarea value={formData.messages} onChange={handleChange} name="messages" placeholder="Message" className="form-control" />
+                            </div>
+
+                            <div className="col-lg-12 mb-3">
+                                <ReCAPTCHA sitekey="6Lf3ClosAAAAAHBljufC2cFazfRU5LAe-0BQMprO" onChange={handleCaptcha}/>
                             </div>
 
                             <div className="col-lg-12">

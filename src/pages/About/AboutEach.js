@@ -63,7 +63,7 @@ export default function AboutEach() {
                         <Slider {...settings} ref={sliderRef}>
                             <div>
                                 <div className="aboutpiece-slidebox">
-                                    <Link to={"/wedding"}>
+                                    <Link to={"/wedding-dress-designers/"}>
                                         <img src="/image/about-piece-1.webp" className="img-responsive" alt="Piece" loading="lazy"/>
                                         <h4 className="heading">Banno</h4>
                                     </Link>
@@ -72,7 +72,7 @@ export default function AboutEach() {
 
                             <div>
                                 <div className="aboutpiece-slidebox">
-                                    <Link to={"/haldi"}>
+                                    <Link to={"/haldi-dresses/"}>
                                         <img src="/image/about-piece-2.webp" className="img-responsive" alt="Piece" loading="lazy"/>
                                         <h4 className="heading">Kanak</h4>
                                     </Link>
@@ -81,7 +81,7 @@ export default function AboutEach() {
 
                             <div>
                                 <div className="aboutpiece-slidebox">
-                                    <Link to={"/mehandi"}>
+                                    <Link to={"/mehandi-dresses/"}>
                                         <img src="/image/about-piece-3.webp" className="img-responsive" alt="Piece" loading="lazy"/>
                                         <h4 className="heading">Anjum</h4>
                                     </Link>
@@ -90,7 +90,7 @@ export default function AboutEach() {
 
                             <div>
                                 <div className="aboutpiece-slidebox">
-                                    <Link to={"/sangeet"}>
+                                    <Link to={"/sangeet-suit/"}>
                                         <img src="/image/about-piece-4.webp" className="img-responsive" alt="Piece" loading="lazy"/>
                                         <h4 className="heading">Ada</h4>
                                     </Link>

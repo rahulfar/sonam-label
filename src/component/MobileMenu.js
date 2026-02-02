@@ -24,7 +24,7 @@ export default function MobileMenu({ isOpen, setIsOpen}) {
         <li><Link onClick={()=>setIsInner3(true)}>Collection <Icons name="arrowRight"/></Link></li>
         <li><Link to={"/our-process"} onClick={handleLinkClick}>Our Process</Link></li>
         <li><Link to={"/gifting"} onClick={handleLinkClick}>Gifting</Link></li>
-        <li><Link to={"/wedding"} onClick={handleLinkClick}>Wedding Closet</Link></li>
+        <li><Link to={"/wedding-dress-designers/"} onClick={handleLinkClick}>Wedding Closet</Link></li>
         <li><Link to={"/collaboration"} onClick={handleLinkClick}>Collaboration</Link></li>
         <li><Link to={"/contact"} onClick={handleLinkClick}>Appointment</Link></li>
       </ul>
@@ -36,11 +36,11 @@ export default function MobileMenu({ isOpen, setIsOpen}) {
             <Link onClick={()=>setIsInner3(false)} className="menu-back"><Icons name="arrowLeft"/> Back</Link>
 
             <div className="mobileinner-link">
-                <Link to={"/haldi"} onClick={() => {handleLinkClick(); setIsInner3(false);}}>Haldi</Link>
-                <Link to={"/mehandi"} onClick={() => {handleLinkClick(); setIsInner3(false);}}>Mehandi</Link>
-                <Link to={"/sangeet"} onClick={() => {handleLinkClick(); setIsInner3(false);}}>Sangeet</Link>
+                <Link to={"/haldi-dresses/"} onClick={() => {handleLinkClick(); setIsInner3(false);}}>Haldi</Link>
+                <Link to={"/mehandi-dresses/"} onClick={() => {handleLinkClick(); setIsInner3(false);}}>Mehandi</Link>
+                <Link to={"/sangeet-suit/"} onClick={() => {handleLinkClick(); setIsInner3(false);}}>Sangeet</Link>
                 <Link to={"/contemporary"} onClick={() => {handleLinkClick(); setIsInner3(false);}}>Contemporary</Link>
-                <Link to={"/wedding"} onClick={() => {handleLinkClick(); setIsInner3(false);}}>Wedding</Link>      
+                <Link to={"/wedding-dress-designers/"} onClick={() => {handleLinkClick(); setIsInner3(false);}}>Wedding</Link>      
             </div>
         </div>
       </div>

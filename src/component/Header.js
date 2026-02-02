@@ -33,7 +33,7 @@ export default function Header() {
 
 
   useEffect(() => {
-    const slug = location.pathname.replace("/", "");
+    const slug = location.pathname.replace(/^\/|\/$/g, "");
 
     if (tabMap[slug]) {
       setActiveKey(tabMap[slug]);
@@ -44,11 +44,11 @@ export default function Header() {
 
 
   const tabMap = {
-    haldi: "plat-tab1",
-    mehandi: "plat-tab2",
-    sangeet: "plat-tab3",
+    "haldi-dresses": "plat-tab1",
+    "mehandi-dresses": "plat-tab2",
+    "sangeet-suit": "plat-tab3",
     contemporary: "plat-tab4",
-    wedding: "plat-tab5",
+    "wedding-dress-designers": "plat-tab5",
   };
 
   return (
@@ -71,15 +71,15 @@ export default function Header() {
                             <Nav className="bigmenu-tablink">
                               <p>Collection</p>
                               <Nav.Item>
-                                <Nav.Link to={"/haldi"} as={Link} eventKey="plat-tab1" onMouseEnter={() => setActiveKey("plat-tab1")}>Haldi</Nav.Link>
+                                <Nav.Link to={"/haldi-dresses/"} as={Link} eventKey="plat-tab1" onMouseEnter={() => setActiveKey("plat-tab1")}>Haldi</Nav.Link>
                               </Nav.Item>
 
                               <Nav.Item>
-                                <Nav.Link to={"/mehandi"} as={Link} eventKey="plat-tab2" onMouseEnter={() => setActiveKey("plat-tab2")}>Mehandi</Nav.Link>
+                                <Nav.Link to={"/mehandi-dresses/"} as={Link} eventKey="plat-tab2" onMouseEnter={() => setActiveKey("plat-tab2")}>Mehandi</Nav.Link>
                               </Nav.Item>
 
                               <Nav.Item>
-                                <Nav.Link to={"/sangeet"} as={Link} eventKey="plat-tab3" onMouseEnter={() => setActiveKey("plat-tab3")}>Sangeet</Nav.Link>
+                                <Nav.Link to={"/sangeet-suit/"} as={Link} eventKey="plat-tab3" onMouseEnter={() => setActiveKey("plat-tab3")}>Sangeet</Nav.Link>
                               </Nav.Item>
 
                               <Nav.Item>
@@ -87,7 +87,7 @@ export default function Header() {
                               </Nav.Item>
 
                               <Nav.Item>
-                                <Nav.Link to={"/wedding"} as={Link} eventKey="plat-tab5" onMouseEnter={() => setActiveKey("plat-tab5")}>Wedding</Nav.Link>
+                                <Nav.Link to={"/wedding-dress-designers/"} as={Link} eventKey="plat-tab5" onMouseEnter={() => setActiveKey("plat-tab5")}>Wedding</Nav.Link>
                               </Nav.Item>
                             </Nav>
 
@@ -126,7 +126,7 @@ export default function Header() {
 
               <div className="col-lg-5 col-md-5 col-sm-6 col-6">
                   <ul className="main-menu right-mainmenu">
-                    <li><Link to={"/wedding"}><small>New</small>Wedding Closet</Link></li>
+                    <li><Link to={"/wedding-dress-designers/"}><small>New</small>Wedding Closet</Link></li>
                     <li><Link to={"/collaboration"}>Collaboration</Link></li>
                     <li><Link to={"/contact"}>Appointment</Link></li>
                   </ul>

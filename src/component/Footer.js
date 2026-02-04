@@ -104,10 +104,10 @@ export default function Footer({footerHide}) {
                             <ul className="footer-links">
                               <li><Link to={"/contemporary"}>Contemporary</Link></li>
                               {/* <li><Link>Festive</Link></li> */}
-                              <li><Link to={"/haldi"}>Haldi</Link></li>
-                              <li><Link to={"/mehandi"}>Mehandi</Link></li>
-                              <li><Link to={"/sangeet"}>Sangeet</Link></li>
-                              <li><Link to={"/wedding"}>Wedding</Link></li>
+                              <li><Link to={"/haldi-dresses/"}>Haldi</Link></li>
+                              <li><Link to={"/mehandi-dresses/"}>Mehandi</Link></li>
+                              <li><Link to={"/sangeet-suit/"}>Sangeet</Link></li>
+                              <li><Link to={"/wedding-dress-designers/"}>Wedding</Link></li>
                               <li><Link to={"/festive"}>festive</Link></li>
                             </ul>
                         </div>

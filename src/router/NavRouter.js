@@ -33,11 +33,11 @@ export default function NavRouter({ initialData }) {
           <Route path="craft-preservation" element={<CraftPreservation />} />
           <Route path="blog" element={<Blog initialData={initialData} />} />
           <Route path="blog/:blog_slug" element={<BlogDetail initialData={initialData} />} />
-          <Route path="haldi" element={<Haldi />} />
-          <Route path="mehandi" element={<Mehandi />} />
-          <Route path="sangeet" element={<Sangeet />} />
+          <Route path="haldi-dresses/" element={<Haldi />} />
+          <Route path="mehandi-dresses/" element={<Mehandi />} />
+          <Route path="sangeet-suit/" element={<Sangeet />} />
           <Route path="contemporary" element={<Contemporary />} />
-          <Route path="wedding" element={<Wedding />} />
+          <Route path="wedding-dress-designers/" element={<Wedding />} />
           <Route path="our-process" element={<Process />} />
           <Route path="gifting" element={<Gifting />} />
           <Route path="festive" element={<Festive />} />

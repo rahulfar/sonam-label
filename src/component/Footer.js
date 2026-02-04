@@ -108,6 +108,7 @@ export default function Footer({footerHide}) {
                               <li><Link to={"/mehandi"}>Mehandi</Link></li>
                               <li><Link to={"/sangeet"}>Sangeet</Link></li>
                               <li><Link to={"/wedding"}>Wedding</Link></li>
+                              <li><Link to={"/festive"}>festive</Link></li>
                             </ul>
                         </div>
 

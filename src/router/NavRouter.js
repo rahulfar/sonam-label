@@ -18,6 +18,7 @@ import Process from "../pages/Process/Process";
 import Gifting from "../pages/Gifting/Gifting";
 import React from "react";
 import Thankyou from "../pages/thankyou/Thankyou";
+import Festive from "../pages/Festive/Festive";
 
 export default function NavRouter({ initialData }) {
   return (
@@ -39,6 +40,7 @@ export default function NavRouter({ initialData }) {
           <Route path="wedding" element={<Wedding />} />
           <Route path="our-process" element={<Process />} />
           <Route path="gifting" element={<Gifting />} />
+          <Route path="festive" element={<Festive />} />
         </Route>
 
         {/* Routes without footer*/}

@@ -40,7 +40,8 @@ export default function MobileMenu({ isOpen, setIsOpen}) {
                 <Link to={"/mehandi"} onClick={() => {handleLinkClick(); setIsInner3(false);}}>Mehandi</Link>
                 <Link to={"/sangeet"} onClick={() => {handleLinkClick(); setIsInner3(false);}}>Sangeet</Link>
                 <Link to={"/contemporary"} onClick={() => {handleLinkClick(); setIsInner3(false);}}>Contemporary</Link>
-                <Link to={"/wedding"} onClick={() => {handleLinkClick(); setIsInner3(false);}}>Wedding</Link>      
+                <Link to={"/wedding"} onClick={() => {handleLinkClick(); setIsInner3(false);}}>Wedding</Link> 
+                <Link to={"/festive"} onClick={() => {handleLinkClick(); setIsInner3(false);}}>Festive</Link>     
             </div>
         </div>
       </div>

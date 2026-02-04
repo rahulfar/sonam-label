@@ -49,6 +49,7 @@ export default function Header() {
     sangeet: "plat-tab3",
     contemporary: "plat-tab4",
     wedding: "plat-tab5",
+    festive: "plat-tab6",
   };
 
   return (
@@ -89,6 +90,10 @@ export default function Header() {
                               <Nav.Item>
                                 <Nav.Link to={"/wedding"} as={Link} eventKey="plat-tab5" onMouseEnter={() => setActiveKey("plat-tab5")}>Wedding</Nav.Link>
                               </Nav.Item>
+
+                              <Nav.Item>
+                                <Nav.Link to={"/festive"} as={Link} eventKey="plat-tab6" onMouseEnter={() => setActiveKey("plat-tab6")}>festive</Nav.Link>
+                              </Nav.Item>
                             </Nav>
 
                             <Tab.Content className="bigmenu-tabcontent">
@@ -106,6 +111,9 @@ export default function Header() {
                                 </Tab.Pane>
                                 <Tab.Pane eventKey="plat-tab5">
                                   <img src="/image/tabmenu-img5.webp" className="img-responsive" alt="Collection" />
+                                </Tab.Pane>
+                                <Tab.Pane eventKey="plat-tab6">
+                                  <img src="/image/tabmenu-img6.webp" className="img-responsive" alt="Collection" />
                                 </Tab.Pane>
                             </Tab.Content>
                           </Tab.Container>

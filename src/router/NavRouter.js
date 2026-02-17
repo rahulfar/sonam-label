@@ -1,7 +1,7 @@
 import ScrollToTop from "../hooks/ScrollToTop";
 import UserLayout from "./UserLayout";
-import { Routes, Route, Navigate } from 'react-router-dom';
-import Home from "../pages/Home/Home"
+import { Routes, Route, Navigate } from "react-router-dom";
+import Home from "../pages/Home/Home";
 import Contact from "../pages/Contact/Contact";
 import About from "../pages/About/About";
 import Error from "../pages/404/Error";
@@ -19,6 +19,7 @@ import Gifting from "../pages/Gifting/Gifting";
 import React from "react";
 import Thankyou from "../pages/thankyou/Thankyou";
 import Festive from "../pages/Festive/Festive";
+import DynamicPages from "../pages/DynamicPages/DynamicMainPage";
 
 export default function NavRouter({ initialData }) {
   return (
@@ -32,7 +33,10 @@ export default function NavRouter({ initialData }) {
           <Route path="collaboration" element={<Collaboration />} />
           <Route path="craft-preservation" element={<CraftPreservation />} />
           <Route path="blog" element={<Blog initialData={initialData} />} />
-          <Route path="blog/:blog_slug" element={<BlogDetail initialData={initialData} />} />
+          <Route
+            path="blog/:blog_slug"
+            element={<BlogDetail initialData={initialData} />}
+          />
           <Route path="haldi-dresses/" element={<Haldi />} />
           <Route path="mehandi-dresses/" element={<Mehandi />} />
           <Route path="sangeet-suit/" element={<Sangeet />} />
@@ -41,6 +45,10 @@ export default function NavRouter({ initialData }) {
           <Route path="our-process" element={<Process />} />
           <Route path="gifting" element={<Gifting />} />
           <Route path="festive" element={<Festive />} />
+          <Route
+            path="/:dynamicslug"
+            element={<DynamicPages initialData={initialData} />}
+          />
         </Route>
 
         {/* Routes without footer*/}
@@ -51,5 +59,5 @@ export default function NavRouter({ initialData }) {
         </Route>
       </Routes>
     </>
-  )
+  );
 }

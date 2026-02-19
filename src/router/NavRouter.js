@@ -44,7 +44,7 @@ export default function NavRouter({ initialData }) {
           <Route path="wedding-dress-designers/" element={<Wedding />} />
           <Route path="our-process" element={<Process />} />
           <Route path="gifting" element={<Gifting />} />
-          <Route path="festive" element={<Festive />} />
+          <Route path="festive-wear" element={<Festive />} />
           <Route
             path="/:dynamicslug"
             element={<DynamicPages initialData={initialData} />}

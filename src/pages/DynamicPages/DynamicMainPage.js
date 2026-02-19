@@ -292,9 +292,10 @@ export default function DynamicPages({ initialData }) {
                 className="wow animate__animated animate__fadeInUp"
                 data-wow-duration="1s"
                 data-wow-delay="0.2s"
-              >
-                {data?.second_description}
-              </p>
+                dangerouslySetInnerHTML={{
+                  __html: data?.second_description,
+                }}
+              ></p>
             </div>
           </div>
         </div>

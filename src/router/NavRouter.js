@@ -29,7 +29,7 @@ export default function NavRouter({ initialData }) {
         <Route path="/" element={<UserLayout />}>
           <Route index element={<Home />} />
           <Route path="contact" element={<Contact />} />
-          <Route path="about" element={<About />} />
+          <Route path="about-us" element={<About />} />
           <Route path="collaboration" element={<Collaboration />} />
           <Route path="craft-preservation" element={<CraftPreservation />} />
           <Route path="blog" element={<Blog initialData={initialData} />} />

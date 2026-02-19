@@ -1,58 +1,132 @@
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-<!--  created with Free Online Sitemap Generator www.xml-sitemaps.com  -->
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+<!-- created with Free Online Sitemap Generator www.xml-sitemaps.com -->
+
+
 <url>
-<loc>https://www.sonamlabel.com/</loc>
-<lastmod>2025-09-17T07:45:59+00:00</lastmod>
-<priority>1.00</priority>
+  <loc>https://www.sonamlabel.com/</loc>
+  <lastmod>2026-02-19T07:48:16+00:00</lastmod>
+  <priority>1.00</priority>
 </url>
 <url>
-<loc>https://www.sonamlabel.com/about</loc>
-<lastmod>2025-09-17T07:45:59+00:00</lastmod>
-<priority>0.80</priority>
+  <loc>https://www.sonamlabel.com/about-us</loc>
+  <lastmod>2026-02-19T07:48:16+00:00</lastmod>
+  <priority>0.80</priority>
 </url>
 <url>
-<loc>https://www.sonamlabel.com/haldi-dresses/</loc>
-<lastmod>2025-09-17T07:45:59+00:00</lastmod>
-<priority>0.80</priority>
+  <loc>https://www.sonamlabel.com/our-process</loc>
+  <lastmod>2026-02-19T07:48:16+00:00</lastmod>
+  <priority>0.80</priority>
 </url>
 <url>
-<loc>https://www.sonamlabel.com/mehandi-dresses/</loc>
-<lastmod>2025-09-17T07:45:59+00:00</lastmod>
-<priority>0.80</priority>
+  <loc>https://www.sonamlabel.com/gifting</loc>
+  <lastmod>2026-02-19T07:48:16+00:00</lastmod>
+  <priority>0.80</priority>
 </url>
 <url>
-<loc>https://www.sonamlabel.com/sangeet-suit/</loc>
-<lastmod>2025-09-17T07:45:59+00:00</lastmod>
-<priority>0.80</priority>
+  <loc>https://www.sonamlabel.com/wedding-dress-designers/</loc>
+  <lastmod>2026-02-19T07:48:16+00:00</lastmod>
+  <priority>0.80</priority>
 </url>
 <url>
-<loc>https://www.sonamlabel.com/contemporary</loc>
-<lastmod>2025-09-17T07:45:59+00:00</lastmod>
-<priority>0.80</priority>
+  <loc>https://www.sonamlabel.com/collaboration</loc>
+  <lastmod>2026-02-19T07:48:16+00:00</lastmod>
+  <priority>0.80</priority>
 </url>
 <url>
-<loc>https://www.sonamlabel.com/our-process</loc>
-<lastmod>2025-09-17T07:45:59+00:00</lastmod>
-<priority>0.80</priority>
+  <loc>https://www.sonamlabel.com/contact</loc>
+  <lastmod>2026-02-19T07:48:16+00:00</lastmod>
+  <priority>0.80</priority>
 </url>
 <url>
-<loc>https://www.sonamlabel.com/gifting</loc>
-<lastmod>2025-09-17T07:45:59+00:00</lastmod>
-<priority>0.80</priority>
+  <loc>https://www.sonamlabel.com/haldi-dresses/</loc>
+  <lastmod>2026-02-19T07:48:16+00:00</lastmod>
+  <priority>0.80</priority>
 </url>
 <url>
-<loc>https://www.sonamlabel.com/wedding-dress-designers/</loc>
-<lastmod>2025-09-17T07:45:59+00:00</lastmod>
-<priority>0.80</priority>
+  <loc>https://www.sonamlabel.com/mehandi-dresses/</loc>
+  <lastmod>2026-02-19T07:48:16+00:00</lastmod>
+  <priority>0.80</priority>
 </url>
 <url>
-<loc>https://www.sonamlabel.com/collaboration</loc>
-<lastmod>2025-09-17T07:45:59+00:00</lastmod>
-<priority>0.80</priority>
+  <loc>https://www.sonamlabel.com/sangeet-suit/</loc>
+  <lastmod>2026-02-19T07:48:16+00:00</lastmod>
+  <priority>0.80</priority>
 </url>
 <url>
-<loc>https://www.sonamlabel.com/contact</loc>
-<lastmod>2025-09-17T07:45:59+00:00</lastmod>
-<priority>0.80</priority>
+  <loc>https://www.sonamlabel.com/contemporary</loc>
+  <lastmod>2026-02-19T07:48:16+00:00</lastmod>
+  <priority>0.80</priority>
 </url>
+<url>
+  <loc>https://www.sonamlabel.com/festive-wear</loc>
+  <lastmod>2026-02-19T07:48:16+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://www.sonamlabel.com/craft-preservation</loc>
+  <lastmod>2026-02-19T07:48:16+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://www.sonamlabel.com/blog</loc>
+  <lastmod>2026-02-19T07:48:16+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://www.sonamlabel.com/blog/top-nri-bridal-wear-designers-in-india-wedding-dress-guide</loc>
+  <lastmod>2026-02-19T07:48:16+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://www.sonamlabel.com/blog/western-indian-fusion-wedding-fashion</loc>
+  <lastmod>2026-02-19T07:48:16+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://www.sonamlabel.com/blog/top-bridal-lehenga-trends-for-wedding-season</loc>
+  <lastmod>2026-02-19T07:48:16+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://www.sonamlabel.com/blog/from-haldi-to-wedding-night-outfit-ideas-for-every-ceremony</loc>
+  <lastmod>2026-02-19T07:48:16+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://www.sonamlabel.com/blog/the-ultimate-guide-to-choosing-your-bridal-lehenga-with-sonam-label</loc>
+  <lastmod>2026-02-19T07:48:16+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://www.sonamlabel.com/blog/top-bridal-lehenga-trends-for-2025</loc>
+  <lastmod>2026-02-19T07:48:16+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://www.sonamlabel.com/blog/how-to-choose-the-perfect-bridal-lehenga-for-your-body-type</loc>
+  <lastmod>2026-02-19T07:48:16+00:00</lastmod>
+  <priority>0.33</priority>
+</url>
+<url>
+  <loc>https://www.sonamlabel.com/blog/bridal-lehenga-vs-saree-whats-better-for-your-wedding-day</loc>
+  <lastmod>2026-02-19T07:48:16+00:00</lastmod>
+  <priority>0.26</priority>
+</url>
+<url>
+  <loc>https://www.sonamlabel.com/blog/10-must-know-tips-before-buying-your-bridal-lehenga</loc>
+  <lastmod>2026-02-19T07:48:16+00:00</lastmod>
+  <priority>0.21</priority>
+</url>
+<url>
+  <loc>https://www.sonamlabel.com/blog/best-places-to-buy-bridal-lehengas-in-cityregion</loc>
+  <lastmod>2026-02-19T07:48:16+00:00</lastmod>
+  <priority>0.17</priority>
+</url>
+
+
 </urlset>

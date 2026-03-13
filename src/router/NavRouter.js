@@ -1,7 +1,7 @@
 import ScrollToTop from "../hooks/ScrollToTop";
 import UserLayout from "./UserLayout";
-import { Routes, Route, Navigate } from 'react-router-dom';
-import Home from "../pages/Home/Home"
+import { Routes, Route, Navigate } from "react-router-dom";
+import Home from "../pages/Home/Home";
 import Contact from "../pages/Contact/Contact";
 import About from "../pages/About/About";
 import Error from "../pages/404/Error";
@@ -18,6 +18,8 @@ import Process from "../pages/Process/Process";
 import Gifting from "../pages/Gifting/Gifting";
 import React from "react";
 import Thankyou from "../pages/thankyou/Thankyou";
+import Festive from "../pages/Festive/Festive";
+import DynamicPages from "../pages/DynamicPages/DynamicMainPage";
 
 export default function NavRouter({ initialData }) {
   return (
@@ -27,18 +29,26 @@ export default function NavRouter({ initialData }) {
         <Route path="/" element={<UserLayout />}>
           <Route index element={<Home />} />
           <Route path="contact" element={<Contact />} />
-          <Route path="about" element={<About />} />
+          <Route path="about-us" element={<About />} />
           <Route path="collaboration" element={<Collaboration />} />
           <Route path="craft-preservation" element={<CraftPreservation />} />
           <Route path="blog" element={<Blog initialData={initialData} />} />
-          <Route path="blog/:blog_slug" element={<BlogDetail initialData={initialData} />} />
-          <Route path="haldi" element={<Haldi />} />
-          <Route path="mehandi" element={<Mehandi />} />
-          <Route path="sangeet" element={<Sangeet />} />
+          <Route
+            path="blog/:blog_slug"
+            element={<BlogDetail initialData={initialData} />}
+          />
+          <Route path="haldi-dresses/" element={<Haldi />} />
+          <Route path="mehandi-dresses/" element={<Mehandi />} />
+          <Route path="sangeet-suit/" element={<Sangeet />} />
           <Route path="contemporary" element={<Contemporary />} />
-          <Route path="wedding" element={<Wedding />} />
+          <Route path="wedding-dress-designers/" element={<Wedding />} />
           <Route path="our-process" element={<Process />} />
           <Route path="gifting" element={<Gifting />} />
+          <Route path="festive-wear" element={<Festive />} />
+          <Route
+            path="/:dynamicslug"
+            element={<DynamicPages initialData={initialData} />}
+          />
         </Route>
 
         {/* Routes without footer*/}
@@ -49,5 +59,5 @@ export default function NavRouter({ initialData }) {
         </Route>
       </Routes>
     </>
-  )
+  );
 }

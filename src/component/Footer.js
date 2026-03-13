@@ -27,37 +27,48 @@ export default function Footer({footerHide}) {
     }));
   };
 
-  const handleSubmit = async (e) => {
-    e.preventDefault();
-    try {
-      setLoading(true);
-      const response = await fetch(`${BaseUrl}/api/newslatter-saves`, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-        },
-        body: JSON.stringify(formData),
-      });
+  // const handleSubmit = async (e) => {
+  //   e.preventDefault();
+  //   try {
+  //     setLoading(true);
+  //     const response = await fetch(`${BaseUrl}/api/newslatter-saves`, {
+  //       method: "POST",
+  //       headers: {
+  //         "Content-Type": "application/json",
+  //       },
+  //       body: JSON.stringify(formData),
+  //     });
 
-      const result = await response.json();
+  //     const result = await response.json();
 
-      if (result.success === true) {
-        setFormData(prev => ({
-            ...prev,
-            email: ""
-        }));
+  //     if (result.success === true) {
+  //       setFormData(prev => ({
+  //           ...prev,
+  //           email: ""
+  //       }));
 
-        navigate("/thankyou");
-      } else {
-        toast.error(result.message)
-      }
-    } catch (error) {
-      console.error("Error:", error);
-      toast.error("Something went wrong while submitting the form.");
-    } finally {
-      setLoading(false);
-    }
-  }
+  //       navigate("/thankyou");
+  //     } else {
+  //       toast.error(result.message)
+  //     }
+  //   } catch (error) {
+  //     console.error("Error:", error);
+  //     toast.error("Something went wrong while submitting the form.");
+  //   } finally {
+  //     setLoading(false);
+  //   }
+  // }
+
+    const handleSubmit = (e) => {
+      e.preventDefault();
+
+      setFormData(prev => ({
+        ...prev,
+        email: ""
+      }));
+
+      navigate("/thankyou");
+    };
 
   return (
     <>

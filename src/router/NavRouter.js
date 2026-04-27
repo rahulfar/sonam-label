@@ -33,22 +33,16 @@ export default function NavRouter({ initialData }) {
           <Route path="collaboration" element={<Collaboration />} />
           <Route path="craft-preservation" element={<CraftPreservation />} />
           <Route path="blog" element={<Blog initialData={initialData} />} />
-          <Route
-            path="blog/:blog_slug"
-            element={<BlogDetail initialData={initialData} />}
-          />
-          <Route path="haldi-dresses/" element={<Haldi />} />
-          <Route path="mehandi-dresses/" element={<Mehandi />} />
-          <Route path="sangeet-suit/" element={<Sangeet />} />
+          <Route path="blog/:blog_slug" element={<BlogDetail initialData={initialData} />}/>
+          <Route path="haldi-dresses" element={<Haldi />} />
+          <Route path="mehandi-dresses" element={<Mehandi />} />
+          <Route path="sangeet-suit" element={<Sangeet />} />
           <Route path="contemporary" element={<Contemporary />} />
-          <Route path="wedding-dress-designers/" element={<Wedding />} />
+          <Route path="wedding-dress-designers" element={<Wedding />} />
           <Route path="our-process" element={<Process />} />
           <Route path="gifting" element={<Gifting />} />
           <Route path="festive-wear" element={<Festive />} />
-          <Route
-            path="/:dynamicslug"
-            element={<DynamicPages initialData={initialData} />}
-          />
+          <Route path="/:dynamicslug" element={<DynamicPages initialData={initialData} />}/>
         </Route>
 
         {/* Routes without footer*/}

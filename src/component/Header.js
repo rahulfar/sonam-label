@@ -82,7 +82,7 @@ export default function Header() {
                             <p>Collection</p>
                             <Nav.Item>
                               <Nav.Link
-                                to={"/haldi-dresses/"}
+                                to={"/haldi-dresses"}
                                 as={Link}
                                 eventKey="plat-tab1"
                                 onMouseEnter={() => setActiveKey("plat-tab1")}
@@ -93,7 +93,7 @@ export default function Header() {
 
                             <Nav.Item>
                               <Nav.Link
-                                to={"/mehandi-dresses/"}
+                                to={"/mehandi-dresses"}
                                 as={Link}
                                 eventKey="plat-tab2"
                                 onMouseEnter={() => setActiveKey("plat-tab2")}
@@ -104,7 +104,7 @@ export default function Header() {
 
                             <Nav.Item>
                               <Nav.Link
-                                to={"/sangeet-suit/"}
+                                to={"/sangeet-suit"}
                                 as={Link}
                                 eventKey="plat-tab3"
                                 onMouseEnter={() => setActiveKey("plat-tab3")}
@@ -126,7 +126,7 @@ export default function Header() {
 
                             <Nav.Item>
                               <Nav.Link
-                                to={"/wedding-dress-designers/"}
+                                to={"/wedding-dress-designers"}
                                 as={Link}
                                 eventKey="plat-tab5"
                                 onMouseEnter={() => setActiveKey("plat-tab5")}
@@ -216,7 +216,7 @@ export default function Header() {
               <div className="col-lg-5 col-md-5 col-sm-6 col-6">
                 <ul className="main-menu right-mainmenu">
                   <li>
-                    <Link to={"/wedding-dress-designers/"}>
+                    <Link to={"/wedding-dress-designers"}>
                       <small>New</small>Wedding Closet
                     </Link>
                   </li>

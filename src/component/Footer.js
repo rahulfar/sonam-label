@@ -143,18 +143,17 @@ export default function Footer({ footerHide }) {
                     <li>
                       <Link to={"/contemporary"}>Contemporary</Link>
                     </li>
-                    {/* <li><Link>Festive</Link></li> */}
                     <li>
-                      <Link to={"/haldi-dresses/"}>Haldi</Link>
+                      <Link to={"/haldi-dresses"}>Haldi</Link>
                     </li>
                     <li>
-                      <Link to={"/mehandi-dresses/"}>Mehandi</Link>
+                      <Link to={"/mehandi-dresses"}>Mehandi</Link>
                     </li>
                     <li>
-                      <Link to={"/sangeet-suit/"}>Sangeet</Link>
+                      <Link to={"/sangeet-suit"}>Sangeet</Link>
                     </li>
                     <li>
-                      <Link to={"/wedding-dress-designers/"}>Wedding</Link>
+                      <Link to={"/wedding-dress-designers"}>Wedding</Link>
                     </li>
                     <li>
                       <Link to={"/festive-wear"}>Festive</Link>

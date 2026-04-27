@@ -58,7 +58,7 @@ export default function HomeStyle() {
                     <img src="/image/homestyle-2.webp" className="img-responsive" alt="style" loading="lazy"/>
                     <div>
                         <h4 className='heading'>Craft Your Dream</h4>
-                        <Link to={"/wedding-dress-designers/"} className="default-btn">Curate Your Look</Link>
+                        <Link to={"/wedding-dress-designers"} className="default-btn">Curate Your Look</Link>
                     </div>
                 </div>
             </div>

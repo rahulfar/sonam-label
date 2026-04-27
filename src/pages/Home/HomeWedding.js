@@ -58,7 +58,7 @@ export default function HomeWedding() {
                     <div>
                         <h4 className="heading">Banno</h4>
                         <p>Customised Bridal Wear</p>
-                        <Link to={"/wedding-dress-designers/"} className="default-btn">Consult Now</Link>
+                        <Link to={"/wedding-dress-designers"} className="default-btn">Consult Now</Link>
                     </div>
                 </div>
             </div>

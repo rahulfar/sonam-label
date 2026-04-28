@@ -24,9 +24,12 @@ export default function DynamicPages({ initialData }) {
     const fetchData = async () => {
       try {
         const response = await axios.get(`${BaseUrl}/api/${dynamicslug}`);
-
         setData(response.data?.data);
+        if(response.error){
+            navigate("/404")
+        }
       } catch (error) {
+        navigate("/404")
         console.error("Dynamic page error:", error);
       }
     };

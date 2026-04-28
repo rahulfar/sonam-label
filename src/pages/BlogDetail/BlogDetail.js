@@ -27,6 +27,7 @@ export default function BlogDetail({initialData}) {
             navigate("/404")
           }
         } catch (error) {
+            navigate("/404")
           console.error("Error fetching blog data:", error);
         }
       };

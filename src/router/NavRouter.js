@@ -20,7 +20,6 @@ import React from "react";
 import Thankyou from "../pages/thankyou/Thankyou";
 import Festive from "../pages/Festive/Festive";
 import DynamicPages from "../pages/DynamicPages/DynamicMainPage";
-import AdsLandingPage from "../pages/AdsLanding/AdsLandingPage";
 import AdsLanding from "../ads-landing/AdsLanding";
 
 export default function NavRouter({ initialData }) {

@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/ads-landing/static/css/main.411d6031.css",
+    "main.js": "/ads-landing/static/js/main.9ef9e79a.js",
+    "static/media/Crimson Foam Regular.eot": "/ads-landing/static/media/Crimson Foam Regular.fedb5de1a671793d116c.eot",
+    "static/media/Crimson Foam Regular.ttf": "/ads-landing/static/media/Crimson Foam Regular.ea92e3df58a27d9ddc40.ttf",
+    "static/media/Futura PT Medium.eot": "/ads-landing/static/media/Futura PT Medium.fb5da529b67aff679598.eot",
+    "static/media/Futura PT Medium.ttf": "/ads-landing/static/media/Futura PT Medium.ee1194fa516ab9c8dea9.ttf",
+    "static/media/Crimson Foam Regular.woff": "/ads-landing/static/media/Crimson Foam Regular.97265692698b38fbb2fc.woff",
+    "static/media/Crimson Foam Regular.woff2": "/ads-landing/static/media/Crimson Foam Regular.6e3e68c5f3fe9a8d72c9.woff2",
+    "static/media/Futura PT Medium.woff": "/ads-landing/static/media/Futura PT Medium.155082add5fb3250c8e2.woff",
+    "static/media/Futura PT Medium.woff2": "/ads-landing/static/media/Futura PT Medium.95221a515776f6971e7a.woff2",
+    "static/media/error-back.webp": "/ads-landing/static/media/error-back.b6279016dc26501a0dbe.webp",
+    "static/media/thankyou-back.webp": "/ads-landing/static/media/thankyou-back.bb1eabf551581897ec4c.webp",
+    "index.html": "/ads-landing/index.html"
+  },
+  "entrypoints": [
+    "static/css/main.411d6031.css",
+    "static/js/main.9ef9e79a.js"
+  ]
+}

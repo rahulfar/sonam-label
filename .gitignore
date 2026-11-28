@@ -155,7 +155,6 @@ vite.config.ts.timestamp-*
 # production
 /build
 /build-ads
-/ads-landing
 
 # misc
 .DS_Store

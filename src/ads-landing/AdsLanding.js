@@ -4,6 +4,9 @@ import "react-toastify/dist/ReactToastify.css";
 import AdsEnquiryForm from "./AdsEnquiryForm";
 import "./AdsLanding.css";
 
+const ASSET_BASE = (process.env.PUBLIC_URL || "").replace(/\/$/, "");
+const imgPath = (filename) => `${ASSET_BASE}/image/${filename}`;
+
 const WHY_CHOOSE_SONAM = [
   {
     title: "Heritage Indian Craftsmanship",
@@ -127,42 +130,42 @@ const SHOWCASE_COLLECTIONS = [
     title: "Wedding Bridal Couture",
     description:
       "Royal grace, redefined. Customised bridal lehengas crafted with intricate hand-embellished details, luxurious fabrics, and couture-level finishing.",
-    image: "/image/exclusive-slide-1.webp",
+    image: imgPath("exclusive-slide-1.webp"),
   },
   {
     edition: "Kanak · Haldi Edit",
     title: "Haldi Collection",
     description:
       "Wrapped in Haldi radiance. Vibrant hues, graceful silhouettes, and delicate handcrafted accents designed for ease of movement and all-day comfort.",
-    image: "/image/exclusive-slide-2.webp",
+    image: imgPath("exclusive-slide-2.webp"),
   },
   {
     edition: "Anjum · Mehandi Edit",
     title: "Mehandi Collection",
     description:
       "Celebrating patterns of love through lively colour palettes, fluid drapes, and signature artisanal embroidery tailored for joyful ceremonies.",
-    image: "/image/exclusive-slide-3.webp",
+    image: imgPath("exclusive-slide-3.webp"),
   },
   {
     edition: "Ada · Sangeet Edit",
     title: "Sangeet Collection",
     description:
       "Style set to rhythm. Dynamic silhouettes, flowing drapes, and shimmering embellishments crafted to move gracefully through every celebration.",
-    image: "/image/exclusive-slide-4.webp",
+    image: imgPath("exclusive-slide-4.webp"),
   },
   {
     edition: "Modern Heritage",
     title: "Contemporary & Festive Edit",
     description:
       "Where Indian heritage meets contemporary elegance — refined silhouettes, rich zari and threadwork, and celebratory hues for every gathering.",
-    image: "/image/contemporary-img-1.webp",
+    image: imgPath("contemporary-img-1.webp"),
   },
   {
     edition: "Riwaayat · Gifting",
     title: "Bespoke Bridal Gifting",
     description:
       "Hand-embellished keepsakes, personalised bridal treasures, and customised wedding packaging thoughtfully crafted to honour every relationship.",
-    image: "/image/wedding-slide-3.webp",
+    image: imgPath("wedding-slide-3.webp"),
   },
 ];
 
@@ -170,40 +173,40 @@ const PRESS_FEATURES = [
   {
     id: "forbes",
     name: "Forbes",
-    logo: "/image/tablogo-1.webp",
+    logo: imgPath("tablogo-1.webp"),
     quote:
       "“Recognised by Forbes, Sonam Label represents the business of refined Indian couture. Built on disciplined craftsmanship and bespoke artistry, the brand seamlessly blends heritage bridal techniques with contemporary design, positioning Indian luxury as a globally relevant, high-value enterprise.”",
   },
   {
     id: "vogue",
     name: "Vogue",
-    logo: "/image/tablogo-2.webp",
+    logo: imgPath("tablogo-2.webp"),
     quote:
       "“As featured in Vogue, Sonam Label reimagines Indian couture with quiet opulence and emotional storytelling. Every creation reflects meticulous handwork and personalised detail, transforming bridal traditions into modern heirlooms defined by elegance, individuality, and grace.”",
   },
   {
     id: "elle",
     name: "ELLE",
-    logo: "/image/tablogo-3.webp",
+    logo: imgPath("tablogo-3.webp"),
     quote:
       "“Spotlighted by ELLE, Sonam Label celebrates modern Indian femininity through couture that feels both intimate and expressive. Rooted in artisanal excellence and personalised craftsmanship, the brand brings a fresh, confident sensibility to timeless bridal narratives.”",
   },
   {
     id: "bof",
     name: "Business of Fashion",
-    logo: "/image/tablogo-4.webp",
+    logo: imgPath("tablogo-4.webp"),
     quote:
       "“Featured in Business of Fashion, Sonam Label exemplifies the evolution of Indian couture into a globally conscious luxury brand. With a focus on craftsmanship, customisation, and design integrity, the label bridges tradition and modernity through a strategically refined couture practice.”",
   },
 ];
 
 const FEATURED_LOGOS = [
-  { src: "/image/featured-logo-1.webp", alt: "Featured publication 1" },
-  { src: "/image/featured-logo-2.webp", alt: "Featured publication 2" },
-  { src: "/image/featured-logo-3.webp", alt: "Featured publication 3" },
-  { src: "/image/featured-logo-4.webp", alt: "Featured publication 4" },
-  { src: "/image/featured-logo-5.webp", alt: "Featured publication 5" },
-  { src: "/image/featured-logo-6.webp", alt: "Featured publication 6" },
+  { src: imgPath("featured-logo-1.webp"), alt: "Featured publication 1" },
+  { src: imgPath("featured-logo-2.webp"), alt: "Featured publication 2" },
+  { src: imgPath("featured-logo-3.webp"), alt: "Featured publication 3" },
+  { src: imgPath("featured-logo-4.webp"), alt: "Featured publication 4" },
+  { src: imgPath("featured-logo-5.webp"), alt: "Featured publication 5" },
+  { src: imgPath("featured-logo-6.webp"), alt: "Featured publication 6" },
 ];
 
 const BESPOKE_STEPS = [
@@ -242,8 +245,8 @@ export default function AdsLanding({ scrollToFormOnMount = false }) {
 
   const ogImageUrl =
     typeof window !== "undefined"
-      ? `${window.location.origin}/image/banner-1.webp`
-      : "https://www.sonamlabel.com/image/banner-1.webp";
+      ? `${window.location.origin}${imgPath("banner-1.webp")}`
+      : "https://www.sonamlabel.com/ads-landing/image/banner-1.webp";
 
   const scrollToEnquiry = (e) => {
     if (e) e.preventDefault();
@@ -319,7 +322,7 @@ export default function AdsLanding({ scrollToFormOnMount = false }) {
       {/* Section 2: Compact Hero Banner */}
       <section className="sl-ads-hero" aria-label="Sonam Label Couture Banner">
         <img
-          src="/image/banner-1.webp"
+          src={imgPath("banner-1.webp")}
           alt="Sonam Label bespoke Indian bridal and festive couture"
           className="sl-ads-hero-bg"
         />
@@ -382,7 +385,7 @@ export default function AdsLanding({ scrollToFormOnMount = false }) {
                       Your Dream Ensemble Is Just a Conversation Away
                     </h2>
                     <img
-                      src="/image/shape.webp"
+                      src={imgPath("shape.webp")}
                       alt=""
                       aria-hidden="true"
                       className="divider-shape sl-ads-divider-left"
@@ -409,7 +412,7 @@ export default function AdsLanding({ scrollToFormOnMount = false }) {
 
                   <div className="sl-ads-studio-contacts">
                     <div className="sl-ads-studio-row">
-                      <img src="/image/phone.svg" alt="Phone" loading="lazy" />
+                      <img src={imgPath("phone.svg")} alt="Phone" loading="lazy" />
                       <div>
                         <span className="sl-ads-contact-label">
                           Call or WhatsApp
@@ -419,7 +422,7 @@ export default function AdsLanding({ scrollToFormOnMount = false }) {
                     </div>
 
                     <div className="sl-ads-studio-row">
-                      <img src="/image/mail.svg" alt="Email" loading="lazy" />
+                      <img src={imgPath("mail.svg")} alt="Email" loading="lazy" />
                       <div>
                         <span className="sl-ads-contact-label">Email</span>
                         <a href="mailto:info@sonamlabel.com">
@@ -430,7 +433,7 @@ export default function AdsLanding({ scrollToFormOnMount = false }) {
 
                     <div className="sl-ads-studio-row">
                       <img
-                        src="/image/location.svg"
+                        src={imgPath("location.svg")}
                         alt="Studio Location"
                         loading="lazy"
                       />
@@ -460,7 +463,7 @@ export default function AdsLanding({ scrollToFormOnMount = false }) {
             <span className="sl-ads-eyebrow">The Sonam Label Promise</span>
             <h2 className="heading">Why Choose Sonam Label</h2>
             <img
-              src="/image/shape.webp"
+              src={imgPath("shape.webp")}
               alt=""
               aria-hidden="true"
               className="divider-shape"
@@ -498,7 +501,7 @@ export default function AdsLanding({ scrollToFormOnMount = false }) {
             <span className="sl-ads-eyebrow">Signature Edits</span>
             <h2 className="heading">Curated Couture Collections</h2>
             <img
-              src="/image/shape.webp"
+              src={imgPath("shape.webp")}
               alt=""
               aria-hidden="true"
               className="divider-shape"
@@ -601,7 +604,7 @@ export default function AdsLanding({ scrollToFormOnMount = false }) {
             <div className="col-lg-5 col-md-5">
               <div className="sl-ads-founder-media">
                 <img
-                  src="/image/sonam.webp"
+                  src={imgPath("sonam.webp")}
                   alt="Sonam Brahme, Founder & Couturier at Sonam Label"
                   className="img-responsive"
                   loading="lazy"
@@ -672,7 +675,7 @@ export default function AdsLanding({ scrollToFormOnMount = false }) {
       {/* Section 7: Final CTA Section */}
       <section className="sl-ads-final-cta" aria-label="Submit Your Enquiry">
         <img
-          src="/image/collection-1.webp"
+          src={imgPath("collection-1.webp")}
           alt="Sonam Label couture bridal lehenga showcase"
           className="sl-ads-final-cta-bg"
           loading="lazy"

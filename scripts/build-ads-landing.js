@@ -29,12 +29,19 @@ const paths = require("react-scripts/config/paths");
 const rootDir = path.resolve(__dirname, "..");
 const adsEntry = path.resolve(rootDir, "src/ads-landing/standalone-entry.js");
 const adsHtml = path.resolve(rootDir, "public/ads-landing.html");
-const adsBuildDir = path.resolve(rootDir, "build-ads");
+const outDirName = process.env.ADS_OUT_DIR || "build-ads";
+const adsBuildDir = path.resolve(rootDir, outDirName);
+const skipHostingConfigs = process.env.ADS_SKIP_HOST_CONFIGS === "true";
 
 // Point CRA paths exclusively to the standalone Ads Landing Page build
 paths.appIndexJs = adsEntry;
 paths.appHtml = adsHtml;
 paths.appBuild = adsBuildDir;
+if (process.env.PUBLIC_URL) {
+  paths.publicUrlOrPath = process.env.PUBLIC_URL.endsWith("/")
+    ? process.env.PUBLIC_URL
+    : `${process.env.PUBLIC_URL}/`;
+}
 
 const configFactory = require("react-scripts/config/webpack.config");
 const webpackConfig = configFactory("production");
@@ -131,47 +138,49 @@ function copyStandaloneAssets() {
     );
   }
 
-  // Generate SPA routing & fallback configs for standalone hosts
-  const vercelConfig = {
-    rewrites: [
-      {
-        source: "/api/contact-saves",
-        destination: "https://admin.sonamlabel.com/api/contact-saves",
-      },
-      { source: "/(.*)", destination: "/index.html" },
-    ],
-    headers: [
-      {
-        source: "/static/(.*)",
-        headers: [
-          {
-            key: "Cache-Control",
-            value: "public, max-age=31536000, immutable",
-          },
-        ],
-      },
-      {
-        source: "/image/(.*)",
-        headers: [
-          {
-            key: "Cache-Control",
-            value: "public, max-age=2592000",
-          },
-        ],
-      },
-    ],
-  };
+  if (!skipHostingConfigs) {
+    // Generate SPA routing & fallback configs for standalone hosts
+    const vercelConfig = {
+      rewrites: [
+        {
+          source: "/api/contact-saves",
+          destination: "https://admin.sonamlabel.com/api/contact-saves",
+        },
+        { source: "/(.*)", destination: "/index.html" },
+      ],
+      headers: [
+        {
+          source: "/static/(.*)",
+          headers: [
+            {
+              key: "Cache-Control",
+              value: "public, max-age=31536000, immutable",
+            },
+          ],
+        },
+        {
+          source: "/image/(.*)",
+          headers: [
+            {
+              key: "Cache-Control",
+              value: "public, max-age=2592000",
+            },
+          ],
+        },
+      ],
+    };
 
-  fs.writeFileSync(
-    path.join(adsBuildDir, "vercel.json"),
-    JSON.stringify(vercelConfig, null, 2) + "\n"
-  );
+    fs.writeFileSync(
+      path.join(adsBuildDir, "vercel.json"),
+      JSON.stringify(vercelConfig, null, 2) + "\n"
+    );
 
-  // Netlify / Cloudflare Pages API proxy + SPA fallback
-  fs.writeFileSync(
-    path.join(adsBuildDir, "_redirects"),
-    "/api/contact-saves https://admin.sonamlabel.com/api/contact-saves 200!\n/* /index.html 200\n"
-  );
+    // Netlify / Cloudflare Pages API proxy + SPA fallback
+    fs.writeFileSync(
+      path.join(adsBuildDir, "_redirects"),
+      "/api/contact-saves https://admin.sonamlabel.com/api/contact-saves 200!\n/* /index.html 200\n"
+    );
+  }
 
   // Clean robots.txt for standalone ads host
   fs.writeFileSync(
@@ -222,10 +231,10 @@ compiler.run((err, stats) => {
     }
 
     console.log(
-      `\nStandalone Ads Landing Page built successfully in ./build-ads/ (${assetCount} public assets copied).`
+      `\nStandalone Ads Landing Page built successfully in ./${outDirName}/ (${assetCount} public assets copied).`
     );
     console.log(
-      "Ready to deploy ./build-ads/ independently to Vercel, Netlify, Cloudflare Pages, or any static host."
+      `Ready to upload ./${outDirName}/ independently to DigitalOcean, Vercel, Netlify, or any static host.`
     );
   });
 });

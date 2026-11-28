@@ -91,6 +91,14 @@ export default function AdsStandaloneApp() {
           }
         />
         <Route
+          path="/ads-landing/thankyou"
+          element={
+            <StandaloneLayout footerHide="footer-hider">
+              <Thankyou />
+            </StandaloneLayout>
+          }
+        />
+        <Route
           path="/ads-landing/*"
           element={
             <StandaloneLayout>

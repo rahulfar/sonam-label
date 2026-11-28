@@ -31,6 +31,7 @@
     "build": "react-scripts build",
     "start:ads": "node scripts/start-ads-landing.js",
     "build:ads": "node scripts/build-ads-landing.js",
+    "build:ads:digitalocean": "PUBLIC_URL=/ads-landing ADS_OUT_DIR=ads-landing ADS_SKIP_HOST_CONFIGS=true node scripts/build-ads-landing.js",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },

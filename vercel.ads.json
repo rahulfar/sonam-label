@@ -1,0 +1,34 @@
+{
+  "buildCommand": "npm run build:ads",
+  "outputDirectory": "build-ads",
+  "rewrites": [
+    {
+      "source": "/api/contact-saves",
+      "destination": "https://admin.sonamlabel.com/api/contact-saves"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/static/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/image/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000"
+        }
+      ]
+    }
+  ]
+}

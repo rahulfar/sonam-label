@@ -29,6 +29,8 @@
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
+    "start:ads": "node scripts/start-ads-landing.js",
+    "build:ads": "node scripts/build-ads-landing.js",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },

@@ -73,6 +73,7 @@ web_modules/
 .env
 .env.*
 !.env.example
+!.env.ads.example
 
 # parcel-bundler cache (https://parceljs.org/)
 .cache
@@ -153,6 +154,7 @@ vite.config.ts.timestamp-*
 
 # production
 /build
+/build-ads
 
 # misc
 .DS_Store
